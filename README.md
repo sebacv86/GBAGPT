@@ -2,25 +2,28 @@
 
 **[▶ Jugar GBA en el navegador](https://sebacv86.github.io/GBAGPT/)**
 
-Explorá a pie una Buenos Aires ficticia en 3D. Cruzá la avenida Rivadavia, buscá la Aguja del Plata y seguí el puente hasta San Jacinto.
+Elegí el deportivo **DEP01**, el sedán **FAM01** o la moto **MOT01** y recorré una Buenos Aires ficticia en 3D. También podés empezar a pie.
 
-![La Aguja del Plata vista desde la esquina de Rivadavia y Olivera](./portada.jpg)
+![El deportivo estacionado en la avenida Rivadavia frente a la Aguja del Plata](./portada.jpg)
 
-## Cómo jugar
+## Primera vuelta
 
-Elegí dónde empezar, el día y la hora. Presioná **Jugar** y hacé clic en el escenario para girar la cámara con el mouse.
+Arrancá en **Rivadavia y Olivera** y presioná **Jugar**. Mirá el vehículo y tocá **E** para subir. Mantené **W** para seguir derecho por Rivadavia hasta cruzar el Puente del Plata. Probá el mismo recorrido a las 21 con los faros encendidos.
 
 | Control | Acción |
 |---|---|
-| W, A, S, D | Caminar |
-| Shift + movimiento | Correr |
+| E | Subir, cancelar la entrada, bajar a baja velocidad o levantar la moto |
+| W y Shift + W | Acelerar de a poco o a fondo |
+| A y D | Doblar |
+| Espacio y S | Frenar y dar marcha atrás, respectivamente |
+| Shift + Espacio + A o D | Frenar en curva para derrapar |
+| K, Q y B | Luces, bocina y sonido |
+| W, A, S, D y Shift a pie | Caminar y correr |
 | Mouse | Mirar alrededor |
-| C y rueda | Alternar la vista dron y ajustar la altura |
-| M o Tab | Abrir el mapa y marcar un destino con un clic |
-| Esc | Pausar y abrir el menú |
-| H | Ver todos los controles |
+| C y rueda | Alternar la vista dron y ajustar su altura |
+| M o Tab | Abrir el mapa y marcar un destino |
+| Esc y H | Abrir el menú y consultar los controles |
 
-**Versión 0.1** · Exploración a pie para computadoras con teclado, mouse y WebGL 2. Esta primera versión incluye un mapa de prueba con seis puntos de partida. La conducción y los peatones están previstos para próximas etapas.
+**Versión 0.2** · Mapa de prueba con dos islas y seis lugares de partida. Incluye un vehículo por partida. Los peatones, el tránsito y los daños de carrocería quedan para próximas etapas.
 
-También podés descargar el archivo `index.html` del repositorio y abrirlo sin conexión.
-
+Necesitás una computadora con teclado, mouse y WebGL 2. Si querés jugar sin conexión, descargá `index.html` del repositorio y abrilo en el navegador.
