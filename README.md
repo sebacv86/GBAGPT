@@ -1,26 +1,28 @@
 # GBAGPT · Gran Buenos Aires
 
-**[▶ Jugar GBA en el navegador · 0.4.5](https://sebacv86.github.io/GBAGPT/?v=0.4.5)**
+**[▶ Jugar GBA en el navegador · 0.4.6](https://sebacv86.github.io/GBAGPT/?v=0.4.6)**
 
 Recorré una Buenos Aires ficticia en 3D. Elegí **Rivadavia y Olivera**, un vehículo y **Jugar**. Acercate y mirá el vehículo para subir con **E**.
 
-## En qué hacer foco en la 0.4.5
+## En qué hacer foco en la 0.4.6
 
 | Estado | Qué probar | Resultado esperado |
 |---|---|---|
-| Listo | Compará la salida en recta con W y con Shift + W | Los tres aceleran progresivamente y hacen los cambios más tarde a fondo. La moto gana velocidad rápido al arrancar y tarda más en pasar de 60 a 100 km/h |
-| Ajuste fino | A 80 km/h soltá W y frená sin doblar, primero con S y luego con Shift + S | Con Shift la distancia se acorta. Espacio tiene la misma respuesta que S |
-| Base para las cubiertas | Desde parado, probá Shift + W + A y después repetí una salida en moto con ↓ + Shift + W | El deportivo sostiene el trompo, la moto recupera agarre al dar la vuelta y el piloto puede levantar la rueda delantera al llevar el peso atrás |
+| Listo | En una recta despejada a 90 km/h, empezá a doblar y tocá Shift + S durante menos de un segundo. Soltá las teclas | El auto derrapa, recupera el agarre y sigue hacia adelante |
+| Ajuste fino | En moto, repetí a 50 km/h con S y después con Shift + S | Con el freno normal la cola se desplaza menos. Con Shift se puede provocar un derrape más marcado |
+| Base para las cubiertas | Pasá por un desnivel bajo o subí al cordón a poca velocidad. Mirá las ruedas desde un costado | Cada rueda se comprime y se extiende con el piso. El conductor sigue unido al asiento |
 
-### Mediciones en asfalto plano
+Elegí **Sin autos** y **Sin gente** para comparar los vehículos. En Rivadavia y Olivera, doblá hacia la avenida con **A**. Usá **C** para ver la trayectoria desde arriba. Con una rueda en pasto y otra en asfalto, el auto todavía puede desviarse hacia el lado con más agarre. Los daños, el desgaste y el agarre extremo siguen en desarrollo.
+
+### Aceleración y frenado a fondo
 
 | Vehículo | 0–50 km/h | 0–100 km/h | 80–0 km/h | 100–0 km/h |
 |---|---:|---:|---:|---:|
-| Familiar · FAM01 | 3,63 s | 8,71 s | 25,0 m | 38,9 m |
+| Familiar · FAM01 | 3,64 s | 8,71 s | 25,0 m | 38,9 m |
 | Deportivo · DEP01 | 2,35 s | 6,01 s | 21,1 m | 33,1 m |
-| Moto · MOT01 | 3,87 s | 15,14 s | 34,8 m | 54,2 m |
+| Moto · MOT01 | 3,83 s | 15,10 s | 34,0 m | 53,0 m |
 
-Para repetirlas, elegí **Rivadavia y Olivera**, **Sin autos** y **Sin gente**. Medimos con Shift en recta, desde que se pulsa la tecla y usando la velocidad sobre el piso (**Real** en F3). Las cifras excluyen la reacción del jugador. El tablero toma el giro de las ruedas y puede diferir de la velocidad real al patinar. La adherencia al límite y los daños siguen en desarrollo.
+Medimos en asfalto plano con Shift, desde que se pulsa la tecla y usando la velocidad sobre el piso (**Real** en F3). Las cifras excluyen la reacción del jugador. El tablero toma el giro de las ruedas y puede diferir de la velocidad real al patinar.
 
 Para compartir un problema, tocá **F3** antes de sacar la captura o usá **Esc → Copiar diagnóstico** desde cualquiera de las dos vistas. **Ritmo ×1,00** indica que la simulación avanza en tiempo real.
 
