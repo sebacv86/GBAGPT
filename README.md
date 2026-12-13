@@ -1,19 +1,18 @@
 # GBAGPT · Gran Buenos Aires
 
-**[▶ Jugar GBA en el navegador · 0.4.2](https://sebacv86.github.io/GBAGPT/?v=0.4.2)**
+**[▶ Jugar GBA en el navegador · 0.4.3](https://sebacv86.github.io/GBAGPT/?v=0.4.3)**
 
 Recorré una Buenos Aires ficticia en 3D. Elegí **Rivadavia y Olivera**, un vehículo y **Jugar**. Acercate y mirá el vehículo para subir con **E**.
 
-## En qué hacer foco en la 0.4.2
+## En qué hacer foco en la 0.4.3
 
 | Estado | Qué probar | Resultado esperado |
 |---|---|---|
-| Listo | Mirá debajo del reloj y tocá F3 dos veces | Siempre ves FPS y ritmo. Los datos extra aparecen para la captura y se vuelven a ocultar |
-| Listo | Presioná X durante un willy y soltá las flechas | La moto vuelve al piso con el piloto en el asiento. En espacio libre conserva el rumbo y el avance |
-| Ajuste fino | Doblá en moto a 20–50 km/h | Deberías poder cerrar más la curva sin que la inclinación arranque de golpe |
-| Base para las cubiertas | En una avenida libre del juego, soltá Shift y doblá primero con W y después sin W | El vehículo debería seguir la curva sin cruzarse solo. El radio sigue creciendo con la velocidad |
+| Listo | Compará una vuelta en U a paso de persona con el familiar y el deportivo | El deportivo necesita algo más de espacio. La rueda delantera interior gira más que la exterior |
+| Ajuste fino | En moto, doblá a 10 km/h y repetí a 20–30 km/h | A baja velocidad manda el manubrio, con apoyo de piernas. Al acelerar, el piloto recoge los pies y la moto se inclina progresivamente |
+| Base para las cubiertas | Probá una curva amplia en asfalto sin Shift, con y sin W | Avisá si la cola se cruza sola o si deja de responder al volante. La adherencia al límite sigue en desarrollo |
 
-El modelo de neumáticos sigue en desarrollo. En esta etapa alcanza con detectar deslizamientos inesperados en asfalto. Todavía faltan los daños por pieza.
+Los tres vehículos jugables tienen nuevas medidas, masas y prestaciones. El conductor conserva su propio cuerpo físico. Los autos del tránsito cercano usan el mismo modelo de conducción que el jugador. La moto permite más giro con los pies apoyados. El estacionamiento automático y los daños por pieza siguen pendientes.
 
 Para compartir un problema, tocá **F3** antes de sacar la captura o usá **Esc → Copiar diagnóstico** desde cualquiera de las dos vistas. **Ritmo ×1,00** indica que la simulación avanza en tiempo real.
 
