@@ -2,13 +2,13 @@
 
 **[▶ Jugar GBA en el navegador](https://sebacv86.github.io/GBAGPT/)**
 
-Elegí el deportivo **DEP01**, el sedán **FAM01** o la moto **MOT01** y recorré una Buenos Aires ficticia en 3D. También podés empezar a pie.
+Recorré una Buenos Aires ficticia en 3D. Caminá entre los peatones o manejá el deportivo **DEP01**, el sedán **FAM01** o la moto **MOT01**.
 
 ![El deportivo estacionado en la avenida Rivadavia frente a la Aguja del Plata](./portada.jpg)
 
 ## Primera vuelta
 
-Arrancá en **Rivadavia y Olivera** y presioná **Jugar**. Mirá el vehículo y tocá **E** para subir. Mantené **W** para seguir derecho por Rivadavia hasta cruzar el Puente del Plata. Probá el mismo recorrido a las 21 con los faros encendidos.
+Arrancá en **Rivadavia y Olivera**. Elegí cuánta gente hay en la ciudad y presioná **Jugar**. Con **C** podés ver desde arriba cómo los peatones esperan el verde y cruzan las avenidas. Volvé con **C**, mirá el vehículo y tocá **E** para subir. Seguí por Rivadavia hasta el Puente del Plata. Probá el mismo recorrido a las 21 con los faros encendidos.
 
 | Control | Acción |
 |---|---|
@@ -22,8 +22,9 @@ Arrancá en **Rivadavia y Olivera** y presioná **Jugar**. Mirá el vehículo y 
 | Mouse | Mirar alrededor |
 | C y rueda | Alternar la vista dron y ajustar su altura |
 | M o Tab | Abrir el mapa y marcar un destino |
+| F3 | Ver FPS, pasos de simulación y peatones en cámara |
 | Esc y H | Abrir el menú y consultar los controles |
 
-**Versión 0.2** · Mapa de prueba con dos islas y seis lugares de partida. Incluye un vehículo por partida. Los peatones, el tránsito y los daños de carrocería quedan para próximas etapas.
+**Versión 0.3** · Dos islas, seis lugares de partida, semáforos activos y hasta 3.000 peatones repartidos por la ciudad. Se empieza con 1.400. Hay un vehículo por partida. El tránsito autónomo y el modelo de daños están pendientes.
 
 Necesitás una computadora con teclado, mouse y WebGL 2. Si querés jugar sin conexión, descargá `index.html` del repositorio y abrilo en el navegador.
