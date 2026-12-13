@@ -1,6 +1,6 @@
 # GBAGPT · Gran Buenos Aires
 
-**[▶ Jugar GBA en el navegador](https://sebacv86.github.io/GBAGPT/)**
+**[▶ Jugar GBA en el navegador · 0.4.1](https://sebacv86.github.io/GBAGPT/?v=0.4.1)**
 
 Recorré una Buenos Aires ficticia en 3D. Caminá por las dos islas, manejá por Rivadavia o cruzá el Puente del Plata en moto.
 
@@ -8,20 +8,23 @@ Recorré una Buenos Aires ficticia en 3D. Caminá por las dos islas, manejá por
 
 ## Primera vuelta
 
-Elegí **Rivadavia y Olivera**, dejá los 1.400 peatones y 80 autos iniciales y tocá **Jugar**. Usá **C** para mirar desde arriba cómo los conductores doblan y esperan el semáforo. Volvé con **C**, mirá tu vehículo y tocá **E** para subir. El menú permite empezar en seis lugares, a pie, con el deportivo **DEP01**, el sedán **FAM01** o la moto **MOT01**.
+Elegí **Rivadavia y Olivera**, seleccioná un vehículo y tocá **Jugar**. Mirá el vehículo y presioná **E** para subir. En la esquina, la línea blanca marca dónde detenerte antes de la senda. A la derecha, al otro lado del cruce, vas a ver el semáforo. En las avenidas una segunda luz repite la señal sobre la calzada.
 
 ## Probá la moto
 
-Salí desde parado. Mantené **↓** para echar el cuerpo atrás y acelerá a fondo con **Shift + W** para hacer un willy. Adelantá el peso con **↑** para bajar la rueda. Para frenar, soltá el acelerador y usá **S** o **Espacio**. Si mantenés la tecla medio segundo una vez detenido, la moto retrocede. En el menú de la moto también podés elegir acelerar con **↑** y mover el peso con **W/S**.
+A baja velocidad, doblá con **A** o **D**. El piloto acerca la pierna del lado de la curva al piso y la recoge al acercarse a los 22 km/h. A mayor velocidad, la inclinación es progresiva. Para hacer un willy, arrancá con **↓ + Shift + W**. Adelantá el peso con **↑** para bajar la rueda.
 
-| Control | Acción |
+## Controles
+
+| Tecla | Acción |
 |---|---|
 | W, A, S, D y Shift a pie | Caminar y correr |
 | E | Subir, cancelar la entrada, bajar a poca velocidad o levantar la moto |
+| X | A pie, traer el vehículo inicial a un lugar libre adelante. Al manejar, repararlo |
 | W y Shift + W | Acelerar de a poco o a fondo |
 | A y D | Doblar |
-| Espacio | Frenar |
-| S | En moto, frenar y retroceder. En auto, dar marcha atrás |
+| S o Espacio | Frenar. Mantené cualquiera medio segundo al detenerte para retroceder |
+| Shift + S o Shift + Espacio | Frenar a fondo sin activar la reversa. Sumá A o D para derrapar |
 | ↑ y ↓ en moto | Adelantar o atrasar el peso del piloto |
 | K, Q y B | Luces, bocina y sonido |
 | Mouse | Mirar alrededor |
@@ -30,6 +33,6 @@ Salí desde parado. Mantené **↓** para echar el cuerpo atrás y acelerá a fo
 | F3 | Ver rendimiento, peatones, autos y cruces |
 | Esc y H | Abrir el menú y consultar los controles |
 
-**Versión 0.4** · El tránsito admite hasta 144 autos y la ciudad hasta 3.000 peatones en esta prueba. Cada conductor cercano tiene su propio cuerpo físico y ocupa un asiento. Los autos en circulación aún no se pueden tomar. Quedan pendientes las rutinas, la propiedad de los vehículos y el modelo de daños detallado.
+La ciudad admite hasta 144 autos en circulación y 3.000 peatones en esta prueba. Los conductores cercanos y sus vehículos tienen cuerpos físicos independientes. Un choque fuerte puede hacer caer al piloto. La reparación actual conserva la velocidad y el rumbo. Todavía faltan los daños por pieza, las rutinas y la propiedad de los vehículos.
 
 Necesitás una computadora con teclado, mouse y WebGL 2. Para jugar sin conexión, descargá `index.html` de este repositorio y abrilo en el navegador.
