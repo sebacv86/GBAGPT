@@ -1,18 +1,26 @@
 # GBAGPT · Gran Buenos Aires
 
-**[▶ Jugar GBA en el navegador · 0.4.4](https://sebacv86.github.io/GBAGPT/?v=0.4.4)**
+**[▶ Jugar GBA en el navegador · 0.4.5](https://sebacv86.github.io/GBAGPT/?v=0.4.5)**
 
 Recorré una Buenos Aires ficticia en 3D. Elegí **Rivadavia y Olivera**, un vehículo y **Jugar**. Acercate y mirá el vehículo para subir con **E**.
 
-## En qué hacer foco en la 0.4.4
+## En qué hacer foco en la 0.4.5
 
 | Estado | Qué probar | Resultado esperado |
 |---|---|---|
-| Listo | En moto, frená con S o Espacio y mantené la tecla medio segundo más | El piloto retrocede caminando a unos 4 km/h. El tablero indica N. Con Shift, la moto queda frenada |
-| Ajuste de manejo | Compará W + A con Shift + W + A desde parado | Con Shift, el deportivo puede sostener un trompo. El familiar cierra más el giro. La moto cruza la cola y recupera agarre al dar la vuelta |
-| Base para las cubiertas | Con F3, compará el velocímetro con la lectura **Real** en recta y durante un trompo | En recta a velocidad estable coinciden aproximadamente. Al patinar las ruedas traseras del deportivo, el tablero puede marcar bastante más |
+| Listo | Compará la salida en recta con W y con Shift + W | Los tres aceleran progresivamente y hacen los cambios más tarde a fondo. La moto gana velocidad rápido al arrancar y tarda más en pasar de 60 a 100 km/h |
+| Ajuste fino | A 80 km/h soltá W y frená sin doblar, primero con S y luego con Shift + S | Con Shift la distancia se acorta. Espacio tiene la misma respuesta que S |
+| Base para las cubiertas | Desde parado, probá Shift + W + A y después repetí una salida en moto con ↓ + Shift + W | El deportivo sostiene el trompo, la moto recupera agarre al dar la vuelta y el piloto puede levantar la rueda delantera al llevar el peso atrás |
 
-Para tener espacio, elegí **Sin autos** y **Sin gente** en Rivadavia y Olivera. Salí hacia la avenida con **A**. Probá también **A** y **Shift + A** en moto a unos 50 km/h para comparar la rapidez con que se inclina. El agarre al límite y el comportamiento sobre distintos pisos siguen en desarrollo.
+### Mediciones en asfalto plano
+
+| Vehículo | 0–50 km/h | 0–100 km/h | 80–0 km/h | 100–0 km/h |
+|---|---:|---:|---:|---:|
+| Familiar · FAM01 | 3,63 s | 8,71 s | 25,0 m | 38,9 m |
+| Deportivo · DEP01 | 2,35 s | 6,01 s | 21,1 m | 33,1 m |
+| Moto · MOT01 | 3,87 s | 15,14 s | 34,8 m | 54,2 m |
+
+Para repetirlas, elegí **Rivadavia y Olivera**, **Sin autos** y **Sin gente**. Medimos con Shift en recta, desde que se pulsa la tecla y usando la velocidad sobre el piso (**Real** en F3). Las cifras excluyen la reacción del jugador. El tablero toma el giro de las ruedas y puede diferir de la velocidad real al patinar. La adherencia al límite y los daños siguen en desarrollo.
 
 Para compartir un problema, tocá **F3** antes de sacar la captura o usá **Esc → Copiar diagnóstico** desde cualquiera de las dos vistas. **Ritmo ×1,00** indica que la simulación avanza en tiempo real.
 
