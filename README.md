@@ -1,21 +1,21 @@
 # GBAGPT · Gran Buenos Aires
 
-**[▶ Jugar GBA en el navegador · 0.4.26](https://sebacv86.github.io/GBAGPT/?v=0.4.26)**
+**[▶ Jugar GBA en el navegador · 0.4.27](https://sebacv86.github.io/GBAGPT/?v=0.4.27)**
 
 Recorré una Buenos Aires ficticia en 3D. Elegí **Rivadavia y Olivera**, un vehículo y **Jugar**. Acercate y mirá el vehículo para subir con **E**.
 
-## En qué hacer foco en la 0.4.26
+## En qué hacer foco en la 0.4.27
 
-Probá las huellas de cada cubierta en Av. Rivadavia. Podés elegir el DEP01, el FAM01 o la MOT01 y mirar el pavimento con el dron (**C**).
+El [ensayo de Bacacay](https://sebacv86.github.io/GBAGPT/?v=0.4.27&ensayo=cartel) empieza junto a la esquina del Corralón. Dejá que el auto toque el poste, frená y usá **C** para verlo desde arriba.
 
 | Estado | Qué probar | Resultado esperado |
 |---|---|---|
-| Listo | [Frená desde 90 km/h](https://sebacv86.github.io/GBAGPT/?v=0.4.26&ensayo=huellas) con **Shift + Espacio** | En los autos las cubiertas que soportan más carga dejan marcas más oscuras. Al detenerte, el humo se disipa |
-| Ajuste fino | [Frená desde 60 km/h](https://sebacv86.github.io/GBAGPT/?v=0.4.26&ensayo=huellas&kmh=60) con **Espacio** y repetí con **Shift + Espacio** | La frenada normal deja señales más tenues. El humo aparece con el deslizamiento más intenso |
-| Listo | [Arrancá desde parado](https://sebacv86.github.io/GBAGPT/?v=0.4.26&ensayo=huellas&kmh=0) con **Shift + W + D** | Al comenzar a patinar marca atrás el DEP01, adelante el FAM01 y atrás la moto |
-| Base para próximos cambios | Probá una frenada con una rueda en el pasto | Cada rueda usa su propio apoyo. El pasto queda libre de marcas de goma |
+| Listo | [Salida a 12 km/h](https://sebacv86.github.io/GBAGPT/?v=0.4.27&ensayo=cartel&kmh=12) | El cartel permanece de pie y detiene el auto |
+| Ajuste fino | [Salida a 30 km/h](https://sebacv86.github.io/GBAGPT/?v=0.4.27&ensayo=cartel) | El poste cede y la placa conserva nombre y flecha. Puede apoyarse sobre el auto |
+| Listo | [Salida a 50 km/h](https://sebacv86.github.io/GBAGPT/?v=0.4.27&ensayo=cartel&kmh=50) y usar **X** tras frenar | El auto se repara y el cartel sigue donde cayó |
+| Base para la ciudad | Volvé a la pantalla de inicio y jugá otra vez | En la partida nueva el cartel vuelve a su posición original |
 
-Las marcas son del vehículo del jugador y duran hasta 24 segundos de juego. La simulación de las cubiertas sigue igual. Para comparar cuánto entra el volante, usá el [ensayo desde el asiento](https://sebacv86.github.io/GBAGPT/?v=0.4.26&ensayo=volante).
+El cálculo depende de la velocidad con la que empujás el poste. Un roce paralelo apenas lo carga. También podés volver al [ensayo de huellas](https://sebacv86.github.io/GBAGPT/?v=0.4.27&ensayo=huellas).
 
 ### Aceleración y frenado a fondo
 
