@@ -1,20 +1,20 @@
 # GBAGPT · Gran Buenos Aires
 
-**[▶ Jugar GBA en el navegador · 0.4.40](https://sebacv86.github.io/GBAGPT/?v=0.4.40)**
+**[▶ Jugar GBA en el navegador · 0.4.41](https://sebacv86.github.io/GBAGPT/?v=0.4.41)**
 
 Recorré una Buenos Aires ficticia en 3D. Elegí **Rivadavia y Olivera**, un vehículo y **Jugar**. Acercate y mirá el vehículo para subir con **E**.
 
-## En qué hacer foco en la 0.4.40
+## En qué hacer foco en la 0.4.41
 
-En el Corralón elegí un auto y dejá que llegue al muro. Una vez detenido, la cámara pasa al costado. Podés examinar el habitáculo con **0** y las ruedas desde arriba con **C**.
+En el Corralón elegí el DEP01 o el FAM01. Esperá que termine el impacto contra el muro y mirá el aviso de salida.
 
 | Estado | Qué probar | Resultado esperado |
 |---|---|---|
-| Listo | [Choque frontal a 60 km/h](https://sebacv86.github.io/GBAGPT/?v=0.4.40&ensayo=choque) y [a 90](https://sebacv86.github.io/GBAGPT/?v=0.4.40&ensayo=choque&kmh=90) | Al dañarse la trompa, el soporte del volante y las butacas conservan su lugar |
-| Base para impactos sucesivos | [Choque a 130](https://sebacv86.github.io/GBAGPT/?v=0.4.40&ensayo=choque&kmh=130) y [a 200 km/h](https://sebacv86.github.io/GBAGPT/?v=0.4.40&ensayo=choque&kmh=200) | La rueda expuesta tiene contacto propio, aunque el centro de la trompa haya retrocedido más |
-| Listo | Repará con **X** desde el asiento | Las piezas y el perfil de colisión recuperan sus medidas iniciales |
+| Listo | [Choque a 60 km/h](https://sebacv86.github.io/GBAGPT/?v=0.4.41&ensayo=choque) | Al detenerte, un toque de **E** alcanza para salir |
+| Listo | [Choque a 90](https://sebacv86.github.io/GBAGPT/?v=0.4.41&ensayo=choque&kmh=90) o [a 130 km/h](https://sebacv86.github.io/GBAGPT/?v=0.4.41&ensayo=choque&kmh=130) | Con ambos marcos comprimidos, mantené **E** durante 1,5 segundos. Si soltás antes, se interrumpe |
+| Base para rescate | [Choque a 200 km/h](https://sebacv86.github.io/GBAGPT/?v=0.4.41&ensayo=choque&kmh=200) | Probá reparar con **X** adentro y salir normalmente. Con mando usá **A** para abrir |
 
-Quedan en ajuste algunos pliegues en los guardabarros y el estado de las puertas cuando se comprime el marco.
+La deformación de cada lado decide si se traba la puerta. En una esquina, si la otra está sana y hay lugar, el conductor usa esa salida.
 
 ### Aceleración y frenado a fondo
 
@@ -35,7 +35,7 @@ Para compartir un problema, tocá **F3** antes de sacar la captura o usá **Esc 
 | Tecla | Acción |
 |---|---|
 | W, A, S, D y Shift a pie | Caminar y correr |
-| E | Subir, cancelar la entrada, bajar a poca velocidad o levantar la moto |
+| E | Subir, cancelar la entrada, bajar a poca velocidad o levantar la moto. Si aparece el aviso de puerta trabada, mantené E durante 1,5 s con el auto detenido |
 | X | A pie, traer el vehículo inicial. Al conducir, repararlo y apoyar las ruedas en el piso con el conductor a bordo |
 | W y Shift + W | Acelerar de a poco o a fondo |
 | A y D | Doblar progresivamente |
