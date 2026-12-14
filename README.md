@@ -1,22 +1,14 @@
 # GBAGPT · Gran Buenos Aires
 
-**[▶ Jugar GBA en el navegador · 0.4.48](https://sebacv86.github.io/GBAGPT/?v=0.4.48)**
+**[▶ Jugar GBA en el navegador · 0.4.49](https://sebacv86.github.io/GBAGPT/?v=0.4.49)**
 
 Recorré una Buenos Aires ficticia en 3D. Elegí **Rivadavia y Olivera**, un vehículo y **Jugar**. Acercate y mirá el vehículo para subir con **E**.
 
-## En qué hacer foco en la 0.4.48
+## En qué hacer foco en la 0.4.49
 
-En el [ensayo de choque a 90 km/h](https://sebacv86.github.io/GBAGPT/?v=0.4.48&ensayo=choque&kmh=90), elegí **FAM01** y mirá la trompa de costado después del impacto.
-
-| Estado | Qué probar | Qué observar |
-|---|---|---|
-| Listo para probar | En vista exterior, alterná **V** después del golpe. Usá **0** para pasar a primera persona y volver. | El contorno celeste marca las superficies que detectan choques. Se oculta en primera persona. Con **X** vuelve la forma del auto sano. |
-| En ajuste | Compará el FAM01 y el DEP01 a [130 km/h](https://sebacv86.github.io/GBAGPT/?v=0.4.48&ensayo=choque&kmh=130). | Mirá cuánto sobresale el guardabarros respecto del contorno. Una diferencia grande que afecte un segundo golpe todavía requiere ajuste. |
-| Base para los próximos cambios | Observá **FPS** y **ritmo** durante una colisión. | Si el ritmo baja de ×1,00 aunque los FPS sigan altos, la simulación está tardando en completar los pasos. |
-
-También podés probar la reacción del conductor [en primera persona](https://sebacv86.github.io/GBAGPT/?v=0.4.48&ensayo=choque&vista=primera). El torso se desplaza por el impacto y vuelve al asiento. El cinturón se considera abrochado. Las lesiones siguen pendientes.
-
-**V** está disponible solamente en el ensayo de choque. La partida normal conserva la densidad de tránsito habitual.
+- **Cruce peatonal.** Abrí el [ensayo en Rivadavia y Olivera](https://sebacv86.github.io/GBAGPT/?v=0.4.49&ensayo=senda), pulsá **Jugar** y observá unos 12 segundos. El taxi llega por la izquierda, dobla, espera a que pasen los peatones y retoma la marcha. Con **C** lo ves desde arriba.
+- **Ciudad con tránsito.** En una partida normal elegí **A pie**. Fijate si los autos frenan con tiempo cuando te dirigís hacia la senda y si siguen avanzando cuando caminás por la vereda. Con verde, los autos que siguen derecho pueden cruzar en paralelo por carriles distintos.
+- **Cantidad de personas y autos.** Empezá con **2.500 peatones y 100 autos**. Volvé al inicio con **Esc** y subí una cantidad por vez. Con **F3** compará FPS y ritmo, especialmente al llegar a **10.000 peatones y 600 autos**. Las cantidades se reparten por toda la ciudad. El ritmo ideal es **×1,00**.
 
 ### Aceleración y frenado a fondo
 
@@ -57,6 +49,6 @@ Para compartir un problema, tocá **F3** antes de sacar la captura o usá **Esc 
 | F3 | Mostrar u ocultar los datos para capturas |
 | Esc y H | Abrir el menú y consultar los controles |
 
-La ciudad admite hasta 144 autos y 3.000 peatones en esta prueba. El conductor y el vehículo conservan cuerpos independientes. Si al usar X hay que moverlos para despejar un obstáculo, el vehículo se detiene en un lugar libre cercano.
+Podés elegir entre 0, 100, 300 y 600 autos de tránsito y entre 0, 2.500, 5.000 y 10.000 peatones. Tu vehículo se cuenta aparte. El conductor y el vehículo conservan cuerpos independientes. Si al usar X hay que moverlos para despejar un obstáculo, el vehículo se detiene en un lugar libre cercano.
 
 Necesitás una computadora con WebGL 2, teclado y mouse. También podés usar un mando con distribución estándar. En **H** encontrás los controles y la opción de vibración. Para jugar sin conexión, descargá `index.html` de este repositorio y abrilo en el navegador.
