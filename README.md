@@ -1,20 +1,20 @@
 # GBAGPT · Gran Buenos Aires
 
-**[▶ Jugar GBA en el navegador · 0.4.43](https://sebacv86.github.io/GBAGPT/?v=0.4.43)**
+**[▶ Jugar GBA en el navegador · 0.4.44](https://sebacv86.github.io/GBAGPT/?v=0.4.44)**
 
 Recorré una Buenos Aires ficticia en 3D. Elegí **Rivadavia y Olivera**, un vehículo y **Jugar**. Acercate y mirá el vehículo para subir con **E**.
 
-## En qué hacer foco en la 0.4.43
+## En qué hacer foco en la 0.4.44
 
-Probá contra el mismo muro con el DEP01 y el FAM01. El daño depende de cuánto se deforme la zona del motor.
+En el Corralón, esperá a que se detenga el auto y después retrocedé unos metros con **S**. Mirá el piso con **C**.
 
 | Estado | Qué probar | Resultado esperado |
 |---|---|---|
-| Listo | [60 km/h](https://sebacv86.github.io/GBAGPT/?v=0.4.43&ensayo=choque) | El radiador pierde refrigerante. El motor todavía entrega potencia |
-| En ajuste | [90 km/h](https://sebacv86.github.io/GBAGPT/?v=0.4.43&ensayo=choque&kmh=90) | El tablero muestra **Motor dañado**. Al retroceder con **S** se nota la pérdida de fuerza |
-| Listo | [130 km/h](https://sebacv86.github.io/GBAGPT/?v=0.4.43&ensayo=choque&kmh=130) o [200 km/h](https://sebacv86.github.io/GBAGPT/?v=0.4.43&ensayo=choque&kmh=200) | El motor se bloquea. **X** desde el asiento permite volver a arrancar |
+| Listo | [Choque frontal a 60 km/h](https://sebacv86.github.io/GBAGPT/?v=0.4.44&ensayo=choque) | El radiador pierde refrigerante. Al retroceder quedan gotas verdosas frente al auto |
+| Listo | [20 km/h](https://sebacv86.github.io/GBAGPT/?v=0.4.44&ensayo=choque&kmh=20) y [130 km/h](https://sebacv86.github.io/GBAGPT/?v=0.4.44&ensayo=choque&kmh=130) | A 20 el circuito sigue intacto. A 130 el motor queda bloqueado y el líquido gotea lentamente |
+| Ajuste visual | [Golpe trasero a 50 km/h](https://sebacv86.github.io/GBAGPT/?v=0.4.44&ensayo=tanque) | Al avanzar se distingue la mancha oscura de nafta que sale de la cola |
 
-El motor tiene volumen propio al quedar expuesto. En golpes extremos siguen en ajuste los bordes de la chapa que rodean los soportes.
+Con **X** desde el asiento se corta la pérdida. El líquido que ya estaba en la calle se seca gradualmente.
 
 ### Aceleración y frenado a fondo
 
