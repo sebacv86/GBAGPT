@@ -1,20 +1,22 @@
 # GBAGPT · Gran Buenos Aires
 
-**[▶ Jugar GBA en el navegador · 0.4.46](https://sebacv86.github.io/GBAGPT/?v=0.4.46)**
+**[▶ Jugar GBA en el navegador · 0.4.48](https://sebacv86.github.io/GBAGPT/?v=0.4.48)**
 
 Recorré una Buenos Aires ficticia en 3D. Elegí **Rivadavia y Olivera**, un vehículo y **Jugar**. Acercate y mirá el vehículo para subir con **E**.
 
-## En qué hacer foco en la 0.4.46
+## En qué hacer foco en la 0.4.48
 
-**El sonido sigue apagado al inicio.** Entrá con Jugar y presioná **B** antes del impacto. Podés volver al menú y cambiar la velocidad para escuchar otra vez.
+En el [ensayo de choque a 90 km/h](https://sebacv86.github.io/GBAGPT/?v=0.4.48&ensayo=choque&kmh=90), elegí **FAM01** y mirá la trompa de costado después del impacto.
 
-| Estado | Qué probar | Resultado esperado |
+| Estado | Qué probar | Qué observar |
 |---|---|---|
-| Listo | [Golpe a 20 km/h](https://sebacv86.github.io/GBAGPT/?v=0.4.46&ensayo=choque&kmh=20) y [a 60 km/h](https://sebacv86.github.io/GBAGPT/?v=0.4.46&ensayo=choque) | Cambian el peso del impacto y la duración del crujido |
-| Ajuste de sonido | [FAM01 a 90 km/h](https://sebacv86.github.io/GBAGPT/?v=0.4.46&ensayo=choque&kmh=90) | Se escucha la chapa y, si se quiebra un cristal, una segunda capa de vidrio |
-| Listo | [Alarma de un auto estacionado](https://sebacv86.github.io/GBAGPT/?v=0.4.46&ensayo=alarma) | El golpe y la alarma son independientes. Con **B** podés silenciar ambos |
+| Listo para probar | En vista exterior, alterná **V** después del golpe. Usá **0** para pasar a primera persona y volver. | El contorno celeste marca las superficies que detectan choques. Se oculta en primera persona. Con **X** vuelve la forma del auto sano. |
+| En ajuste | Compará el FAM01 y el DEP01 a [130 km/h](https://sebacv86.github.io/GBAGPT/?v=0.4.48&ensayo=choque&kmh=130). | Mirá cuánto sobresale el guardabarros respecto del contorno. Una diferencia grande que afecte un segundo golpe todavía requiere ajuste. |
+| Base para los próximos cambios | Observá **FPS** y **ritmo** durante una colisión. | Si el ritmo baja de ×1,00 aunque los FPS sigan altos, la simulación está tardando en completar los pasos. |
 
-El volumen relativo de los impactos y el sonido del motor siguen en ajuste.
+También podés probar la reacción del conductor [en primera persona](https://sebacv86.github.io/GBAGPT/?v=0.4.48&ensayo=choque&vista=primera). El torso se desplaza por el impacto y vuelve al asiento. El cinturón se considera abrochado. Las lesiones siguen pendientes.
+
+**V** está disponible solamente en el ensayo de choque. La partida normal conserva la densidad de tránsito habitual.
 
 ### Aceleración y frenado a fondo
 
