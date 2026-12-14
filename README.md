@@ -1,20 +1,20 @@
 # GBAGPT · Gran Buenos Aires
 
-**[▶ Jugar GBA en el navegador · 0.4.37](https://sebacv86.github.io/GBAGPT/?v=0.4.37)**
+**[▶ Jugar GBA en el navegador · 0.4.38](https://sebacv86.github.io/GBAGPT/?v=0.4.38)**
 
 Recorré una Buenos Aires ficticia en 3D. Elegí **Rivadavia y Olivera**, un vehículo y **Jugar**. Acercate y mirá el vehículo para subir con **E**.
 
-## En qué hacer foco en la 0.4.37
+## En qué hacer foco en la 0.4.38
 
-En este ensayo empezás a pie. Dejá pasar al auto y mirá la moto. Con **C** podés acercar el dron a la mancha. Con **F3** podés seguir el nivel de nafta.
+En los dos ensayos empezás a pie. Dejá correr la escena unos segundos. Para distinguir mejor las chispas elegí las **21:00** en la portada.
 
 | Estado | Qué probar | Resultado esperado |
 |---|---|---|
-| Listo | [Golpe lateral a 10 km/h](https://sebacv86.github.io/GBAGPT/?v=0.4.37&ensayo=deposito&kmh=10) | El golpe leve deja el depósito intacto |
-| Ajuste fino | [Golpe a 40 km/h](https://sebacv86.github.io/GBAGPT/?v=0.4.37&ensayo=deposito) | La moto cae, aparece un aviso y el nivel baja. Al inclinarse la moto también se mueve el origen de la pérdida |
-| Listo | Apretá **X** a pie, después **E** y **X** desde el asiento | La primera X trae la moto todavía averiada. La segunda repara el depósito y repone la nafta |
+| Listo | Deslizamiento a [20](https://sebacv86.github.io/GBAGPT/?v=0.4.38&ensayo=arrastre&kmh=20) y [55 km/h](https://sebacv86.github.io/GBAGPT/?v=0.4.38&ensayo=arrastre) | La moto recorre más distancia a 55. Emite chispas al rozar el piso y conserva la nafta |
+| Listo | [Golpe suave en el cordón](https://sebacv86.github.io/GBAGPT/?v=0.4.38&ensayo=deposito&kmh=10) | El tanque queda intacto |
+| Ajuste fino | [Golpe lateral a 40 km/h](https://sebacv86.github.io/GBAGPT/?v=0.4.38&ensayo=deposito) | El golpe abre la fuga. La moto cae y el roce alcanza el combustible. Se puede ver cómo baja la potencia con **F3** |
 
-Si se vacía el tanque, **W** deja de impulsar la moto. **S** sigue permitiendo retroceder con los pies.
+**X** a pie conserva el estado de la moto. **X** desde el asiento la repara. El fuego afecta al vehículo. Sigue pendiente el efecto sobre personas.
 
 ### Aceleración y frenado a fondo
 
