@@ -1,21 +1,21 @@
 # GBAGPT · Gran Buenos Aires
 
-**[▶ Jugar GBA en el navegador · 0.4.22](https://sebacv86.github.io/GBAGPT/?v=0.4.22)**
+**[▶ Jugar GBA en el navegador · 0.4.23](https://sebacv86.github.io/GBAGPT/?v=0.4.23)**
 
 Recorré una Buenos Aires ficticia en 3D. Elegí **Rivadavia y Olivera**, un vehículo y **Jugar**. Acercate y mirá el vehículo para subir con **E**.
 
-## En qué hacer foco en la 0.4.22
+## En qué hacer foco en la 0.4.23
 
-En el Corralón, cada prueba empieza con el auto ya volcado, el conductor adentro y el techo apoyado en el piso. Dejá los mandos libres y usá **F3** para leer qué vidrios están dañados.
+Las dos pruebas empiezan en el Corralón a 18 km/h. Lo que elegís en el menú es la velocidad del choque previo en la esquina trasera izquierda.
 
 | Estado | Qué probar | Resultado esperado |
 |---|---|---|
-| Listo | [Deslizar a 5 km/h](https://sebacv86.github.io/GBAGPT/?v=0.4.22&ensayo=techo&kmh=5) | El auto apenas avanza y los cristales quedan sanos |
-| Ajuste fino | [Deslizar a 15 km/h](https://sebacv86.github.io/GBAGPT/?v=0.4.22&ensayo=techo&kmh=15) y mirar con **0** | Aparece una grieta en el parabrisas. El habitáculo acompaña el vuelco y la cámara exterior conserva el horizonte |
-| Listo | [Deslizar a 40 km/h](https://sebacv86.github.io/GBAGPT/?v=0.4.22&ensayo=techo) y usar **X** desde el asiento | Se dañan varios cristales en distintas etapas. X apoya el auto en sus ruedas y lo repara junto con el conductor |
-| Base para otros daños | Mirá el auto de costado antes de repararlo | El techo se apoya en el piso, las ruedas quedan en el aire y el piloto conserva su lugar en el asiento |
+| Listo | [Choque previo a 30 km/h](https://sebacv86.github.io/GBAGPT/?v=0.4.23&ensayo=escape) y acelerar con **W** | El escape cuelga de un soporte y larga chispas al rozar el piso |
+| Listo | [Choque previo a 60 km/h](https://sebacv86.github.io/GBAGPT/?v=0.4.23&ensayo=escape&kmh=60) y mirar atrás con el mouse | La pieza se separa, resbala y queda en el piso |
+| Ajuste fino | Frenar con **Espacio**, salir otra vez y doblar | El brillo y la cantidad de chispas cambian con la presión y la velocidad del roce |
+| Base para otros daños | Comparar el DEP01 con el FAM01 y después usar **X** desde el asiento | El DEP01 tiene dos escapes independientes. El FAM01 tiene uno. La reparación recupera piezas y masa |
 
-El diagnóstico indica a qué distancia de arrastre se produjo el último daño de vidrio. Podés repetir el [roce lateral](https://sebacv86.github.io/GBAGPT/?v=0.4.22&ensayo=roce) y el [choque frontal](https://sebacv86.github.io/GBAGPT/?v=0.4.22&ensayo=choque).
+Usá **F3** para leer el estado de las piezas. También podés probar el [deslizamiento sobre el techo](https://sebacv86.github.io/GBAGPT/?v=0.4.23&ensayo=techo).
 
 ### Aceleración y frenado a fondo
 
