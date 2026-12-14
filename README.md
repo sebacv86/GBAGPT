@@ -1,22 +1,20 @@
 # GBAGPT · Gran Buenos Aires
 
-**[▶ Jugar GBA en el navegador · 0.4.8](https://sebacv86.github.io/GBAGPT/?v=0.4.8)**
+**[▶ Jugar GBA en el navegador · 0.4.9](https://sebacv86.github.io/GBAGPT/?v=0.4.9)**
 
 Recorré una Buenos Aires ficticia en 3D. Elegí **Rivadavia y Olivera**, un vehículo y **Jugar**. Acercate y mirá el vehículo para subir con **E**.
 
-## En qué hacer foco en la 0.4.8
+## En qué hacer foco en la 0.4.9
 
-Elegí **Moto · MOT01** en **Rivadavia y Olivera**. Podés usar **Sin autos** y **Sin gente** para ver mejor el movimiento.
+En **San Jacinto**, elegí **Deportivo · DEP01** y **Sin gente**. Subí con **E** y avanzá derecho por el pasto hacia la defensa de la costa. Después del impacto, retrocedé con **S** y girá la cámara con el mouse para mirar la trompa.
 
 | Estado | Qué probar | Resultado esperado |
 |---|---|---|
-| Listo | Después de un vuelco, esperá a que el piloto se levante. Caminá hasta la moto y usá E, o traela con X | El piloto vuelve a caminar, la moto sigue en el piso hasta que la levantes y podés volver a conducir |
-| Ajuste fino | Si la moto sigue de largo, mirá a quién sigue la cámara | El piloto queda a la vista mientras se desliza y se incorpora. El aviso queda arriba, fuera del centro de la acción |
-| Base para los daños | Observá el contacto de las manos y los pies con la calle, el cordón y las ruedas | Los brazos y las piernas se doblan al apoyar. Los choques de cada parte todavía no producen lesiones |
+| Listo | Bajá con E, alejate y traé el auto con X. Volvé a subir y apretá X | A pie conserva las abolladuras. Al conducir recupera la forma y apoya las ruedas en el piso con el conductor a bordo |
+| Ajuste fino | Compará un golpe de frente contra la defensa con uno de punta contra un poste | El primero pliega el frente a lo ancho. El segundo deja más sano el lado opuesto |
+| Base para la mecánica | Probá el mismo recorrido con el FAM01. Tocá F3 después del impacto | El diagnóstico muestra la zona del último golpe, el cambio de velocidad, la energía estimada y el máximo hundimiento acumulado |
 
-Una curva normal o una frenada aislada deberían ser recuperables. Si querés provocar una caída en el juego, podés probar con **Shift + S** a unos 80 km/h y alternar **A** y **D** cada 0,4 s. El resultado depende de la velocidad y del momento en que cambiás de lado.
-
-Durante la caída, el piloto conserva su movimiento y la moto sigue su propia trayectoria. Para volver a ponerse de pie, el piloto espera a bajar la velocidad y busca espacio. **E** y **X** quedan disponibles al recuperar el control. El manejo de la MOT01 conserva el ajuste de la 0.4.7.
+El daño se conserva en los autos del tránsito. La forma que interviene en el siguiente choque cambia con la carrocería. Quedan pendientes los efectos del daño en la dirección, las piezas desprendibles y la rotura de vidrios. La MOT01 conserva el manejo y las caídas de la versión anterior.
 
 ### Aceleración y frenado a fondo
 
