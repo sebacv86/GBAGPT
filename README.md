@@ -1,20 +1,22 @@
 # GBAGPT · Gran Buenos Aires
 
-**[▶ Jugar GBA en el navegador · 0.4.7](https://sebacv86.github.io/GBAGPT/?v=0.4.7)**
+**[▶ Jugar GBA en el navegador · 0.4.8](https://sebacv86.github.io/GBAGPT/?v=0.4.8)**
 
 Recorré una Buenos Aires ficticia en 3D. Elegí **Rivadavia y Olivera**, un vehículo y **Jugar**. Acercate y mirá el vehículo para subir con **E**.
 
-## En qué hacer foco en la 0.4.7
+## En qué hacer foco en la 0.4.8
 
-Elegí **MOT01** en **Rivadavia y Olivera**, **Sin autos** y **Sin gente**. Para comparar las curvas, soltá el acelerador al llegar a la misma velocidad en cada pasada.
+Elegí **Moto · MOT01** en **Rivadavia y Olivera**. Podés usar **Sin autos** y **Sin gente** para ver mejor el movimiento.
 
 | Estado | Qué probar | Resultado esperado |
 |---|---|---|
-| Listo | Si la moto queda volcada, incluso contra un cordón, soltá los mandos | El piloto se separa, desaparecen el tablero y «E · Bajar». La moto queda de costado. Acercate y usá E para levantarla o pedila con X |
-| Ajuste fino | A 45–50 km/h, girá con A o D y repetí con Shift | En el giro normal la inclinación entra de a poco. Con Shift el piloto se desplaza más hacia la curva y la dirección responde antes |
-| Base de equilibrio y agarre | Desde parado, mantené Shift + W + A o D. Soltá el giro al completar la media vuelta | La rueda trasera desliza al salir y recupera agarre al enderezar. Una corrección breve debería poder salvarse. Cambiar de lado repetidamente al frenar a fondo puede provocar una caída |
+| Listo | Después de un vuelco, esperá a que el piloto se levante. Caminá hasta la moto y usá E, o traela con X | El piloto vuelve a caminar, la moto sigue en el piso hasta que la levantes y podés volver a conducir |
+| Ajuste fino | Si la moto sigue de largo, mirá a quién sigue la cámara | El piloto queda a la vista mientras se desliza y se incorpora. El aviso queda arriba, fuera del centro de la acción |
+| Base para los daños | Observá el contacto de las manos y los pies con la calle, el cordón y las ruedas | Los brazos y las piernas se doblan al apoyar. Los choques de cada parte todavía no producen lesiones |
 
-El piloto y la moto siguen siendo cuerpos separados. La animación del cuerpo durante la caída es provisoria. En la moto, **W** pide hasta el 55 % del acelerador. Usá **Shift + W** para aprovechar toda la potencia.
+Una curva normal o una frenada aislada deberían ser recuperables. Si querés provocar una caída en el juego, podés probar con **Shift + S** a unos 80 km/h y alternar **A** y **D** cada 0,4 s. El resultado depende de la velocidad y del momento en que cambiás de lado.
+
+Durante la caída, el piloto conserva su movimiento y la moto sigue su propia trayectoria. Para volver a ponerse de pie, el piloto espera a bajar la velocidad y busca espacio. **E** y **X** quedan disponibles al recuperar el control. El manejo de la MOT01 conserva el ajuste de la 0.4.7.
 
 ### Aceleración y frenado a fondo
 
