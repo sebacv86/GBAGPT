@@ -1,16 +1,16 @@
 # GBAGPT · Gran Buenos Aires
 
-**[▶ Jugar GBA en el navegador · 0.4.53](https://sebacv86.github.io/GBAGPT/?v=0.4.53)**
+**[▶ Jugar GBA en el navegador · 0.4.54](https://sebacv86.github.io/GBAGPT/?v=0.4.54)**
 
 Recorré una Buenos Aires ficticia en 3D. Elegí **Rivadavia y Olivera**, un vehículo y **Jugar**. Acercate y mirá el vehículo para subir con **E**.
 
-## En qué hacer foco en la 0.4.53
+## En qué hacer foco en la 0.4.54
 
-- **Peatones.** Elegí Rivadavia y Olivera, 2.500 peatones y 100 autos. En dron (**C**), mirá una senda con gente esperando. Usá el clic central para ver la acción y el motivo de la espera. Fijate si los peatones dejan lugar en el cordón y si se frenan cuando un vehículo se desliza de costado hacia la senda.
-- **Tránsito.** Probá con 300 o 600 autos. Buscá una esquina sin semáforo y otra con una cola del otro lado. El primero de la fila debería avanzar cuando tenga lugar. Seleccioná un auto con el clic central y mirá el próximo giro, la distancia hasta la línea y la espera. Seguilo con **O** y volvé con **I**.
-- **Rendimiento.** Con 10.000 peatones y 600 autos, compará FPS y ritmo en [LowPoly](https://sebacv86.github.io/GBAGPT/?v=0.4.53&graficos=lowpoly&vehiculo=DEP01L) y [Original](https://sebacv86.github.io/GBAGPT/?v=0.4.53&graficos=original&vehiculo=DEP01L). Podés cambiar el estilo desde **Esc → Gráficos**. Si la ciudad se vuelve lenta, **F3** muestra el tiempo de cada tarea y cuántos autos esperan más de 30 o 60 segundos.
+- **Ritmo de la ciudad.** Elegí Corralón municipal, 07:30, DEP01, 10.000 peatones y 600 autos. Mirá si el ritmo se acerca a ×1,00 y si cambia después de dos o tres minutos. La densidad se reparte por la ciudad.
+- **Comparar estilos.** Alterná [Original](https://sebacv86.github.io/GBAGPT/?v=0.4.54&graficos=original&vehiculo=DEP01L) y [LowPoly](https://sebacv86.github.io/GBAGPT/?v=0.4.54&graficos=lowpoly&vehiculo=DEP01L) desde **Esc → Gráficos**. Para ver la diferencia en la cantidad de triángulos del auto, elegí el DEP01 normal. El DEP01L ya usa una malla liviana.
+- **Diagnóstico.** Pulsá **F3**. El paso y sus componentes ahora cubren el mismo segundo. La física espera a peatones y conductores, que calculan en paralelo. En **Esc → Copiar diagnóstico** se incluye el promedio del mayor de los dos tiempos en cada paso. La columna Resto incluye el tiempo que falta para completar el paso.
 
-La densidad elegida corresponde a toda la ciudad. En la carga máxima todavía pueden darse demoras largas y caídas del ritmo. La ficha muestra el tramo en curso. Los perfiles son ficticios y el conductor figura como dueño provisional hasta integrar domicilios, trabajos y viajes completos. La vida, la búsqueda y la munición son indicadores provisionales.
+Podés inspeccionar una persona o un auto con el clic central y seguirlos con **O**. Volvé con **I**. Se siguen afinando las filas en las esquinas. Los perfiles de la ficha y los propietarios son provisionales. Los viajes completos y los sistemas de vida, búsqueda y munición quedan pendientes.
 
 ### Aceleración y frenado a fondo
 
