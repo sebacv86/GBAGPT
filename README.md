@@ -1,14 +1,15 @@
 # GBAGPT · Gran Buenos Aires
 
-**[▶ Jugar GBA en el navegador · 0.4.49](https://sebacv86.github.io/GBAGPT/?v=0.4.49)**
+**[▶ Jugar GBA en el navegador · 0.4.50](https://sebacv86.github.io/GBAGPT/?v=0.4.50)**
 
 Recorré una Buenos Aires ficticia en 3D. Elegí **Rivadavia y Olivera**, un vehículo y **Jugar**. Acercate y mirá el vehículo para subir con **E**.
 
-## En qué hacer foco en la 0.4.49
+## En qué hacer foco en la 0.4.50
 
-- **Cruce peatonal.** Abrí el [ensayo en Rivadavia y Olivera](https://sebacv86.github.io/GBAGPT/?v=0.4.49&ensayo=senda), pulsá **Jugar** y observá unos 12 segundos. El taxi llega por la izquierda, dobla, espera a que pasen los peatones y retoma la marcha. Con **C** lo ves desde arriba.
-- **Ciudad con tránsito.** En una partida normal elegí **A pie**. Fijate si los autos frenan con tiempo cuando te dirigís hacia la senda y si siguen avanzando cuando caminás por la vereda. Con verde, los autos que siguen derecho pueden cruzar en paralelo por carriles distintos.
-- **Cantidad de personas y autos.** Empezá con **2.500 peatones y 100 autos**. Volvé al inicio con **Esc** y subí una cantidad por vez. Con **F3** compará FPS y ritmo, especialmente al llegar a **10.000 peatones y 600 autos**. Las cantidades se reparten por toda la ciudad. El ritmo ideal es **×1,00**.
+- **Compará la imagen.** Abrí [Original](https://sebacv86.github.io/GBAGPT/?v=0.4.50&graficos=original&vehiculo=DEP01L) o [LowPoly](https://sebacv86.github.io/GBAGPT/?v=0.4.50&graficos=lowpoly&vehiculo=DEP01L). Ambos enlaces eligen el mismo deportivo. Probá Rivadavia y Olivera a las **13:00**. Con **Esc → Gráficos** cambiá el estilo y retomá la partida. Mirá los bordes del auto, las marcas de la avenida y las sombras. Fijate también en los **FPS** y el **ritmo** mientras manejás.
+- **Compará los deportivos.** Mantené el mismo estilo y elegí **Deportivo Low Pol - DEP01L** o **Deportivo · DEP01** al iniciar. El primero tiene 2.930 triángulos, incluidas las cuatro ruedas. Comparten medidas, manejo y cálculo de daños.
+- **Cámaras.** En una curva, mové el mouse y soltalo. Al segundo empieza a volver detrás del vehículo. Probá **0** para primera persona, **C** para el dron y **L** para volar libremente. En **H → Cámara** podés regular la sensibilidad e invertir el eje vertical.
+- **Peatones y tránsito.** Mirá el [cruce de Rivadavia y Olivera](https://sebacv86.github.io/GBAGPT/?v=0.4.50&ensayo=senda) con el dron. Con **O** podés seguir a la persona más cercana al centro de la pantalla y con **I** volvés a tu personaje.
 
 ### Aceleración y frenado a fondo
 
@@ -41,10 +42,14 @@ Para compartir un problema, tocá **F3** antes de sacar la captura o usá **Esc 
 | ↑ y ↓ en moto | Adelantar o atrasar el peso. Para hacer un willy, arrancá con ↓ + Shift + W |
 | K y Q | Faros y bocina |
 | B | Activar o silenciar el sonido. Empieza apagado |
-| Mouse | Mirar alrededor |
+| Mouse | Girar la cámara. Al conducir vuelve sola después de 1 s sin mover el mouse |
 | 0 | Alternar entre primera persona y la vista anterior |
-| C | Activar el dron o volver a la vista anterior |
-| Rueda | Cambiar la altura del dron o la escala del mapa |
+| C y rueda | Activar el dron y cambiar su altura. La rueda también ajusta la escala del mapa |
+| Clic derecho a pie, Z y rueda | Mantener para apuntar, alternar la mira con Z y cambiar el aumento con la rueda |
+| L | Cámara libre. Volá con WASD, bajá con Q, subí con E y acelerá con Shift. Con P podés recorrer la escena en pausa |
+| O e I | Seguir al peatón o conductor cerca del centro de la pantalla y volver al jugador |
+| Esc → Gráficos | Alternar Original y LowPoly. La elección se guarda en el navegador |
+| H → Cámara | Ajustar sensibilidad e invertir el eje vertical |
 | M o Tab | Abrir el mapa y marcar un destino |
 | F3 | Mostrar u ocultar los datos para capturas |
 | Esc y H | Abrir el menú y consultar los controles |
