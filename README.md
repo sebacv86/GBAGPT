@@ -1,20 +1,21 @@
 # GBAGPT · Gran Buenos Aires
 
-**[▶ Jugar GBA en el navegador · 0.4.31](https://sebacv86.github.io/GBAGPT/?v=0.4.31)**
+**[▶ Jugar GBA en el navegador · 0.4.32](https://sebacv86.github.io/GBAGPT/?v=0.4.32)**
 
 Recorré una Buenos Aires ficticia en 3D. Elegí **Rivadavia y Olivera**, un vehículo y **Jugar**. Acercate y mirá el vehículo para subir con **E**.
 
-## En qué hacer foco en la 0.4.31
+## En qué hacer foco en la 0.4.32
 
-Esta versión prepara el dibujo de las piezas antes de arrancar. El punto a observar es el primer golpe de la partida. El indicador de **FPS y ritmo** sigue en la vista mínima.
+El [ensayo del tanque](https://sebacv86.github.io/GBAGPT/?v=0.4.32&ensayo=tanque) arranca con el auto en movimiento hacia atrás, en el Corralón Municipal. Si no tocás los mandos va a llegar al muro a la velocidad elegida. La cámara pasa al costado para mostrar el baúl.
 
 | Estado | Qué probar | Resultado esperado |
 |---|---|---|
-| Listo | [Alarma y choque con otro auto](https://sebacv86.github.io/GBAGPT/?v=0.4.31&ensayo=alarma) | Alrededor del tercer segundo el otro auto choca al estacionado. Se ve el daño en ambos y titilan las balizas |
-| Ajuste fino | [Chocar y volver a arrancar](https://sebacv86.github.io/GBAGPT/?v=0.4.31&ensayo=choque) | Al primer impacto las piezas aparecen sin esperar al cuadro siguiente para componer el modelo. **X** vuelve a armar el auto |
-| Base para el rendimiento | En una partida normal, mirá una avenida transitada desde el dron con **C** | Si chocan varios autos, cada uno conserva su propia deformación |
+| Listo | [Impacto a 20 km/h](https://sebacv86.github.io/GBAGPT/?v=0.4.32&ensayo=tanque&kmh=20) | Puede dañarse la carrocería, pero el tanque queda sano |
+| Ajuste fino | [Impacto a 50 km/h](https://sebacv86.github.io/GBAGPT/?v=0.4.32&ensayo=tanque), avanzá con **W** y mirá con **C** | Se ve un rastro que sale de atrás. El porcentaje del tablero indica cuánto queda |
+| Listo | [Impacto a 80 km/h](https://sebacv86.github.io/GBAGPT/?v=0.4.32&ensayo=tanque&kmh=80), esperá 30 segundos después del golpe | El motor deja de empujar. **X** al volante repara y vuelve a llenar el tanque |
+| Base para otros daños | Bajate con **E** y traé el auto con **X** | La pérdida sigue con el motor apagado y el traslado conserva el daño |
 
-Para seguir comparando el giro, el [ensayo de volante](https://sebacv86.github.io/GBAGPT/?v=0.4.31&ensayo=volante) sigue disponible a 30, 60 y 90 km/h.
+**Espacio** desde la salida permite evitar el choque. El vaciado está acelerado para la prueba y el juego. En esta versión, los charcos se secan a los 30 segundos.
 
 ### Aceleración y frenado a fondo
 
