@@ -1,15 +1,17 @@
 # GBAGPT · Gran Buenos Aires
 
-**[▶ Jugar GBA en el navegador · 0.4.51](https://sebacv86.github.io/GBAGPT/?v=0.4.51)**
+**[▶ Jugar GBA en el navegador · 0.4.52](https://sebacv86.github.io/GBAGPT/?v=0.4.52)**
 
 Recorré una Buenos Aires ficticia en 3D. Elegí **Rivadavia y Olivera**, un vehículo y **Jugar**. Acercate y mirá el vehículo para subir con **E**.
 
-## En qué hacer foco en la 0.4.51
+## En qué hacer foco en la 0.4.52
 
-- **Estabilidad al conducir.** En Rivadavia y Olivera, acelerá en recta y después hacé una curva suave. Mirá el borde del techo y el alerón. Con **0**, repetilo mirando el capó desde adentro. Probá también la moto. El ajuste vale para ambos estilos.
-- **Luz y materiales.** Elegí [LowPoly con el DEP01L](https://sebacv86.github.io/GBAGPT/?v=0.4.51&graficos=lowpoly&vehiculo=DEP01L) a las **13:00**. Mirá los ladrillos del cine, los árboles y el paso de los peatones entre sol y sombra. Desde **Esc → Gráficos** podés cambiar a [Original](https://sebacv86.github.io/GBAGPT/?v=0.4.51&graficos=original&vehiculo=DEP01L) sin reiniciar.
-- **Asfalto.** Con **C** activá el dron y ajustá su altura con la rueda. Seguí la avenida para ver las manchas y reparaciones de la calzada. El desgaste está concentrado en el centro de los carriles y conserva las marcas viales.
-- **Rendimiento.** Empezá con 2.500 personas y 100 autos. Si algo vibra, fijate si el ritmo se mantiene cerca de ×1,00 y si pasa en los dos estilos. Con **F3** podés incluir los detalles en una captura.
+- **Interfaz.** A pie y al subir con **E**, compará el tamaño de los paneles y la lectura de las calles. Al manejar, mirá la velocidad, el giro y las barras de los pedales. **H** abre la ayuda y **F3** el diagnóstico.
+- **Dron y seguimiento.** Pulsá **C** y mové la mira sobre un peatón o un auto. Hacé clic con el botón del medio, elegí **Seguir (O)** y volvé con **I**. Otro clic central sobre un lugar vacío cierra la ficha. Probalo debajo de un árbol y con el dron alto.
+- **Movimiento.** En dron, corré hacia abajo con **Shift + S**. En la vista de atrás, probá **S** para ver el paso hacia atrás. El minimapa queda orientado al norte en dron y gira con tu mirada en las demás vistas.
+- **Gráficos.** Probá [LowPoly con el DEP01L](https://sebacv86.github.io/GBAGPT/?v=0.4.52&graficos=lowpoly&vehiculo=DEP01L) a las **13:00** en Rivadavia y Olivera. Compará con [Original](https://sebacv86.github.io/GBAGPT/?v=0.4.52&graficos=original&vehiculo=DEP01L) desde **Esc → Gráficos**. Mirá las sombras, el color de las fachadas y los bordes del auto. El grano está en las texturas.
+
+El perfil de cada peatón es ficticio y estable. Su acción, próximo tramo y distancia se actualizan con la simulación. Los viajes completos, los turnos de trabajo y las combinaciones de transporte siguen pendientes. Por ahora el conductor del tránsito figura como dueño. El porcentaje de estado resume las averías y la potencia disponible. La vida, la búsqueda y la munición son indicadores provisionales.
 
 ### Aceleración y frenado a fondo
 
@@ -47,7 +49,8 @@ Para compartir un problema, tocá **F3** antes de sacar la captura o usá **Esc 
 | C y rueda | Activar el dron y cambiar su altura. La rueda también ajusta la escala del mapa |
 | Clic derecho a pie, Z y rueda | Mantener para apuntar, alternar la mira con Z y cambiar el aumento con la rueda |
 | L | Cámara libre. Volá con WASD, bajá con Q, subí con E y acelerá con Shift. Con P podés recorrer la escena en pausa |
-| O e I | Seguir al peatón o conductor cerca del centro de la pantalla y volver al jugador |
+| Clic central | Seleccionar un peatón o vehículo. Con el mouse capturado, apuntá al centro. En el dron usá la mira. Hacé clic central afuera para cerrar |
+| O e I | Seguir la selección y volver al jugador |
 | Esc → Gráficos | Alternar Original y LowPoly. La elección se guarda en el navegador |
 | H → Cámara | Ajustar sensibilidad e invertir el eje vertical |
 | M o Tab | Abrir el mapa y marcar un destino |
