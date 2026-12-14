@@ -1,21 +1,21 @@
 # GBAGPT · Gran Buenos Aires
 
-**[▶ Jugar GBA en el navegador · 0.4.24](https://sebacv86.github.io/GBAGPT/?v=0.4.24)**
+**[▶ Jugar GBA en el navegador · 0.4.25](https://sebacv86.github.io/GBAGPT/?v=0.4.25)**
 
 Recorré una Buenos Aires ficticia en 3D. Elegí **Rivadavia y Olivera**, un vehículo y **Jugar**. Acercate y mirá el vehículo para subir con **E**.
 
-## En qué hacer foco en la 0.4.24
+## En qué hacer foco en la 0.4.25
 
-Empezá a pie junto al auto en el [ensayo de la alarma](https://sebacv86.github.io/GBAGPT/?v=0.4.24&ensayo=alarma). Esperá unos tres segundos a que lo choque otro conductor.
+Para sentir el inicio del giro, abrí el [ensayo de volante en Av. Rivadavia](https://sebacv86.github.io/GBAGPT/?v=0.4.25&ensayo=volante). Arrancás en primera persona a 60 km/h. Elegí el DEP01 o el FAM01. Podés cambiar la velocidad de partida en el menú.
 
 | Estado | Qué probar | Resultado esperado |
 |---|---|---|
-| Listo | Mirá las balizas sin tocar nada | Titilan durante 16 segundos. El sonido empieza apagado |
-| Listo | Tocá **B** durante la alarma y alejate | El sonido acompaña los destellos y baja de volumen con la distancia. **B** vuelve a silenciarlo |
-| Listo | Subí con **E** o traé el vehículo con **X** a pie | La alarma se apaga. La carrocería conserva el daño hasta que uses **X** desde el asiento |
-| Base para otros autos | Usá **F3** y pausá con **P** | Se conserva el tiempo restante de la alarma y se interrumpe el audio |
+| Listo | Repetí desde la misma velocidad, primero **A** sola y después **Shift + A** | Con Shift el volante entra más rápido. La lectura de los primeros 50 ms queda debajo de FPS y ritmo |
+| Listo | [Girá a 90 km/h](https://sebacv86.github.io/GBAGPT/?v=0.4.25&ensayo=volante&kmh=90) con **Shift + D + Espacio** | El volante gira a la derecha al frenar. Al soltar D, el conductor puede contravolantear |
+| Ajuste fino | [Girá a 30 km/h](https://sebacv86.github.io/GBAGPT/?v=0.4.25&ensayo=volante&kmh=30) y volvé a tercera persona con **0** | Al sostener el giro se suaviza el refuerzo inicial |
+| Base para próximos daños | [Golpe nocturno de frente](https://sebacv86.github.io/GBAGPT/?v=0.4.25&ensayo=choque&kmh=30) | El haz cambia de dirección si una óptica queda colgada |
 
-En esta versión la alarma se aplica al auto inicial estacionado. El ensayo usa un FAM01 de tránsito con su propio conductor. Para comparar daños podés repetir el [ensayo de escape](https://sebacv86.github.io/GBAGPT/?v=0.4.24&ensayo=escape).
+El aumento del 30 % se mide frente al **Shift anterior**. El giro normal tiene su propia velocidad. Al llegar al tope de dirección, el volante se detiene. La lectura se muestra sólo en este ensayo. **F3** sigue disponible para los demás datos.
 
 ### Aceleración y frenado a fondo
 
