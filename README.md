@@ -1,20 +1,20 @@
 # GBAGPT · Gran Buenos Aires
 
-**[▶ Jugar GBA en el navegador · 0.4.42](https://sebacv86.github.io/GBAGPT/?v=0.4.42)**
+**[▶ Jugar GBA en el navegador · 0.4.43](https://sebacv86.github.io/GBAGPT/?v=0.4.43)**
 
 Recorré una Buenos Aires ficticia en 3D. Elegí **Rivadavia y Olivera**, un vehículo y **Jugar**. Acercate y mirá el vehículo para subir con **E**.
 
-## En qué hacer foco en la 0.4.42
+## En qué hacer foco en la 0.4.43
 
-En [Rivadavia](https://sebacv86.github.io/GBAGPT/?v=0.4.42&ensayo=rueda) elegí el auto y la rueda delantera. Mantené **W** durante cuatro segundos sin tocar el volante.
+Probá contra el mismo muro con el DEP01 y el FAM01. El daño depende de cuánto se deforme la zona del motor.
 
 | Estado | Qué probar | Resultado esperado |
 |---|---|---|
-| Listo | Izquierda y derecha dañadas | El auto se desvía al lado golpeado. **F3** muestra qué rueda perdió presión y su desalineación |
-| Listo | Auto sano o **X** antes de arrancar | El auto avanza en línea recta y recupera la aceleración |
-| En ajuste | [Choque frontal](https://sebacv86.github.io/GBAGPT/?v=0.4.42&ensayo=choque) | Probá la respuesta del auto tras dañar la trompa. Falta simular el aplastamiento directo del motor |
+| Listo | [60 km/h](https://sebacv86.github.io/GBAGPT/?v=0.4.43&ensayo=choque) | El radiador pierde refrigerante. El motor todavía entrega potencia |
+| En ajuste | [90 km/h](https://sebacv86.github.io/GBAGPT/?v=0.4.43&ensayo=choque&kmh=90) | El tablero muestra **Motor dañado**. Al retroceder con **S** se nota la pérdida de fuerza |
+| Listo | [130 km/h](https://sebacv86.github.io/GBAGPT/?v=0.4.43&ensayo=choque&kmh=130) o [200 km/h](https://sebacv86.github.io/GBAGPT/?v=0.4.43&ensayo=choque&kmh=200) | El motor se bloquea. **X** desde el asiento permite volver a arrancar |
 
-En [el ensayo de volante](https://sebacv86.github.io/GBAGPT/?v=0.4.42&ensayo=volante) sigue disponible la comparación de **A/D** con y sin **Shift**.
+El motor tiene volumen propio al quedar expuesto. En golpes extremos siguen en ajuste los bordes de la chapa que rodean los soportes.
 
 ### Aceleración y frenado a fondo
 
