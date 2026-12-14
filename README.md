@@ -1,21 +1,21 @@
 # GBAGPT · Gran Buenos Aires
 
-**[▶ Jugar GBA en el navegador · 0.4.18](https://sebacv86.github.io/GBAGPT/?v=0.4.18)**
+**[▶ Jugar GBA en el navegador · 0.4.19](https://sebacv86.github.io/GBAGPT/?v=0.4.19)**
 
 Recorré una Buenos Aires ficticia en 3D. Elegí **Rivadavia y Olivera**, un vehículo y **Jugar**. Acercate y mirá el vehículo para subir con **E**.
 
-## En qué hacer foco en la 0.4.18
+## En qué hacer foco en la 0.4.19
 
-Para comparar el volante, elegí **San Jacinto**, **Sin gente** y **Sin autos**. Subí con **E** y tocá **0** para ver la marca del aro.
+Elegí **21:00**, un auto y **Jugar**. En estas dos pruebas arrancás al volante. Dejá los mandos libres hasta el choque y usá **F3** para ver el estado de cada faro.
 
 | Estado | Qué probar | Resultado esperado |
 |---|---|---|
-| Listo | A 60 km/h, tocá **Shift + A** o **Shift + D**. Repetí sin Shift | El primer movimiento del volante con Shift es un 30 % mayor que en la 0.4.17. Conserva el tope mecánico de cada auto |
-| Ajuste fino | A 90 km/h, iniciá la curva con **Shift + D + Espacio** y soltá solo el freno | El volantazo es breve y sigue hacia la derecha mientras sostengas D. La cola puede deslizar. También podés sumar Shift cuando ya estás doblando |
-| Listo | [Abrí el ensayo de choque a 60 km/h](https://sebacv86.github.io/GBAGPT/?v=0.4.18&ensayo=choque), elegí un auto, pulsá **Jugar** y dejá los mandos libres | Empezás al volante a unos 62 km/h. En un segundo llegás a la pared a 60. Mirá la trompa con **C** y consultá **F3**. Con **X** desde el asiento se repara el auto |
-| Base para otros daños | En una partida común, compará un golpe de frente y uno de esquina contra un poste | El capó se pliega del lado del contacto y el paragolpes conserva la forma al soltarse. Los guardabarros ceden alrededor de las ruedas |
+| Listo | [Chocar a 30 km/h](https://sebacv86.github.io/GBAGPT/?v=0.4.19&ensayo=choque&kmh=30). Después retrocedé con **S** para mirar la luz contra la pared | Las ópticas se aflojan y titilan de manera independiente. Con **K** apagás y prendés las luces |
+| Listo | [Repetir a 60 km/h](https://sebacv86.github.io/GBAGPT/?v=0.4.19&ensayo=choque). Mirá la trompa con **C** y usá **X** desde el asiento | Las dos ópticas se desprenden y se apagan. La reparación recupera ambas piezas y sus luces |
+| Ajuste fino | En una partida común, golpeá de costado una esquina de la trompa | Cada óptica responde a sus dos soportes. Puede dañarse una sola |
+| Base para otros daños | Compará los dos autos. Probá frenar desde el inicio con **Shift + Espacio** | Los daños dependen del golpe real. Si llegás a detenerte antes de la pared, los faros quedan sanos |
 
-El refuerzo inicial es para autos. La moto conserva su manejo. El golpe en el Corralón Municipal se puede evitar si frenás desde el inicio con **Shift + Espacio**. También sigue disponible el [ensayo de puerta dañada](https://sebacv86.github.io/GBAGPT/?v=0.4.18&ensayo=puerta).
+Se mantiene el volantazo de la 0.4.18. En primera persona (**0**), con **Shift + A/D** los dos autos giran el volante un 30 % más al inicio que en la 0.4.17. También podés [probar la puerta sin traba](https://sebacv86.github.io/GBAGPT/?v=0.4.19&ensayo=puerta).
 
 ### Aceleración y frenado a fondo
 
