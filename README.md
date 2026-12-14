@@ -1,20 +1,22 @@
 # GBAGPT · Gran Buenos Aires
 
-**[▶ Jugar GBA en el navegador · 0.4.10](https://sebacv86.github.io/GBAGPT/?v=0.4.10)**
+**[▶ Jugar GBA en el navegador · 0.4.11](https://sebacv86.github.io/GBAGPT/?v=0.4.11)**
 
 Recorré una Buenos Aires ficticia en 3D. Elegí **Rivadavia y Olivera**, un vehículo y **Jugar**. Acercate y mirá el vehículo para subir con **E**.
 
-## En qué hacer foco en la 0.4.10
+## En qué hacer foco en la 0.4.11
 
-En el juego, elegí **Familiar · FAM01** o **Deportivo · DEP01**. Para la primera prueba usá **Sin autos** y **Sin gente**. Podés activar **F3** para ver los ángulos de las ruedas que quedaron torcidas. DI y DD son las delanteras izquierda y derecha. TI y TD son las traseras.
+En **San Jacinto**, elegí **DEP01**, **Sin gente** y **Sin autos**. Subí con **E** y avanzá hacia la defensa de la costa. En el ensayo de esta versión, el choque frontal a unos 85 km/h pinchó las dos ruedas delanteras. Probá también con el **FAM01**.
 
 | Estado | Qué probar | Resultado esperado |
 |---|---|---|
-| Listo | Con el auto dañado, apretá X al volante y acelerá en una recta sin girar | Se recuperan los cuatro apoyos, desaparece el aviso de desalineación de F3 y el auto vuelve a ir derecho |
-| Ajuste fino | En una calle despejada, golpeá con una sola punta del frente un poste y después avanzá con W sin A ni D. Repetí con la otra punta | Si el golpe alcanza la rueda, cambia la trayectoria. Al cambiar de lado también debería cambiar el sentido del desvío |
-| Base para las averías | Compará un toque leve con un golpe fuerte en la misma esquina | Puede haber chapa abollada con la dirección intacta. Si cede el anclaje de la rueda, cambia el manejo |
+| Listo | Bajate, traé el auto con X y volvé a subir. Apretá X otra vez | A pie, el auto conserva los pinchazos. Al volante, X repara las cubiertas, la alineación y la chapa |
+| Ajuste fino | Golpeá una sola punta contra un poste y soltá el acelerador en una recta | Al perder presión, esa esquina queda más baja y el auto pierde velocidad más rápido. Un toque leve puede abollar el paragolpes sin pinchar |
+| Base para choques múltiples | Con tránsito activo, observá el ritmo después de un choque. F3 muestra los datos para capturas | La física de las ruedas también se aplica al tránsito cercano. El objetivo es mantener el ritmo cerca de ×1,00 |
 
-La IA usa las mismas fuerzas por rueda que el jugador. Traer el auto con **X** a pie conserva el daño. Los pinchazos, el desprendimiento de piezas y la rotura de vidrios siguen pendientes.
+**F3** identifica las ruedas afectadas. DI y DD son las delanteras izquierda y derecha. TI y TD son las traseras. Una rueda puede estar desalineada y conservar la presión.
+
+La pérdida de presión por impacto es inmediata en estos dos autos. Quedan pendientes las pérdidas graduales, las piezas desprendibles y la rotura de vidrios.
 
 ### Aceleración y frenado a fondo
 
