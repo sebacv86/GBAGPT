@@ -1,21 +1,21 @@
 # GBAGPT · Gran Buenos Aires
 
-**[▶ Jugar GBA en el navegador · 0.4.17](https://sebacv86.github.io/GBAGPT/?v=0.4.17)**
+**[▶ Jugar GBA en el navegador · 0.4.18](https://sebacv86.github.io/GBAGPT/?v=0.4.18)**
 
 Recorré una Buenos Aires ficticia en 3D. Elegí **Rivadavia y Olivera**, un vehículo y **Jugar**. Acercate y mirá el vehículo para subir con **E**.
 
-## En qué hacer foco en la 0.4.17
+## En qué hacer foco en la 0.4.18
 
-Elegí **San Jacinto**, **Sin gente** y **Sin autos** para comparar los dos autos con espacio. Con **0** ves la marca superior del volante. Con **F3** podés comparar la velocidad real con la del tablero.
+Para comparar el volante, elegí **San Jacinto**, **Sin gente** y **Sin autos**. Subí con **E** y tocá **0** para ver la marca del aro.
 
 | Estado | Qué probar | Resultado esperado |
 |---|---|---|
-| Corregido | A 60 km/h, soltá W, doblá con **A** o **D** y sumá **Shift + Espacio** | El volante gira más hacia el lado que elegiste. Mientras sostengas la dirección, las manos siguen el giro aunque la cola derrape |
-| Ajuste fino | Soltá solo **Espacio**. Probá de nuevo a 90 km/h con el otro auto | El volante sigue tu orden. Cuando soltás la dirección, la asistencia puede contravolantear para recuperar la trayectoria |
-| Ajuste fino | Salí con **W** y probá una vuelta en U sin Shift | El acelerador y la dirección responden antes. Los pesos de los dos modelos se mantienen |
-| Base para otros daños | [Abrí el ensayo de puerta](https://sebacv86.github.io/GBAGPT/?v=0.4.17&ensayo=puerta), elegí un auto y tocá **Jugar** | La puerta derecha quedó sin traba tras un golpe lateral. Entrá y salí con **E**, mirá la bisagra y usá **X** desde el asiento para reparar |
+| Listo | A 60 km/h, tocá **Shift + A** o **Shift + D**. Repetí sin Shift | El primer movimiento del volante con Shift es un 30 % mayor que en la 0.4.17. Conserva el tope mecánico de cada auto |
+| Ajuste fino | A 90 km/h, iniciá la curva con **Shift + D + Espacio** y soltá solo el freno | El volantazo es breve y sigue hacia la derecha mientras sostengas D. La cola puede deslizar. También podés sumar Shift cuando ya estás doblando |
+| Listo | [Abrí el ensayo de choque a 60 km/h](https://sebacv86.github.io/GBAGPT/?v=0.4.18&ensayo=choque), elegí un auto, pulsá **Jugar** y dejá los mandos libres | Empezás al volante a unos 62 km/h. En un segundo llegás a la pared a 60. Mirá la trompa con **C** y consultá **F3**. Con **X** desde el asiento se repara el auto |
+| Base para otros daños | En una partida común, compará un golpe de frente y uno de esquina contra un poste | El capó se pliega del lado del contacto y el paragolpes conserva la forma al soltarse. Los guardabarros ceden alrededor de las ruedas |
 
-Un golpe lateral más fuerte puede arrancar la puerta. A pie, **X** trae el vehículo con sus daños. La deformación del frente en choques a 60 km/h sigue en revisión.
+El refuerzo inicial es para autos. La moto conserva su manejo. El golpe en el Corralón Municipal se puede evitar si frenás desde el inicio con **Shift + Espacio**. También sigue disponible el [ensayo de puerta dañada](https://sebacv86.github.io/GBAGPT/?v=0.4.18&ensayo=puerta).
 
 ### Aceleración y frenado a fondo
 
