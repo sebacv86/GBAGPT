@@ -1,20 +1,20 @@
 # GBAGPT · Gran Buenos Aires
 
-**[▶ Jugar GBA en el navegador · 0.4.9](https://sebacv86.github.io/GBAGPT/?v=0.4.9)**
+**[▶ Jugar GBA en el navegador · 0.4.10](https://sebacv86.github.io/GBAGPT/?v=0.4.10)**
 
 Recorré una Buenos Aires ficticia en 3D. Elegí **Rivadavia y Olivera**, un vehículo y **Jugar**. Acercate y mirá el vehículo para subir con **E**.
 
-## En qué hacer foco en la 0.4.9
+## En qué hacer foco en la 0.4.10
 
-En **San Jacinto**, elegí **Deportivo · DEP01** y **Sin gente**. Subí con **E** y avanzá derecho por el pasto hacia la defensa de la costa. Después del impacto, retrocedé con **S** y girá la cámara con el mouse para mirar la trompa.
+En el juego, elegí **Familiar · FAM01** o **Deportivo · DEP01**. Para la primera prueba usá **Sin autos** y **Sin gente**. Podés activar **F3** para ver los ángulos de las ruedas que quedaron torcidas. DI y DD son las delanteras izquierda y derecha. TI y TD son las traseras.
 
 | Estado | Qué probar | Resultado esperado |
 |---|---|---|
-| Listo | Bajá con E, alejate y traé el auto con X. Volvé a subir y apretá X | A pie conserva las abolladuras. Al conducir recupera la forma y apoya las ruedas en el piso con el conductor a bordo |
-| Ajuste fino | Compará un golpe de frente contra la defensa con uno de punta contra un poste | El primero pliega el frente a lo ancho. El segundo deja más sano el lado opuesto |
-| Base para la mecánica | Probá el mismo recorrido con el FAM01. Tocá F3 después del impacto | El diagnóstico muestra la zona del último golpe, el cambio de velocidad, la energía estimada y el máximo hundimiento acumulado |
+| Listo | Con el auto dañado, apretá X al volante y acelerá en una recta sin girar | Se recuperan los cuatro apoyos, desaparece el aviso de desalineación de F3 y el auto vuelve a ir derecho |
+| Ajuste fino | En una calle despejada, golpeá con una sola punta del frente un poste y después avanzá con W sin A ni D. Repetí con la otra punta | Si el golpe alcanza la rueda, cambia la trayectoria. Al cambiar de lado también debería cambiar el sentido del desvío |
+| Base para las averías | Compará un toque leve con un golpe fuerte en la misma esquina | Puede haber chapa abollada con la dirección intacta. Si cede el anclaje de la rueda, cambia el manejo |
 
-El daño se conserva en los autos del tránsito. La forma que interviene en el siguiente choque cambia con la carrocería. Quedan pendientes los efectos del daño en la dirección, las piezas desprendibles y la rotura de vidrios. La MOT01 conserva el manejo y las caídas de la versión anterior.
+La IA usa las mismas fuerzas por rueda que el jugador. Traer el auto con **X** a pie conserva el daño. Los pinchazos, el desprendimiento de piezas y la rotura de vidrios siguen pendientes.
 
 ### Aceleración y frenado a fondo
 
