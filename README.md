@@ -1,19 +1,21 @@
 # GBAGPT · Gran Buenos Aires
 
-**[▶ Jugar GBA en el navegador · 0.4.34](https://sebacv86.github.io/GBAGPT/?v=0.4.34)**
+**[▶ Jugar GBA en el navegador · 0.4.35](https://sebacv86.github.io/GBAGPT/?v=0.4.35)**
 
 Recorré una Buenos Aires ficticia en 3D. Elegí **Rivadavia y Olivera**, un vehículo y **Jugar**. Acercate y mirá el vehículo para subir con **E**.
 
-## En qué hacer foco en la 0.4.34
+## En qué hacer foco en la 0.4.35
 
-La esquina superior derecha conserva **FPS** y **Ritmo**. Los FPS cuentan imágenes y el ritmo indica cuánto avanzó la simulación en relación con el tiempo real. Un ritmo de ×1,00 equivale a 60 pasos físicos por segundo.
+Si tenés un joystick con mapeo estándar, presioná un botón dentro de la página. En **H** podés alternar entre **Teclado** y **Mando**. Los nombres de los botones corresponden a la distribución de Xbox.
 
 | Estado | Qué probar | Resultado esperado |
 |---|---|---|
-| Listo | [Arrancar en primera persona](https://sebacv86.github.io/GBAGPT/?v=0.4.34&ensayo=volante) y tomar una captura al doblar | Un retraso en el dibujo afecta al contador de FPS. El ritmo se calcula con la hora en que la física terminó los pasos |
-| Listo | Pausar con **P**, avanzar con **.** y reanudar con **P** | Los pasos manuales y el tiempo en pausa quedan fuera de la lectura |
-| Ajuste fino | [Chocar de atrás](https://sebacv86.github.io/GBAGPT/?v=0.4.34&ensayo=tanque) y mirar el primer segundo | La cámara mantiene el choque a la vista. Con **F3** podés ver los pasos por segundo y el cuadro más lento |
-| Base para el rendimiento | Jugar con tránsito y la densidad más alta | Si el motor pierde tiempo de verdad, el ritmo lo refleja aunque el dibujo siga fluido |
+| Listo en pruebas simuladas | [Arrancar desde cero](https://sebacv86.github.io/GBAGPT/?v=0.4.35&ensayo=huellas&kmh=0) con **RT** a distinta presión | El acelerador sube gradualmente. **LT** frena y **B** retrocede |
+| Ajuste fino | [Volante a 60 km/h](https://sebacv86.github.io/GBAGPT/?v=0.4.35&ensayo=volante), mover la palanca izquierda y repetir con **RB** | RB es el equivalente de Shift y permite un giro inicial más cerrado |
+| Ajuste fino | En la moto, acelerá con **RB + RT** y llevá la palanca izquierda hacia atrás | El piloto carga el peso atrás. Si lo llevás hacia adelante, vuelve a cargar la rueda delantera |
+| Requiere un mando físico | Chocar y volver a probar tras desactivar la vibración desde **H** | En mandos y navegadores compatibles se siente un pulso al impactar. Se puede apagar sin silenciar el juego |
+
+Con **A** subís y bajás, con **X** traés o reparás el vehículo y con **Y** cambiás la vista en primera persona. El teclado y el mouse siguen disponibles.
 
 ### Aceleración y frenado a fondo
 
@@ -56,4 +58,4 @@ Para compartir un problema, tocá **F3** antes de sacar la captura o usá **Esc 
 
 La ciudad admite hasta 144 autos y 3.000 peatones en esta prueba. El conductor y el vehículo conservan cuerpos independientes. Si al usar X hay que moverlos para despejar un obstáculo, el vehículo se detiene en un lugar libre cercano.
 
-Necesitás una computadora con teclado, mouse y WebGL 2. Para jugar sin conexión, descargá `index.html` de este repositorio y abrilo en el navegador.
+Necesitás una computadora con WebGL 2, teclado y mouse. También podés usar un mando con distribución estándar. En **H** encontrás los controles y la opción de vibración. Para jugar sin conexión, descargá `index.html` de este repositorio y abrilo en el navegador.
