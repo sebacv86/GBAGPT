@@ -1,21 +1,23 @@
 # GBAGPT · Gran Buenos Aires
 
-**[▶ Jugar GBA en el navegador · 0.4.19](https://sebacv86.github.io/GBAGPT/?v=0.4.19)**
+**[▶ Jugar GBA en el navegador · 0.4.20](https://sebacv86.github.io/GBAGPT/?v=0.4.20)**
 
 Recorré una Buenos Aires ficticia en 3D. Elegí **Rivadavia y Olivera**, un vehículo y **Jugar**. Acercate y mirá el vehículo para subir con **E**.
 
-## En qué hacer foco en la 0.4.19
+## En qué hacer foco en la 0.4.20
 
-Elegí **21:00**, un auto y **Jugar**. En estas dos pruebas arrancás al volante. Dejá los mandos libres hasta el choque y usá **F3** para ver el estado de cada faro.
+En la prueba de Costanera elegí uno de los autos y tocá **Jugar**. Dejá los mandos libres al pasar junto al farol. Los números del selector son velocidades de salida. El auto pierde algo de velocidad antes de llegar.
 
 | Estado | Qué probar | Resultado esperado |
 |---|---|---|
-| Listo | [Chocar a 30 km/h](https://sebacv86.github.io/GBAGPT/?v=0.4.19&ensayo=choque&kmh=30). Después retrocedé con **S** para mirar la luz contra la pared | Las ópticas se aflojan y titilan de manera independiente. Con **K** apagás y prendés las luces |
-| Listo | [Repetir a 60 km/h](https://sebacv86.github.io/GBAGPT/?v=0.4.19&ensayo=choque). Mirá la trompa con **C** y usá **X** desde el asiento | Las dos ópticas se desprenden y se apagan. La reparación recupera ambas piezas y sus luces |
-| Ajuste fino | En una partida común, golpeá de costado una esquina de la trompa | Cada óptica responde a sus dos soportes. Puede dañarse una sola |
-| Base para otros daños | Compará los dos autos. Probá frenar desde el inicio con **Shift + Espacio** | Los daños dependen del golpe real. Si llegás a detenerte antes de la pared, los faros quedan sanos |
+| Listo | [Salir a 18 km/h](https://sebacv86.github.io/GBAGPT/?v=0.4.20&ensayo=espejo) y mirar el costado derecho | Al pasar a unos 12 km/h se pliega el espejo. El farol queda a centímetros de la puerta |
+| Listo | [Salir a 48 km/h](https://sebacv86.github.io/GBAGPT/?v=0.4.20&ensayo=espejo&kmh=48) | A unos 44 km/h se desprende la carcasa. La base queda en la puerta y la pieza cae por separado |
+| Ajuste fino | Repetí el segundo ensayo frenando con **Shift + Espacio** desde el inicio | Con suficiente frenada, el espejo se pliega y sigue en el auto |
+| Base para otros daños | Usá **F3** para leer el estado de cada lado y **X** desde el asiento | El auto recupera la pieza y su peso. El farol y el espejo opuesto permanecen intactos |
 
-Se mantiene el volantazo de la 0.4.18. En primera persona (**0**), con **Shift + A/D** los dos autos giran el volante un 30 % más al inicio que en la 0.4.17. También podés [probar la puerta sin traba](https://sebacv86.github.io/GBAGPT/?v=0.4.19&ensayo=puerta).
+Podés frenar con **Espacio** después del contacto y usar **0** y el mouse para mirar hacia la ventanilla derecha. La superficie del espejo todavía no muestra una vista trasera en vivo.
+
+Siguen disponibles [las ópticas a 30 km/h](https://sebacv86.github.io/GBAGPT/?v=0.4.20&ensayo=choque&kmh=30), [el choque frontal a 60](https://sebacv86.github.io/GBAGPT/?v=0.4.20&ensayo=choque) y [la puerta sin traba](https://sebacv86.github.io/GBAGPT/?v=0.4.20&ensayo=puerta).
 
 ### Aceleración y frenado a fondo
 
