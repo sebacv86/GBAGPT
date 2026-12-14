@@ -1,21 +1,21 @@
 # GBAGPT · Gran Buenos Aires
 
-**[▶ Jugar GBA en el navegador · 0.4.14](https://sebacv86.github.io/GBAGPT/?v=0.4.14)**
+**[▶ Jugar GBA en el navegador · 0.4.15](https://sebacv86.github.io/GBAGPT/?v=0.4.15)**
 
 Recorré una Buenos Aires ficticia en 3D. Elegí **Rivadavia y Olivera**, un vehículo y **Jugar**. Acercate y mirá el vehículo para subir con **E**.
 
-## En qué hacer foco en la 0.4.14
+## En qué hacer foco en la 0.4.15
 
-Elegí **San Jacinto**, **DEP01**, **Sin gente** y **Sin autos**. Subí con **E**, avanzá en línea recta con **Shift + W** hasta la defensa de la costa y soltá el acelerador. Repetí con el **FAM01**.
+Elegí **San Jacinto**, **DEP01** o **FAM01**, **Sin gente** y **Sin autos**. Subí con **E**. Para una prueba repetible, acelerá en línea recta con **Shift + W** hasta unos 100 km/h, soltá y dejá que el auto llegue a la defensa de la costa.
 
 | Estado | Qué probar | Resultado esperado |
 |---|---|---|
-| Listo | Tocá 0 y mirá el parabrisas y las puertas. Compará con F3 | En el ensayo frontal a unos 86 km/h se rajaron los tres vidrios delanteros. La luneta quedó sana |
-| Listo | Retrocedé con S para hacer lugar, frená con Espacio y tocá X al volante | La reparación repone cada vidrio y limpia el diagnóstico. Traer el auto con X a pie conserva las roturas |
-| Ajuste fino | Compará la visibilidad de las grietas desde el asiento y desde afuera | Se ven los trazos en el vidrio sin perder la vista del camino |
-| Base para daños por zona | Compará un golpe de punta contra un poste con un choque centrado | Cada marco transmite una deformación diferente. En los autos cercanos del tránsito también puede romperse una sola ventana |
+| Listo | Retrocedé con **S**, frená con **Espacio** y mirá dónde quedó el paragolpes delantero | Si se soltaron los dos anclajes, la pieza queda en el lugar del golpe. El trasero sigue en el auto |
+| Listo | Abrí **F3** y tocá **X** al volante | El diagnóstico indica qué punta cuelga o si se soltó la pieza completa. X repone los dos paragolpes y limpia los restos del auto propio |
+| Ajuste fino | Probá rozar un poste con una punta entre 35 y 50 km/h | Según la deformación, puede quedar colgando de la otra punta. Un enganche fuerte con el cordón puede terminar de soltarlo |
+| Base para otras piezas | Observá un auto dañado del tránsito | Cada paragolpes tiene cuerpo, peso y colisión propios cuando se afloja. Conserva la pintura y la patente del auto |
 
-Los seis vidrios de cada auto responden por separado. El vidrio roto deja un hueco y restos en el borde. Todavía no se simulan fragmentos sueltos.
+**X a pie** trae tu vehículo con los daños que tenía. Los restos sueltos quedan donde cayeron hasta que se retiran por distancia o tiempo. La moto no lleva paragolpes.
 
 ### Aceleración y frenado a fondo
 
