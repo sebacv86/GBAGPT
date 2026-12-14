@@ -1,21 +1,21 @@
 # GBAGPT · Gran Buenos Aires
 
-**[▶ Jugar GBA en el navegador · 0.4.32](https://sebacv86.github.io/GBAGPT/?v=0.4.32)**
+**[▶ Jugar GBA en el navegador · 0.4.33](https://sebacv86.github.io/GBAGPT/?v=0.4.33)**
 
 Recorré una Buenos Aires ficticia en 3D. Elegí **Rivadavia y Olivera**, un vehículo y **Jugar**. Acercate y mirá el vehículo para subir con **E**.
 
-## En qué hacer foco en la 0.4.32
+## En qué hacer foco en la 0.4.33
 
-El [ensayo del tanque](https://sebacv86.github.io/GBAGPT/?v=0.4.32&ensayo=tanque) arranca con el auto en movimiento hacia atrás, en el Corralón Municipal. Si no tocás los mandos va a llegar al muro a la velocidad elegida. La cámara pasa al costado para mostrar el baúl.
+El [ensayo del escape y la pérdida](https://sebacv86.github.io/GBAGPT/?v=0.4.33&ensayo=incendio) comienza después de un choque trasero contra un poste. El auto arranca a 18 km/h. La velocidad del selector corresponde al choque previo.
 
 | Estado | Qué probar | Resultado esperado |
 |---|---|---|
-| Listo | [Impacto a 20 km/h](https://sebacv86.github.io/GBAGPT/?v=0.4.32&ensayo=tanque&kmh=20) | Puede dañarse la carrocería, pero el tanque queda sano |
-| Ajuste fino | [Impacto a 50 km/h](https://sebacv86.github.io/GBAGPT/?v=0.4.32&ensayo=tanque), avanzá con **W** y mirá con **C** | Se ve un rastro que sale de atrás. El porcentaje del tablero indica cuánto queda |
-| Listo | [Impacto a 80 km/h](https://sebacv86.github.io/GBAGPT/?v=0.4.32&ensayo=tanque&kmh=80), esperá 30 segundos después del golpe | El motor deja de empujar. **X** al volante repara y vuelve a llenar el tanque |
-| Base para otros daños | Bajate con **E** y traé el auto con **X** | La pérdida sigue con el motor apagado y el traslado conserva el daño |
+| Listo | [Golpe previo a 40 km/h](https://sebacv86.github.io/GBAGPT/?v=0.4.33&ensayo=incendio&kmh=40) | La pieza roza el piso y larga chispas. El tanque sigue sano |
+| Ajuste fino | [Golpe previo a 55 km/h](https://sebacv86.github.io/GBAGPT/?v=0.4.33&ensayo=incendio&kmh=55) | Hay fuego bajo el baúl. El motor pierde potencia y deja de empujar en unos ocho segundos |
+| Listo | Bajate con **E** una vez detenido o mirá desde arriba con **C** | Las llamas bajan al agotarse la nafta. El humo tarda unos segundos más en disiparse |
+| Base para otros daños | Usá **X** mientras conducís | Se reparan la fuga y el escape. El humo que ya estaba en el aire se disipa |
 
-**Espacio** desde la salida permite evitar el choque. El vaciado está acelerado para la prueba y el juego. En esta versión, los charcos se secan a los 30 segundos.
+También podés [probar la pérdida contra la pared](https://sebacv86.github.io/GBAGPT/?v=0.4.33&ensayo=tanque). Por ahora el incendio afecta al vehículo y su motor.
 
 ### Aceleración y frenado a fondo
 
