@@ -1,21 +1,19 @@
 # GBAGPT · Gran Buenos Aires
 
-**[▶ Jugar GBA en el navegador · 0.4.33](https://sebacv86.github.io/GBAGPT/?v=0.4.33)**
+**[▶ Jugar GBA en el navegador · 0.4.34](https://sebacv86.github.io/GBAGPT/?v=0.4.34)**
 
 Recorré una Buenos Aires ficticia en 3D. Elegí **Rivadavia y Olivera**, un vehículo y **Jugar**. Acercate y mirá el vehículo para subir con **E**.
 
-## En qué hacer foco en la 0.4.33
+## En qué hacer foco en la 0.4.34
 
-El [ensayo del escape y la pérdida](https://sebacv86.github.io/GBAGPT/?v=0.4.33&ensayo=incendio) comienza después de un choque trasero contra un poste. El auto arranca a 18 km/h. La velocidad del selector corresponde al choque previo.
+La esquina superior derecha conserva **FPS** y **Ritmo**. Los FPS cuentan imágenes y el ritmo indica cuánto avanzó la simulación en relación con el tiempo real. Un ritmo de ×1,00 equivale a 60 pasos físicos por segundo.
 
 | Estado | Qué probar | Resultado esperado |
 |---|---|---|
-| Listo | [Golpe previo a 40 km/h](https://sebacv86.github.io/GBAGPT/?v=0.4.33&ensayo=incendio&kmh=40) | La pieza roza el piso y larga chispas. El tanque sigue sano |
-| Ajuste fino | [Golpe previo a 55 km/h](https://sebacv86.github.io/GBAGPT/?v=0.4.33&ensayo=incendio&kmh=55) | Hay fuego bajo el baúl. El motor pierde potencia y deja de empujar en unos ocho segundos |
-| Listo | Bajate con **E** una vez detenido o mirá desde arriba con **C** | Las llamas bajan al agotarse la nafta. El humo tarda unos segundos más en disiparse |
-| Base para otros daños | Usá **X** mientras conducís | Se reparan la fuga y el escape. El humo que ya estaba en el aire se disipa |
-
-También podés [probar la pérdida contra la pared](https://sebacv86.github.io/GBAGPT/?v=0.4.33&ensayo=tanque). Por ahora el incendio afecta al vehículo y su motor.
+| Listo | [Arrancar en primera persona](https://sebacv86.github.io/GBAGPT/?v=0.4.34&ensayo=volante) y tomar una captura al doblar | Un retraso en el dibujo afecta al contador de FPS. El ritmo se calcula con la hora en que la física terminó los pasos |
+| Listo | Pausar con **P**, avanzar con **.** y reanudar con **P** | Los pasos manuales y el tiempo en pausa quedan fuera de la lectura |
+| Ajuste fino | [Chocar de atrás](https://sebacv86.github.io/GBAGPT/?v=0.4.34&ensayo=tanque) y mirar el primer segundo | La cámara mantiene el choque a la vista. Con **F3** podés ver los pasos por segundo y el cuadro más lento |
+| Base para el rendimiento | Jugar con tránsito y la densidad más alta | Si el motor pierde tiempo de verdad, el ritmo lo refleja aunque el dibujo siga fluido |
 
 ### Aceleración y frenado a fondo
 
