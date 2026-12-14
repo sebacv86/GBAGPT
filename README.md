@@ -1,21 +1,21 @@
 # GBAGPT · Gran Buenos Aires
 
-**[▶ Jugar GBA en el navegador · 0.4.13](https://sebacv86.github.io/GBAGPT/?v=0.4.13)**
+**[▶ Jugar GBA en el navegador · 0.4.14](https://sebacv86.github.io/GBAGPT/?v=0.4.14)**
 
 Recorré una Buenos Aires ficticia en 3D. Elegí **Rivadavia y Olivera**, un vehículo y **Jugar**. Acercate y mirá el vehículo para subir con **E**.
 
-## En qué hacer foco en la 0.4.13
+## En qué hacer foco en la 0.4.14
 
-En **San Jacinto**, elegí **DEP01**, **Sin gente** y **Sin autos**. Subí con **E** y mantené **Shift + W** hacia la defensa de la costa. Repetí con el **FAM01**.
+Elegí **San Jacinto**, **DEP01**, **Sin gente** y **Sin autos**. Subí con **E**, avanzá en línea recta con **Shift + W** hasta la defensa de la costa y soltá el acelerador. Repetí con el **FAM01**.
 
 | Estado | Qué probar | Resultado esperado |
 |---|---|---|
-| Listo | Observá el tablero tras el golpe y tocá F3 | Si el frente se hundió en la zona del radiador, aparece el aviso de fuga. F3 muestra el nivel de líquido, la temperatura y la potencia disponible |
-| Listo | Seguí acelerando contra la defensa. Cuando se funda el motor, presioná X al volante y salí con S | El motor pierde potencia antes de apagarse. Tras la reparación vuelve a arrancar y se puede retroceder |
-| Ajuste fino | Mirá el vapor desde el exterior y cambiá a primera persona con 0 | Se distingue la avería. El vapor baja de intensidad desde el habitáculo para que se vea la calle |
-| Base para daños mecánicos | Antes de que se funda, bajá con E, esperá y volvé a subir | Se enfría al apagarlo y conserva la fuga. Traerlo con X desde afuera mantiene el daño |
+| Listo | Tocá 0 y mirá el parabrisas y las puertas. Compará con F3 | En el ensayo frontal a unos 86 km/h se rajaron los tres vidrios delanteros. La luneta quedó sana |
+| Listo | Retrocedé con S para hacer lugar, frená con Espacio y tocá X al volante | La reparación repone cada vidrio y limpia el diagnóstico. Traer el auto con X a pie conserva las roturas |
+| Ajuste fino | Compará la visibilidad de las grietas desde el asiento y desde afuera | Se ven los trazos en el vidrio sin perder la vista del camino |
+| Base para daños por zona | Compará un golpe de punta contra un poste con un choque centrado | Cada marco transmite una deformación diferente. En los autos cercanos del tránsito también puede romperse una sola ventana |
 
-El tiempo de calentamiento está acelerado para el juego. En el ensayo con un golpe fuerte y carga sostenida, el deportivo se fundió en unos 20 segundos. La duración cambia con la rotura, el acelerador y la velocidad.
+Los seis vidrios de cada auto responden por separado. El vidrio roto deja un hueco y restos en el borde. Todavía no se simulan fragmentos sueltos.
 
 ### Aceleración y frenado a fondo
 
