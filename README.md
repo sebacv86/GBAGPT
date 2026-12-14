@@ -1,21 +1,21 @@
 # GBAGPT · Gran Buenos Aires
 
-**[▶ Jugar GBA en el navegador · 0.4.23](https://sebacv86.github.io/GBAGPT/?v=0.4.23)**
+**[▶ Jugar GBA en el navegador · 0.4.24](https://sebacv86.github.io/GBAGPT/?v=0.4.24)**
 
 Recorré una Buenos Aires ficticia en 3D. Elegí **Rivadavia y Olivera**, un vehículo y **Jugar**. Acercate y mirá el vehículo para subir con **E**.
 
-## En qué hacer foco en la 0.4.23
+## En qué hacer foco en la 0.4.24
 
-Las dos pruebas empiezan en el Corralón a 18 km/h. Lo que elegís en el menú es la velocidad del choque previo en la esquina trasera izquierda.
+Empezá a pie junto al auto en el [ensayo de la alarma](https://sebacv86.github.io/GBAGPT/?v=0.4.24&ensayo=alarma). Esperá unos tres segundos a que lo choque otro conductor.
 
 | Estado | Qué probar | Resultado esperado |
 |---|---|---|
-| Listo | [Choque previo a 30 km/h](https://sebacv86.github.io/GBAGPT/?v=0.4.23&ensayo=escape) y acelerar con **W** | El escape cuelga de un soporte y larga chispas al rozar el piso |
-| Listo | [Choque previo a 60 km/h](https://sebacv86.github.io/GBAGPT/?v=0.4.23&ensayo=escape&kmh=60) y mirar atrás con el mouse | La pieza se separa, resbala y queda en el piso |
-| Ajuste fino | Frenar con **Espacio**, salir otra vez y doblar | El brillo y la cantidad de chispas cambian con la presión y la velocidad del roce |
-| Base para otros daños | Comparar el DEP01 con el FAM01 y después usar **X** desde el asiento | El DEP01 tiene dos escapes independientes. El FAM01 tiene uno. La reparación recupera piezas y masa |
+| Listo | Mirá las balizas sin tocar nada | Titilan durante 16 segundos. El sonido empieza apagado |
+| Listo | Tocá **B** durante la alarma y alejate | El sonido acompaña los destellos y baja de volumen con la distancia. **B** vuelve a silenciarlo |
+| Listo | Subí con **E** o traé el vehículo con **X** a pie | La alarma se apaga. La carrocería conserva el daño hasta que uses **X** desde el asiento |
+| Base para otros autos | Usá **F3** y pausá con **P** | Se conserva el tiempo restante de la alarma y se interrumpe el audio |
 
-Usá **F3** para leer el estado de las piezas. También podés probar el [deslizamiento sobre el techo](https://sebacv86.github.io/GBAGPT/?v=0.4.23&ensayo=techo).
+En esta versión la alarma se aplica al auto inicial estacionado. El ensayo usa un FAM01 de tránsito con su propio conductor. Para comparar daños podés repetir el [ensayo de escape](https://sebacv86.github.io/GBAGPT/?v=0.4.24&ensayo=escape).
 
 ### Aceleración y frenado a fondo
 
