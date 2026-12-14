@@ -1,20 +1,20 @@
 # GBAGPT · Gran Buenos Aires
 
-**[▶ Jugar GBA en el navegador · 0.4.44](https://sebacv86.github.io/GBAGPT/?v=0.4.44)**
+**[▶ Jugar GBA en el navegador · 0.4.45](https://sebacv86.github.io/GBAGPT/?v=0.4.45)**
 
 Recorré una Buenos Aires ficticia en 3D. Elegí **Rivadavia y Olivera**, un vehículo y **Jugar**. Acercate y mirá el vehículo para subir con **E**.
 
-## En qué hacer foco en la 0.4.44
+## En qué hacer foco en la 0.4.45
 
-En el Corralón, esperá a que se detenga el auto y después retrocedé unos metros con **S**. Mirá el piso con **C**.
+Observá los dos costados del motor al acercar la cámara y compará los dos modelos.
 
 | Estado | Qué probar | Resultado esperado |
 |---|---|---|
-| Listo | [Choque frontal a 60 km/h](https://sebacv86.github.io/GBAGPT/?v=0.4.44&ensayo=choque) | El radiador pierde refrigerante. Al retroceder quedan gotas verdosas frente al auto |
-| Listo | [20 km/h](https://sebacv86.github.io/GBAGPT/?v=0.4.44&ensayo=choque&kmh=20) y [130 km/h](https://sebacv86.github.io/GBAGPT/?v=0.4.44&ensayo=choque&kmh=130) | A 20 el circuito sigue intacto. A 130 el motor queda bloqueado y el líquido gotea lentamente |
-| Ajuste visual | [Golpe trasero a 50 km/h](https://sebacv86.github.io/GBAGPT/?v=0.4.44&ensayo=tanque) | Al avanzar se distingue la mancha oscura de nafta que sale de la cola |
+| Control de manejo | [Choque a 60 km/h](https://sebacv86.github.io/GBAGPT/?v=0.4.45&ensayo=choque) | La trompa se pliega, el radiador pierde líquido y podés retroceder |
+| Base para choques sucesivos | [A 130](https://sebacv86.github.io/GBAGPT/?v=0.4.45&ensayo=choque&kmh=130) y [a 200 km/h](https://sebacv86.github.io/GBAGPT/?v=0.4.45&ensayo=choque&kmh=200) | La forma física acompaña mejor el travesaño a ambos lados del motor |
+| Listo | **X** desde el asiento | Se recuperan la forma y el motor |
 
-Con **X** desde el asiento se corta la pérdida. El líquido que ya estaba en la calle se seca gradualmente.
+Los apoyos se calcularon sobre los dos autos. Algunos pliegues junto a las ruedas siguen sobresaliendo de la forma física en los golpes más fuertes.
 
 ### Aceleración y frenado a fondo
 
