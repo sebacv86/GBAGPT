@@ -1,21 +1,21 @@
 # GBAGPT · Gran Buenos Aires
 
-**[▶ Jugar GBA en el navegador · 0.4.16](https://sebacv86.github.io/GBAGPT/?v=0.4.16)**
+**[▶ Jugar GBA en el navegador · 0.4.17](https://sebacv86.github.io/GBAGPT/?v=0.4.17)**
 
 Recorré una Buenos Aires ficticia en 3D. Elegí **Rivadavia y Olivera**, un vehículo y **Jugar**. Acercate y mirá el vehículo para subir con **E**.
 
-## En qué hacer foco en la 0.4.16
+## En qué hacer foco en la 0.4.17
 
-Para ver el capó desde el asiento, elegí **San Jacinto**, **DEP01**, **Sin gente** y **Sin autos**. Subí con **E**, acelerá en línea recta con **Shift + W** hasta **80 km/h reales** en **F3**, soltá y dejá que llegue a la defensa de la costa.
+Elegí **San Jacinto**, **Sin gente** y **Sin autos** para comparar los dos autos con espacio. Con **0** ves la marca superior del volante. Con **F3** podés comparar la velocidad real con la del tablero.
 
 | Estado | Qué probar | Resultado esperado |
 |---|---|---|
-| Listo | Frená con **Espacio** y mirá **F3** | El golpe puede dejar el cierre dañado, soltar la traba o desprender la pieza. El baúl se evalúa por separado |
-| Ajuste fino | Si dice **Capó sin traba**, retrocedé en línea recta unos 50 m con **Shift + S**. Frená antes de la esquina, tocá **0** y volvé a acelerar con **Shift + W** | A medida que entra aire por el frente, el capó puede taparte la vista. Al frenar con **Shift + Espacio** debería bajar. Frená antes de llegar a la defensa |
-| Listo | Usá **X** desde el asiento | Recuperás el capó, el paragolpes y la refrigeración. Los restos de tu auto desaparecen |
-| Base para otros daños | Probá un golpe de cola con el **FAM01** o el **DEP01** | Si se suelta la traba del baúl, la tapa se hamaca con las maniobras. En el deportivo se mueve con el alerón |
+| Corregido | A 60 km/h, soltá W, doblá con **A** o **D** y sumá **Shift + Espacio** | El volante gira más hacia el lado que elegiste. Mientras sostengas la dirección, las manos siguen el giro aunque la cola derrape |
+| Ajuste fino | Soltá solo **Espacio**. Probá de nuevo a 90 km/h con el otro auto | El volante sigue tu orden. Cuando soltás la dirección, la asistencia puede contravolantear para recuperar la trayectoria |
+| Ajuste fino | Salí con **W** y probá una vuelta en U sin Shift | El acelerador y la dirección responden antes. Los pesos de los dos modelos se mantienen |
+| Base para otros daños | [Abrí el ensayo de puerta](https://sebacv86.github.io/GBAGPT/?v=0.4.17&ensayo=puerta), elegí un auto y tocá **Jugar** | La puerta derecha quedó sin traba tras un golpe lateral. Entrá y salí con **E**, mirá la bisagra y usá **X** desde el asiento para reparar |
 
-La alineación puede quedar torcida y el radiador puede perder líquido. Corregí la trayectoria si hace falta. Si se funde el motor, usá **X** y repetí la prueba. A pie, **X** trae el vehículo con sus daños.
+Un golpe lateral más fuerte puede arrancar la puerta. A pie, **X** trae el vehículo con sus daños. La deformación del frente en choques a 60 km/h sigue en revisión.
 
 ### Aceleración y frenado a fondo
 
@@ -40,7 +40,7 @@ Para compartir un problema, tocá **F3** antes de sacar la captura o usá **Esc 
 | X | A pie, traer el vehículo inicial. Al conducir, repararlo y apoyar las ruedas en el piso con el conductor a bordo |
 | W y Shift + W | Acelerar de a poco o a fondo |
 | A y D | Doblar progresivamente |
-| Shift + A o D | Girar más rápido y más cerrado a baja velocidad |
+| Shift + A o D | Dar un volantazo, también al frenar en curva |
 | Espacio | Frenar y mantener detenido |
 | Shift + Espacio | Frenar a fondo. Sumá A o D para derrapar |
 | S | Reversa en auto o retroceder con los pies en moto |
