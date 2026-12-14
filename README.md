@@ -1,22 +1,21 @@
 # GBAGPT · Gran Buenos Aires
 
-**[▶ Jugar GBA en el navegador · 0.4.11](https://sebacv86.github.io/GBAGPT/?v=0.4.11)**
+**[▶ Jugar GBA en el navegador · 0.4.12](https://sebacv86.github.io/GBAGPT/?v=0.4.12)**
 
 Recorré una Buenos Aires ficticia en 3D. Elegí **Rivadavia y Olivera**, un vehículo y **Jugar**. Acercate y mirá el vehículo para subir con **E**.
 
-## En qué hacer foco en la 0.4.11
+## En qué hacer foco en la 0.4.12
 
-En **San Jacinto**, elegí **DEP01**, **Sin gente** y **Sin autos**. Subí con **E** y avanzá hacia la defensa de la costa. En el ensayo de esta versión, el choque frontal a unos 85 km/h pinchó las dos ruedas delanteras. Probá también con el **FAM01**.
+En **Rivadavia y Olivera**, tocá **0** antes de subir al vehículo. Probá primero el **DEP01** y después la **MOT01**. También funciona el cero del teclado numérico.
 
 | Estado | Qué probar | Resultado esperado |
 |---|---|---|
-| Listo | Bajate, traé el auto con X y volvé a subir. Apretá X otra vez | A pie, el auto conserva los pinchazos. Al volante, X repara las cubiertas, la alineación y la chapa |
-| Ajuste fino | Golpeá una sola punta contra un poste y soltá el acelerador en una recta | Al perder presión, esa esquina queda más baja y el auto pierde velocidad más rápido. Un toque leve puede abollar el paragolpes sin pinchar |
-| Base para choques múltiples | Con tránsito activo, observá el ritmo después de un choque. F3 muestra los datos para capturas | La física de las ruedas también se aplica al tránsito cercano. El objetivo es mantener el ritmo cerca de ×1,00 |
+| Listo | Tocá 0, subí con E, cambiá al dron con C y volvé con C | La cámara vuelve a la primera persona. Tocá 0 otra vez para recuperar la vista exterior |
+| Listo | Mantené Espacio hasta detenerte. Sin soltarlo, apretá S y después soltá Espacio | El vehículo se mantiene quieto hasta que soltás el freno. En la moto el piloto retrocede con los pies en punto muerto |
+| Listo | Compará Espacio con Shift + Espacio y S con Shift + S | Shift aplica el freno a fondo o aumenta el empuje en reversa. El juego empieza en silencio y B activa o apaga el sonido |
+| Ajuste fino | Doblá en primera persona, mirá a un costado con el mouse y seguí avanzando | La mirada acompaña la curva y vuelve gradualmente al frente. Fijate cuánto se ve de la calle, del volante y del manubrio |
 
-**F3** identifica las ruedas afectadas. DI y DD son las delanteras izquierda y derecha. TI y TD son las traseras. Una rueda puede estar desalineada y conservar la presión.
-
-La pérdida de presión por impacto es inmediata en estos dos autos. Quedan pendientes las pérdidas graduales, las piezas desprendibles y la rotura de vidrios.
+Si todavía avanzás, **S** espera hasta que estés casi detenido. Usá **Espacio** para frenar. El freno tiene prioridad sobre W y S. Los espejos todavía no muestran el tránsito de atrás.
 
 ### Aceleración y frenado a fondo
 
@@ -28,7 +27,7 @@ La pérdida de presión por impacto es inmediata en estos dos autos. Quedan pend
 
 Medimos en asfalto plano con Shift, desde que se pulsa la tecla y usando la velocidad sobre el piso (**Real** en F3). Las cifras excluyen la reacción del jugador. El tablero toma el giro de las ruedas y puede diferir de la velocidad real al patinar.
 
-Para compartir un problema, tocá **F3** antes de sacar la captura o usá **Esc → Copiar diagnóstico** desde cualquiera de las dos vistas. **Ritmo ×1,00** indica que la simulación avanza en tiempo real.
+Para compartir un problema, tocá **F3** antes de sacar la captura o usá **Esc → Copiar diagnóstico** desde cualquier vista. **Ritmo ×1,00** indica que la simulación avanza en tiempo real.
 
 ![GBA · Selección de partida en Rivadavia y Olivera](./portada.jpg)
 
@@ -42,12 +41,17 @@ Para compartir un problema, tocá **F3** antes de sacar la captura o usá **Esc 
 | W y Shift + W | Acelerar de a poco o a fondo |
 | A y D | Doblar progresivamente |
 | Shift + A o D | Girar más rápido y más cerrado a baja velocidad |
-| S o Espacio | Frenar. Al detenerte, mantené medio segundo para poner reversa en auto o caminar hacia atrás en moto |
-| Shift + S o Shift + Espacio | Frenar a fondo sin activar la reversa. Sumá A o D para derrapar |
+| Espacio | Frenar y mantener detenido |
+| Shift + Espacio | Frenar a fondo. Sumá A o D para derrapar |
+| S | Reversa en auto o retroceder con los pies en moto |
+| Shift + S | Reversa a fondo o empujar con más fuerza en moto |
 | ↑ y ↓ en moto | Adelantar o atrasar el peso. Para hacer un willy, arrancá con ↓ + Shift + W |
-| K, Q y B | Luces, bocina y sonido |
+| K y Q | Faros y bocina |
+| B | Activar o silenciar el sonido. Empieza apagado |
 | Mouse | Mirar alrededor |
-| C y rueda | Alternar la vista dron y ajustar su altura |
+| 0 | Alternar entre primera persona y la vista anterior |
+| C | Activar el dron o volver a la vista anterior |
+| Rueda | Cambiar la altura del dron o la escala del mapa |
 | M o Tab | Abrir el mapa y marcar un destino |
 | F3 | Mostrar u ocultar los datos para capturas |
 | Esc y H | Abrir el menú y consultar los controles |
