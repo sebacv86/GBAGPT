@@ -1,21 +1,21 @@
 # GBAGPT · Gran Buenos Aires
 
-**[▶ Jugar GBA en el navegador · 0.4.15](https://sebacv86.github.io/GBAGPT/?v=0.4.15)**
+**[▶ Jugar GBA en el navegador · 0.4.16](https://sebacv86.github.io/GBAGPT/?v=0.4.16)**
 
 Recorré una Buenos Aires ficticia en 3D. Elegí **Rivadavia y Olivera**, un vehículo y **Jugar**. Acercate y mirá el vehículo para subir con **E**.
 
-## En qué hacer foco en la 0.4.15
+## En qué hacer foco en la 0.4.16
 
-Elegí **San Jacinto**, **DEP01** o **FAM01**, **Sin gente** y **Sin autos**. Subí con **E**. Para una prueba repetible, acelerá en línea recta con **Shift + W** hasta unos 100 km/h, soltá y dejá que el auto llegue a la defensa de la costa.
+Para ver el capó desde el asiento, elegí **San Jacinto**, **DEP01**, **Sin gente** y **Sin autos**. Subí con **E**, acelerá en línea recta con **Shift + W** hasta **80 km/h reales** en **F3**, soltá y dejá que llegue a la defensa de la costa.
 
 | Estado | Qué probar | Resultado esperado |
 |---|---|---|
-| Listo | Retrocedé con **S**, frená con **Espacio** y mirá dónde quedó el paragolpes delantero | Si se soltaron los dos anclajes, la pieza queda en el lugar del golpe. El trasero sigue en el auto |
-| Listo | Abrí **F3** y tocá **X** al volante | El diagnóstico indica qué punta cuelga o si se soltó la pieza completa. X repone los dos paragolpes y limpia los restos del auto propio |
-| Ajuste fino | Probá rozar un poste con una punta entre 35 y 50 km/h | Según la deformación, puede quedar colgando de la otra punta. Un enganche fuerte con el cordón puede terminar de soltarlo |
-| Base para otras piezas | Observá un auto dañado del tránsito | Cada paragolpes tiene cuerpo, peso y colisión propios cuando se afloja. Conserva la pintura y la patente del auto |
+| Listo | Frená con **Espacio** y mirá **F3** | El golpe puede dejar el cierre dañado, soltar la traba o desprender la pieza. El baúl se evalúa por separado |
+| Ajuste fino | Si dice **Capó sin traba**, retrocedé en línea recta unos 50 m con **Shift + S**. Frená antes de la esquina, tocá **0** y volvé a acelerar con **Shift + W** | A medida que entra aire por el frente, el capó puede taparte la vista. Al frenar con **Shift + Espacio** debería bajar. Frená antes de llegar a la defensa |
+| Listo | Usá **X** desde el asiento | Recuperás el capó, el paragolpes y la refrigeración. Los restos de tu auto desaparecen |
+| Base para otros daños | Probá un golpe de cola con el **FAM01** o el **DEP01** | Si se suelta la traba del baúl, la tapa se hamaca con las maniobras. En el deportivo se mueve con el alerón |
 
-**X a pie** trae tu vehículo con los daños que tenía. Los restos sueltos quedan donde cayeron hasta que se retiran por distancia o tiempo. La moto no lleva paragolpes.
+La alineación puede quedar torcida y el radiador puede perder líquido. Corregí la trayectoria si hace falta. Si se funde el motor, usá **X** y repetí la prueba. A pie, **X** trae el vehículo con sus daños.
 
 ### Aceleración y frenado a fondo
 
