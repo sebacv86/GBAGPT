@@ -1,20 +1,20 @@
 # GBAGPT · Gran Buenos Aires
 
-**[▶ Jugar GBA en el navegador · 0.4.36](https://sebacv86.github.io/GBAGPT/?v=0.4.36)**
+**[▶ Jugar GBA en el navegador · 0.4.37](https://sebacv86.github.io/GBAGPT/?v=0.4.37)**
 
 Recorré una Buenos Aires ficticia en 3D. Elegí **Rivadavia y Olivera**, un vehículo y **Jugar**. Acercate y mirá el vehículo para subir con **E**.
 
-## En qué hacer foco en la 0.4.36
+## En qué hacer foco en la 0.4.37
 
-En la plaza podés elegir el objeto y la velocidad. Arrancá sin tocar los mandos para comparar los impactos. Con **C** podés ver dónde terminó cada pieza.
+En este ensayo empezás a pie. Dejá pasar al auto y mirá la moto. Con **C** podés acercar el dron a la mancha. Con **F3** podés seguir el nivel de nafta.
 
 | Estado | Qué probar | Resultado esperado |
 |---|---|---|
-| Listo | [Banco a 5 km/h](https://sebacv86.github.io/GBAGPT/?v=0.4.36&ensayo=banco&kmh=5) y [a 25 km/h](https://sebacv86.github.io/GBAGPT/?v=0.4.36&ensayo=banco) | Con el golpe suave queda fijo. A 25 se desprende y gira |
-| Ajuste fino | [Tacho](https://sebacv86.github.io/GBAGPT/?v=0.4.36&ensayo=tacho) y [buzón](https://sebacv86.github.io/GBAGPT/?v=0.4.36&ensayo=buzon) | Cada uno sale con una velocidad y una rotación propias |
-| Base para peatones | [Buzón a 45 km/h](https://sebacv86.github.io/GBAGPT/?v=0.4.36&ensayo=buzon&kmh=45) | El objeto conserva su forma al caer. En la partida libre, la gente evita la pieza en reposo |
+| Listo | [Golpe lateral a 10 km/h](https://sebacv86.github.io/GBAGPT/?v=0.4.37&ensayo=deposito&kmh=10) | El golpe leve deja el depósito intacto |
+| Ajuste fino | [Golpe a 40 km/h](https://sebacv86.github.io/GBAGPT/?v=0.4.37&ensayo=deposito) | La moto cae, aparece un aviso y el nivel baja. Al inclinarse la moto también se mueve el origen de la pérdida |
+| Listo | Apretá **X** a pie, después **E** y **X** desde el asiento | La primera X trae la moto todavía averiada. La segunda repara el depósito y repone la nafta |
 
-El ensayo aislado se inicia sin peatones. La partida libre conserva el tránsito y la cantidad de gente que elijas.
+Si se vacía el tanque, **W** deja de impulsar la moto. **S** sigue permitiendo retroceder con los pies.
 
 ### Aceleración y frenado a fondo
 
