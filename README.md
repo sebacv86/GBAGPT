@@ -1,21 +1,21 @@
 # GBAGPT · Gran Buenos Aires
 
-**[▶ Jugar GBA en el navegador · 0.4.25](https://sebacv86.github.io/GBAGPT/?v=0.4.25)**
+**[▶ Jugar GBA en el navegador · 0.4.26](https://sebacv86.github.io/GBAGPT/?v=0.4.26)**
 
 Recorré una Buenos Aires ficticia en 3D. Elegí **Rivadavia y Olivera**, un vehículo y **Jugar**. Acercate y mirá el vehículo para subir con **E**.
 
-## En qué hacer foco en la 0.4.25
+## En qué hacer foco en la 0.4.26
 
-Para sentir el inicio del giro, abrí el [ensayo de volante en Av. Rivadavia](https://sebacv86.github.io/GBAGPT/?v=0.4.25&ensayo=volante). Arrancás en primera persona a 60 km/h. Elegí el DEP01 o el FAM01. Podés cambiar la velocidad de partida en el menú.
+Probá las huellas de cada cubierta en Av. Rivadavia. Podés elegir el DEP01, el FAM01 o la MOT01 y mirar el pavimento con el dron (**C**).
 
 | Estado | Qué probar | Resultado esperado |
 |---|---|---|
-| Listo | Repetí desde la misma velocidad, primero **A** sola y después **Shift + A** | Con Shift el volante entra más rápido. La lectura de los primeros 50 ms queda debajo de FPS y ritmo |
-| Listo | [Girá a 90 km/h](https://sebacv86.github.io/GBAGPT/?v=0.4.25&ensayo=volante&kmh=90) con **Shift + D + Espacio** | El volante gira a la derecha al frenar. Al soltar D, el conductor puede contravolantear |
-| Ajuste fino | [Girá a 30 km/h](https://sebacv86.github.io/GBAGPT/?v=0.4.25&ensayo=volante&kmh=30) y volvé a tercera persona con **0** | Al sostener el giro se suaviza el refuerzo inicial |
-| Base para próximos daños | [Golpe nocturno de frente](https://sebacv86.github.io/GBAGPT/?v=0.4.25&ensayo=choque&kmh=30) | El haz cambia de dirección si una óptica queda colgada |
+| Listo | [Frená desde 90 km/h](https://sebacv86.github.io/GBAGPT/?v=0.4.26&ensayo=huellas) con **Shift + Espacio** | En los autos las cubiertas que soportan más carga dejan marcas más oscuras. Al detenerte, el humo se disipa |
+| Ajuste fino | [Frená desde 60 km/h](https://sebacv86.github.io/GBAGPT/?v=0.4.26&ensayo=huellas&kmh=60) con **Espacio** y repetí con **Shift + Espacio** | La frenada normal deja señales más tenues. El humo aparece con el deslizamiento más intenso |
+| Listo | [Arrancá desde parado](https://sebacv86.github.io/GBAGPT/?v=0.4.26&ensayo=huellas&kmh=0) con **Shift + W + D** | Al comenzar a patinar marca atrás el DEP01, adelante el FAM01 y atrás la moto |
+| Base para próximos cambios | Probá una frenada con una rueda en el pasto | Cada rueda usa su propio apoyo. El pasto queda libre de marcas de goma |
 
-El aumento del 30 % se mide frente al **Shift anterior**. El giro normal tiene su propia velocidad. Al llegar al tope de dirección, el volante se detiene. La lectura se muestra sólo en este ensayo. **F3** sigue disponible para los demás datos.
+Las marcas son del vehículo del jugador y duran hasta 24 segundos de juego. La simulación de las cubiertas sigue igual. Para comparar cuánto entra el volante, usá el [ensayo desde el asiento](https://sebacv86.github.io/GBAGPT/?v=0.4.26&ensayo=volante).
 
 ### Aceleración y frenado a fondo
 
