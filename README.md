@@ -1,20 +1,20 @@
 # GBAGPT · Gran Buenos Aires
 
-**[▶ Jugar GBA en el navegador · 0.4.41](https://sebacv86.github.io/GBAGPT/?v=0.4.41)**
+**[▶ Jugar GBA en el navegador · 0.4.42](https://sebacv86.github.io/GBAGPT/?v=0.4.42)**
 
 Recorré una Buenos Aires ficticia en 3D. Elegí **Rivadavia y Olivera**, un vehículo y **Jugar**. Acercate y mirá el vehículo para subir con **E**.
 
-## En qué hacer foco en la 0.4.41
+## En qué hacer foco en la 0.4.42
 
-En el Corralón elegí el DEP01 o el FAM01. Esperá que termine el impacto contra el muro y mirá el aviso de salida.
+En [Rivadavia](https://sebacv86.github.io/GBAGPT/?v=0.4.42&ensayo=rueda) elegí el auto y la rueda delantera. Mantené **W** durante cuatro segundos sin tocar el volante.
 
 | Estado | Qué probar | Resultado esperado |
 |---|---|---|
-| Listo | [Choque a 60 km/h](https://sebacv86.github.io/GBAGPT/?v=0.4.41&ensayo=choque) | Al detenerte, un toque de **E** alcanza para salir |
-| Listo | [Choque a 90](https://sebacv86.github.io/GBAGPT/?v=0.4.41&ensayo=choque&kmh=90) o [a 130 km/h](https://sebacv86.github.io/GBAGPT/?v=0.4.41&ensayo=choque&kmh=130) | Con ambos marcos comprimidos, mantené **E** durante 1,5 segundos. Si soltás antes, se interrumpe |
-| Base para rescate | [Choque a 200 km/h](https://sebacv86.github.io/GBAGPT/?v=0.4.41&ensayo=choque&kmh=200) | Probá reparar con **X** adentro y salir normalmente. Con mando usá **A** para abrir |
+| Listo | Izquierda y derecha dañadas | El auto se desvía al lado golpeado. **F3** muestra qué rueda perdió presión y su desalineación |
+| Listo | Auto sano o **X** antes de arrancar | El auto avanza en línea recta y recupera la aceleración |
+| En ajuste | [Choque frontal](https://sebacv86.github.io/GBAGPT/?v=0.4.42&ensayo=choque) | Probá la respuesta del auto tras dañar la trompa. Falta simular el aplastamiento directo del motor |
 
-La deformación de cada lado decide si se traba la puerta. En una esquina, si la otra está sana y hay lugar, el conductor usa esa salida.
+En [el ensayo de volante](https://sebacv86.github.io/GBAGPT/?v=0.4.42&ensayo=volante) sigue disponible la comparación de **A/D** con y sin **Shift**.
 
 ### Aceleración y frenado a fondo
 
