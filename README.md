@@ -1,18 +1,20 @@
 # GBAGPT · Gran Buenos Aires
 
-**[▶ Jugar GBA en el navegador · 0.4.6](https://sebacv86.github.io/GBAGPT/?v=0.4.6)**
+**[▶ Jugar GBA en el navegador · 0.4.7](https://sebacv86.github.io/GBAGPT/?v=0.4.7)**
 
 Recorré una Buenos Aires ficticia en 3D. Elegí **Rivadavia y Olivera**, un vehículo y **Jugar**. Acercate y mirá el vehículo para subir con **E**.
 
-## En qué hacer foco en la 0.4.6
+## En qué hacer foco en la 0.4.7
+
+Elegí **MOT01** en **Rivadavia y Olivera**, **Sin autos** y **Sin gente**. Para comparar las curvas, soltá el acelerador al llegar a la misma velocidad en cada pasada.
 
 | Estado | Qué probar | Resultado esperado |
 |---|---|---|
-| Listo | En una recta despejada a 90 km/h, empezá a doblar y tocá Shift + S durante menos de un segundo. Soltá las teclas | El auto derrapa, recupera el agarre y sigue hacia adelante |
-| Ajuste fino | En moto, repetí a 50 km/h con S y después con Shift + S | Con el freno normal la cola se desplaza menos. Con Shift se puede provocar un derrape más marcado |
-| Base para las cubiertas | Pasá por un desnivel bajo o subí al cordón a poca velocidad. Mirá las ruedas desde un costado | Cada rueda se comprime y se extiende con el piso. El conductor sigue unido al asiento |
+| Listo | Si la moto queda volcada, incluso contra un cordón, soltá los mandos | El piloto se separa, desaparecen el tablero y «E · Bajar». La moto queda de costado. Acercate y usá E para levantarla o pedila con X |
+| Ajuste fino | A 45–50 km/h, girá con A o D y repetí con Shift | En el giro normal la inclinación entra de a poco. Con Shift el piloto se desplaza más hacia la curva y la dirección responde antes |
+| Base de equilibrio y agarre | Desde parado, mantené Shift + W + A o D. Soltá el giro al completar la media vuelta | La rueda trasera desliza al salir y recupera agarre al enderezar. Una corrección breve debería poder salvarse. Cambiar de lado repetidamente al frenar a fondo puede provocar una caída |
 
-Elegí **Sin autos** y **Sin gente** para comparar los vehículos. En Rivadavia y Olivera, doblá hacia la avenida con **A**. Usá **C** para ver la trayectoria desde arriba. Con una rueda en pasto y otra en asfalto, el auto todavía puede desviarse hacia el lado con más agarre. Los daños, el desgaste y el agarre extremo siguen en desarrollo.
+El piloto y la moto siguen siendo cuerpos separados. La animación del cuerpo durante la caída es provisoria. En la moto, **W** pide hasta el 55 % del acelerador. Usá **Shift + W** para aprovechar toda la potencia.
 
 ### Aceleración y frenado a fondo
 
@@ -20,7 +22,7 @@ Elegí **Sin autos** y **Sin gente** para comparar los vehículos. En Rivadavia 
 |---|---:|---:|---:|---:|
 | Familiar · FAM01 | 3,64 s | 8,71 s | 25,0 m | 38,9 m |
 | Deportivo · DEP01 | 2,35 s | 6,01 s | 21,1 m | 33,1 m |
-| Moto · MOT01 | 3,83 s | 15,10 s | 34,0 m | 53,0 m |
+| Moto · MOT01 | 2,15 s | 11,01 s | 38,0 m | 57,9 m |
 
 Medimos en asfalto plano con Shift, desde que se pulsa la tecla y usando la velocidad sobre el piso (**Real** en F3). Las cifras excluyen la reacción del jugador. El tablero toma el giro de las ruedas y puede diferir de la velocidad real al patinar.
 
