@@ -1,20 +1,20 @@
 # GBAGPT · Gran Buenos Aires
 
-**[▶ Jugar GBA en el navegador · 0.4.38](https://sebacv86.github.io/GBAGPT/?v=0.4.38)**
+**[▶ Jugar GBA en el navegador · 0.4.39](https://sebacv86.github.io/GBAGPT/?v=0.4.39)**
 
 Recorré una Buenos Aires ficticia en 3D. Elegí **Rivadavia y Olivera**, un vehículo y **Jugar**. Acercate y mirá el vehículo para subir con **E**.
 
-## En qué hacer foco en la 0.4.38
+## En qué hacer foco en la 0.4.39
 
-En los dos ensayos empezás a pie. Dejá correr la escena unos segundos. Para distinguir mejor las chispas elegí las **21:00** en la portada.
+Probá el [choque a 60 km/h](https://sebacv86.github.io/GBAGPT/?v=0.4.39&ensayo=choque) con el DEP01. Cuando se detenga, la cámara muestra el auto de perfil. Con **Esc → Volver al inicio** cambiá al FAM01. En el segundo golpe se ven las dos mediciones juntas.
 
 | Estado | Qué probar | Resultado esperado |
 |---|---|---|
-| Listo | Deslizamiento a [20](https://sebacv86.github.io/GBAGPT/?v=0.4.38&ensayo=arrastre&kmh=20) y [55 km/h](https://sebacv86.github.io/GBAGPT/?v=0.4.38&ensayo=arrastre) | La moto recorre más distancia a 55. Emite chispas al rozar el piso y conserva la nafta |
-| Listo | [Golpe suave en el cordón](https://sebacv86.github.io/GBAGPT/?v=0.4.38&ensayo=deposito&kmh=10) | El tanque queda intacto |
-| Ajuste fino | [Golpe lateral a 40 km/h](https://sebacv86.github.io/GBAGPT/?v=0.4.38&ensayo=deposito) | El golpe abre la fuga. La moto cae y el roce alcanza el combustible. Se puede ver cómo baja la potencia con **F3** |
+| Listo | [A 20 km/h](https://sebacv86.github.io/GBAGPT/?v=0.4.39&ensayo=choque&kmh=20) y [a 90 km/h](https://sebacv86.github.io/GBAGPT/?v=0.4.39&ensayo=choque&kmh=90) | El daño se concentra en la trompa. A 90 el radiador pierde y las cubiertas delanteras se pinchan |
+| Listo | Elegí 90 y frená con **Espacio** desde la largada | El resultado usa la velocidad real de entrada. Si evitás el choque no aparece una medición nueva |
+| En ajuste | [A 130](https://sebacv86.github.io/GBAGPT/?v=0.4.39&ensayo=choque&kmh=130) y [a 200 km/h](https://sebacv86.github.io/GBAGPT/?v=0.4.39&ensayo=choque&kmh=200) | Revisá la carrocería y las piezas. En impactos extremos aún hay diferencias entre los guardabarros visibles y el contorno físico |
 
-**X** a pie conserva el estado de la moto. **X** desde el asiento la repara. El fuego afecta al vehículo. Sigue pendiente el efecto sobre personas.
+El cuadro conserva la primera medición aunque repares el auto con **X**. Para empezar una comparación nueva desde cero recargá la página.
 
 ### Aceleración y frenado a fondo
 
