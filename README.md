@@ -1,23 +1,21 @@
 # GBAGPT · Gran Buenos Aires
 
-**[▶ Jugar GBA en el navegador · 0.4.20](https://sebacv86.github.io/GBAGPT/?v=0.4.20)**
+**[▶ Jugar GBA en el navegador · 0.4.21](https://sebacv86.github.io/GBAGPT/?v=0.4.21)**
 
 Recorré una Buenos Aires ficticia en 3D. Elegí **Rivadavia y Olivera**, un vehículo y **Jugar**. Acercate y mirá el vehículo para subir con **E**.
 
-## En qué hacer foco en la 0.4.20
+## En qué hacer foco en la 0.4.21
 
-En la prueba de Costanera elegí uno de los autos y tocá **Jugar**. Dejá los mandos libres al pasar junto al farol. Los números del selector son velocidades de salida. El auto pierde algo de velocidad antes de llegar.
+En el [ensayo de roce del Corralón](https://sebacv86.github.io/GBAGPT/?v=0.4.21&ensayo=roce), elegí el auto y tocá **Jugar**. Arrancás paralelo al muro con un poco de deriva hacia la derecha. Dejá los mandos libres hasta pasar el final de la pared.
 
 | Estado | Qué probar | Resultado esperado |
 |---|---|---|
-| Listo | [Salir a 18 km/h](https://sebacv86.github.io/GBAGPT/?v=0.4.20&ensayo=espejo) y mirar el costado derecho | Al pasar a unos 12 km/h se pliega el espejo. El farol queda a centímetros de la puerta |
-| Listo | [Salir a 48 km/h](https://sebacv86.github.io/GBAGPT/?v=0.4.20&ensayo=espejo&kmh=48) | A unos 44 km/h se desprende la carcasa. La base queda en la puerta y la pieza cae por separado |
-| Ajuste fino | Repetí el segundo ensayo frenando con **Shift + Espacio** desde el inicio | Con suficiente frenada, el espejo se pliega y sigue en el auto |
-| Base para otros daños | Usá **F3** para leer el estado de cada lado y **X** desde el asiento | El auto recupera la pieza y su peso. El farol y el espejo opuesto permanecen intactos |
+| Listo | Frená con **Espacio** y mové el mouse para ver el costado derecho | Quedan rayas a la altura del roce. El espejo derecho se pliega. La puerta sigue en su lugar |
+| Listo | Abrí **F3** y usá **X** desde el asiento | Se distingue el roce de un choque de carrocería. La reparación limpia la pintura y recupera el espejo |
+| Ajuste fino | Compará el DEP01 y el FAM01. Repetí con [salida a 25 km/h](https://sebacv86.github.io/GBAGPT/?v=0.4.21&ensayo=roce&kmh=25) | La hendidura depende de cuánto empuja el auto contra la pared. Ir más rápido junto al muro no siempre lo abolla más |
+| Base para otros daños | En una partida común, rozá un poste o el canto de una pared | El rayón queda en la zona de contacto y sigue la forma de la chapa |
 
-Podés frenar con **Espacio** después del contacto y usar **0** y el mouse para mirar hacia la ventanilla derecha. La superficie del espejo todavía no muestra una vista trasera en vivo.
-
-Siguen disponibles [las ópticas a 30 km/h](https://sebacv86.github.io/GBAGPT/?v=0.4.20&ensayo=choque&kmh=30), [el choque frontal a 60](https://sebacv86.github.io/GBAGPT/?v=0.4.20&ensayo=choque) y [la puerta sin traba](https://sebacv86.github.io/GBAGPT/?v=0.4.20&ensayo=puerta).
+Para comparar, [pasá junto al farol de Costanera](https://sebacv86.github.io/GBAGPT/?v=0.4.21&ensayo=espejo). Ahí sólo toca el espejo y la pintura queda sana. También se mantienen el [choque frontal](https://sebacv86.github.io/GBAGPT/?v=0.4.21&ensayo=choque) y el [ensayo de puerta](https://sebacv86.github.io/GBAGPT/?v=0.4.21&ensayo=puerta).
 
 ### Aceleración y frenado a fondo
 
