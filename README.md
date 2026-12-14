@@ -1,21 +1,21 @@
 # GBAGPT · Gran Buenos Aires
 
-**[▶ Jugar GBA en el navegador · 0.4.28](https://sebacv86.github.io/GBAGPT/?v=0.4.28)**
+**[▶ Jugar GBA en el navegador · 0.4.29](https://sebacv86.github.io/GBAGPT/?v=0.4.29)**
 
 Recorré una Buenos Aires ficticia en 3D. Elegí **Rivadavia y Olivera**, un vehículo y **Jugar**. Acercate y mirá el vehículo para subir con **E**.
 
-## En qué hacer foco en la 0.4.28
+## En qué hacer foco en la 0.4.29
 
-En [Bacacay junto al Corralón](https://sebacv86.github.io/GBAGPT/?v=0.4.28&ensayo=hidrante) hay un hidrante junto al cordón. Esperá el impacto y frená en cuanto lo pases.
+En la [Costanera de noche](https://sebacv86.github.io/GBAGPT/?v=0.4.29&ensayo=farol) el auto apunta al farol que antes rozaba con el espejo. Frená con **Espacio** apenas lo pases para ver dónde queda.
 
 | Estado | Qué probar | Resultado esperado |
 |---|---|---|
-| Listo | [Salida a 16 km/h](https://sebacv86.github.io/GBAGPT/?v=0.4.28&ensayo=hidrante&kmh=16) | La toma sigue anclada y no sale agua |
-| Listo | [Salida a 30 km/h](https://sebacv86.github.io/GBAGPT/?v=0.4.28&ensayo=hidrante) y mirar con **C** | El hidrante se desprende y la columna de agua sale del piso donde estaba anclado |
-| Ajuste fino | [Salida a 40 km/h](https://sebacv86.github.io/GBAGPT/?v=0.4.28&ensayo=hidrante&kmh=40), frenar con **Espacio** y volver con **S** | El vehículo puede volver por el lugar de la toma. La pieza desprendida sigue teniendo colisión |
-| Base para otros daños urbanos | Usá **X** y después **P** | La reparación conserva el daño en la vereda. Al pausar se detiene también el agua |
+| Listo | [Salida a 24 km/h](https://sebacv86.github.io/GBAGPT/?v=0.4.29&ensayo=farol&kmh=24) | El farol resiste y sigue iluminado |
+| Ajuste fino | [Salida a 40 km/h](https://sebacv86.github.io/GBAGPT/?v=0.4.29&ensayo=farol) | Cede la base y se apaga la lámpara. Al frenar puede quedar apoyado sobre el auto |
+| Listo | [Salida a 55 km/h](https://sebacv86.github.io/GBAGPT/?v=0.4.29&ensayo=farol&kmh=55) y mirar con **C** | Quedan en el suelo el poste y el brazo. Las luces vecinas siguen encendidas |
+| Base para otros postes | [Rozá el mismo farol con el espejo](https://sebacv86.github.io/GBAGPT/?v=0.4.29&ensayo=espejo&kmh=48) | Se desprende el espejo derecho. El farol sigue de pie |
 
-La columna de agua y el secado de la vereda son efectos visuales. Podés repetir el [choque con el cartel de Bacacay](https://sebacv86.github.io/GBAGPT/?v=0.4.28&ensayo=cartel).
+La caída depende del contacto real del chasis y la velocidad perpendicular al golpe. **X** repara el vehículo y los daños de la calle se mantienen hasta volver al inicio.
 
 ### Aceleración y frenado a fondo
 
