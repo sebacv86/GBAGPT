@@ -1,15 +1,15 @@
 # GBAGPT · Gran Buenos Aires
 
-**[▶ Jugar GBA en el navegador · 0.4.50](https://sebacv86.github.io/GBAGPT/?v=0.4.50)**
+**[▶ Jugar GBA en el navegador · 0.4.51](https://sebacv86.github.io/GBAGPT/?v=0.4.51)**
 
 Recorré una Buenos Aires ficticia en 3D. Elegí **Rivadavia y Olivera**, un vehículo y **Jugar**. Acercate y mirá el vehículo para subir con **E**.
 
-## En qué hacer foco en la 0.4.50
+## En qué hacer foco en la 0.4.51
 
-- **Compará la imagen.** Abrí [Original](https://sebacv86.github.io/GBAGPT/?v=0.4.50&graficos=original&vehiculo=DEP01L) o [LowPoly](https://sebacv86.github.io/GBAGPT/?v=0.4.50&graficos=lowpoly&vehiculo=DEP01L). Ambos enlaces eligen el mismo deportivo. Probá Rivadavia y Olivera a las **13:00**. Con **Esc → Gráficos** cambiá el estilo y retomá la partida. Mirá los bordes del auto, las marcas de la avenida y las sombras. Fijate también en los **FPS** y el **ritmo** mientras manejás.
-- **Compará los deportivos.** Mantené el mismo estilo y elegí **Deportivo Low Pol - DEP01L** o **Deportivo · DEP01** al iniciar. El primero tiene 2.930 triángulos, incluidas las cuatro ruedas. Comparten medidas, manejo y cálculo de daños.
-- **Cámaras.** En una curva, mové el mouse y soltalo. Al segundo empieza a volver detrás del vehículo. Probá **0** para primera persona, **C** para el dron y **L** para volar libremente. En **H → Cámara** podés regular la sensibilidad e invertir el eje vertical.
-- **Peatones y tránsito.** Mirá el [cruce de Rivadavia y Olivera](https://sebacv86.github.io/GBAGPT/?v=0.4.50&ensayo=senda) con el dron. Con **O** podés seguir a la persona más cercana al centro de la pantalla y con **I** volvés a tu personaje.
+- **Estabilidad al conducir.** En Rivadavia y Olivera, acelerá en recta y después hacé una curva suave. Mirá el borde del techo y el alerón. Con **0**, repetilo mirando el capó desde adentro. Probá también la moto. El ajuste vale para ambos estilos.
+- **Luz y materiales.** Elegí [LowPoly con el DEP01L](https://sebacv86.github.io/GBAGPT/?v=0.4.51&graficos=lowpoly&vehiculo=DEP01L) a las **13:00**. Mirá los ladrillos del cine, los árboles y el paso de los peatones entre sol y sombra. Desde **Esc → Gráficos** podés cambiar a [Original](https://sebacv86.github.io/GBAGPT/?v=0.4.51&graficos=original&vehiculo=DEP01L) sin reiniciar.
+- **Asfalto.** Con **C** activá el dron y ajustá su altura con la rueda. Seguí la avenida para ver las manchas y reparaciones de la calzada. El desgaste está concentrado en el centro de los carriles y conserva las marcas viales.
+- **Rendimiento.** Empezá con 2.500 personas y 100 autos. Si algo vibra, fijate si el ritmo se mantiene cerca de ×1,00 y si pasa en los dos estilos. Con **F3** podés incluir los detalles en una captura.
 
 ### Aceleración y frenado a fondo
 
