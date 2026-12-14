@@ -1,21 +1,21 @@
 # GBAGPT · Gran Buenos Aires
 
-**[▶ Jugar GBA en el navegador · 0.4.21](https://sebacv86.github.io/GBAGPT/?v=0.4.21)**
+**[▶ Jugar GBA en el navegador · 0.4.22](https://sebacv86.github.io/GBAGPT/?v=0.4.22)**
 
 Recorré una Buenos Aires ficticia en 3D. Elegí **Rivadavia y Olivera**, un vehículo y **Jugar**. Acercate y mirá el vehículo para subir con **E**.
 
-## En qué hacer foco en la 0.4.21
+## En qué hacer foco en la 0.4.22
 
-En el [ensayo de roce del Corralón](https://sebacv86.github.io/GBAGPT/?v=0.4.21&ensayo=roce), elegí el auto y tocá **Jugar**. Arrancás paralelo al muro con un poco de deriva hacia la derecha. Dejá los mandos libres hasta pasar el final de la pared.
+En el Corralón, cada prueba empieza con el auto ya volcado, el conductor adentro y el techo apoyado en el piso. Dejá los mandos libres y usá **F3** para leer qué vidrios están dañados.
 
 | Estado | Qué probar | Resultado esperado |
 |---|---|---|
-| Listo | Frená con **Espacio** y mové el mouse para ver el costado derecho | Quedan rayas a la altura del roce. El espejo derecho se pliega. La puerta sigue en su lugar |
-| Listo | Abrí **F3** y usá **X** desde el asiento | Se distingue el roce de un choque de carrocería. La reparación limpia la pintura y recupera el espejo |
-| Ajuste fino | Compará el DEP01 y el FAM01. Repetí con [salida a 25 km/h](https://sebacv86.github.io/GBAGPT/?v=0.4.21&ensayo=roce&kmh=25) | La hendidura depende de cuánto empuja el auto contra la pared. Ir más rápido junto al muro no siempre lo abolla más |
-| Base para otros daños | En una partida común, rozá un poste o el canto de una pared | El rayón queda en la zona de contacto y sigue la forma de la chapa |
+| Listo | [Deslizar a 5 km/h](https://sebacv86.github.io/GBAGPT/?v=0.4.22&ensayo=techo&kmh=5) | El auto apenas avanza y los cristales quedan sanos |
+| Ajuste fino | [Deslizar a 15 km/h](https://sebacv86.github.io/GBAGPT/?v=0.4.22&ensayo=techo&kmh=15) y mirar con **0** | Aparece una grieta en el parabrisas. El habitáculo acompaña el vuelco y la cámara exterior conserva el horizonte |
+| Listo | [Deslizar a 40 km/h](https://sebacv86.github.io/GBAGPT/?v=0.4.22&ensayo=techo) y usar **X** desde el asiento | Se dañan varios cristales en distintas etapas. X apoya el auto en sus ruedas y lo repara junto con el conductor |
+| Base para otros daños | Mirá el auto de costado antes de repararlo | El techo se apoya en el piso, las ruedas quedan en el aire y el piloto conserva su lugar en el asiento |
 
-Para comparar, [pasá junto al farol de Costanera](https://sebacv86.github.io/GBAGPT/?v=0.4.21&ensayo=espejo). Ahí sólo toca el espejo y la pintura queda sana. También se mantienen el [choque frontal](https://sebacv86.github.io/GBAGPT/?v=0.4.21&ensayo=choque) y el [ensayo de puerta](https://sebacv86.github.io/GBAGPT/?v=0.4.21&ensayo=puerta).
+El diagnóstico indica a qué distancia de arrastre se produjo el último daño de vidrio. Podés repetir el [roce lateral](https://sebacv86.github.io/GBAGPT/?v=0.4.22&ensayo=roce) y el [choque frontal](https://sebacv86.github.io/GBAGPT/?v=0.4.22&ensayo=choque).
 
 ### Aceleración y frenado a fondo
 
