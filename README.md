@@ -1,21 +1,21 @@
 # GBAGPT · Gran Buenos Aires
 
-**[▶ Jugar GBA en el navegador · 0.4.29](https://sebacv86.github.io/GBAGPT/?v=0.4.29)**
+**[▶ Jugar GBA en el navegador · 0.4.30](https://sebacv86.github.io/GBAGPT/?v=0.4.30)**
 
 Recorré una Buenos Aires ficticia en 3D. Elegí **Rivadavia y Olivera**, un vehículo y **Jugar**. Acercate y mirá el vehículo para subir con **E**.
 
-## En qué hacer foco en la 0.4.29
+## En qué hacer foco en la 0.4.30
 
-En la [Costanera de noche](https://sebacv86.github.io/GBAGPT/?v=0.4.29&ensayo=farol) el auto apunta al farol que antes rozaba con el espejo. Frená con **Espacio** apenas lo pases para ver dónde queda.
+Los dos ensayos apuntan a un semáforo real del mapa. Dejá que el auto lo toque y frená con **Espacio** al pasar junto al poste. Podés mirar el cruce desde el dron con **C**.
 
 | Estado | Qué probar | Resultado esperado |
 |---|---|---|
-| Listo | [Salida a 24 km/h](https://sebacv86.github.io/GBAGPT/?v=0.4.29&ensayo=farol&kmh=24) | El farol resiste y sigue iluminado |
-| Ajuste fino | [Salida a 40 km/h](https://sebacv86.github.io/GBAGPT/?v=0.4.29&ensayo=farol) | Cede la base y se apaga la lámpara. Al frenar puede quedar apoyado sobre el auto |
-| Listo | [Salida a 55 km/h](https://sebacv86.github.io/GBAGPT/?v=0.4.29&ensayo=farol&kmh=55) y mirar con **C** | Quedan en el suelo el poste y el brazo. Las luces vecinas siguen encendidas |
-| Base para otros postes | [Rozá el mismo farol con el espejo](https://sebacv86.github.io/GBAGPT/?v=0.4.29&ensayo=espejo&kmh=48) | Se desprende el espejo derecho. El farol sigue de pie |
+| Listo | [Salida a 22 km/h](https://sebacv86.github.io/GBAGPT/?v=0.4.30&ensayo=semaforo&kmh=22) | El anclaje resiste y el semáforo sigue funcionando |
+| Ajuste fino | [Avenida Rivadavia a 40 km/h](https://sebacv86.github.io/GBAGPT/?v=0.4.30&ensayo=semaforo) | Cae el soporte con el brazo largo y las dos luces se apagan. Las demás esquinas siguen con su ciclo |
+| Listo | [Semáforo de calle](https://sebacv86.github.io/GBAGPT/?v=0.4.30&ensayo=semaforo&poste=corto) | El poste corto se desprende. **X** repara el auto y el semáforo sigue caído |
+| Base para el tránsito | En una partida con tránsito, observá un cruce que haya perdido todos sus postes | Los conductores y peatones aplican las reglas de un cruce sin semáforo |
 
-La caída depende del contacto real del chasis y la velocidad perpendicular al golpe. **X** repara el vehículo y los daños de la calle se mantienen hasta volver al inicio.
+La condición depende de la velocidad perpendicular al impacto. Podés comparar con el [farol de la Costanera](https://sebacv86.github.io/GBAGPT/?v=0.4.30&ensayo=farol).
 
 ### Aceleración y frenado a fondo
 
