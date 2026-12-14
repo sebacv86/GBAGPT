@@ -1,20 +1,20 @@
 # GBAGPT · Gran Buenos Aires
 
-**[▶ Jugar GBA en el navegador · 0.4.39](https://sebacv86.github.io/GBAGPT/?v=0.4.39)**
+**[▶ Jugar GBA en el navegador · 0.4.40](https://sebacv86.github.io/GBAGPT/?v=0.4.40)**
 
 Recorré una Buenos Aires ficticia en 3D. Elegí **Rivadavia y Olivera**, un vehículo y **Jugar**. Acercate y mirá el vehículo para subir con **E**.
 
-## En qué hacer foco en la 0.4.39
+## En qué hacer foco en la 0.4.40
 
-Probá el [choque a 60 km/h](https://sebacv86.github.io/GBAGPT/?v=0.4.39&ensayo=choque) con el DEP01. Cuando se detenga, la cámara muestra el auto de perfil. Con **Esc → Volver al inicio** cambiá al FAM01. En el segundo golpe se ven las dos mediciones juntas.
+En el Corralón elegí un auto y dejá que llegue al muro. Una vez detenido, la cámara pasa al costado. Podés examinar el habitáculo con **0** y las ruedas desde arriba con **C**.
 
 | Estado | Qué probar | Resultado esperado |
 |---|---|---|
-| Listo | [A 20 km/h](https://sebacv86.github.io/GBAGPT/?v=0.4.39&ensayo=choque&kmh=20) y [a 90 km/h](https://sebacv86.github.io/GBAGPT/?v=0.4.39&ensayo=choque&kmh=90) | El daño se concentra en la trompa. A 90 el radiador pierde y las cubiertas delanteras se pinchan |
-| Listo | Elegí 90 y frená con **Espacio** desde la largada | El resultado usa la velocidad real de entrada. Si evitás el choque no aparece una medición nueva |
-| En ajuste | [A 130](https://sebacv86.github.io/GBAGPT/?v=0.4.39&ensayo=choque&kmh=130) y [a 200 km/h](https://sebacv86.github.io/GBAGPT/?v=0.4.39&ensayo=choque&kmh=200) | Revisá la carrocería y las piezas. En impactos extremos aún hay diferencias entre los guardabarros visibles y el contorno físico |
+| Listo | [Choque frontal a 60 km/h](https://sebacv86.github.io/GBAGPT/?v=0.4.40&ensayo=choque) y [a 90](https://sebacv86.github.io/GBAGPT/?v=0.4.40&ensayo=choque&kmh=90) | Al dañarse la trompa, el soporte del volante y las butacas conservan su lugar |
+| Base para impactos sucesivos | [Choque a 130](https://sebacv86.github.io/GBAGPT/?v=0.4.40&ensayo=choque&kmh=130) y [a 200 km/h](https://sebacv86.github.io/GBAGPT/?v=0.4.40&ensayo=choque&kmh=200) | La rueda expuesta tiene contacto propio, aunque el centro de la trompa haya retrocedido más |
+| Listo | Repará con **X** desde el asiento | Las piezas y el perfil de colisión recuperan sus medidas iniciales |
 
-El cuadro conserva la primera medición aunque repares el auto con **X**. Para empezar una comparación nueva desde cero recargá la página.
+Quedan en ajuste algunos pliegues en los guardabarros y el estado de las puertas cuando se comprime el marco.
 
 ### Aceleración y frenado a fondo
 
@@ -39,7 +39,7 @@ Para compartir un problema, tocá **F3** antes de sacar la captura o usá **Esc 
 | X | A pie, traer el vehículo inicial. Al conducir, repararlo y apoyar las ruedas en el piso con el conductor a bordo |
 | W y Shift + W | Acelerar de a poco o a fondo |
 | A y D | Doblar progresivamente |
-| Shift + A o D | Dar un volantazo, también al frenar en curva |
+| Shift + A o D | Volantazo hacia el lado elegido, incluso al frenar. En autos, 30 % extra de recorrido al inicio, hasta el tope de dirección |
 | Espacio | Frenar y mantener detenido |
 | Shift + Espacio | Frenar a fondo. Sumá A o D para derrapar |
 | S | Reversa en auto o retroceder con los pies en moto |
