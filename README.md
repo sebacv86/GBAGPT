@@ -1,20 +1,20 @@
 # GBAGPT · Gran Buenos Aires
 
-**[▶ Jugar GBA en el navegador · 0.4.45](https://sebacv86.github.io/GBAGPT/?v=0.4.45)**
+**[▶ Jugar GBA en el navegador · 0.4.46](https://sebacv86.github.io/GBAGPT/?v=0.4.46)**
 
 Recorré una Buenos Aires ficticia en 3D. Elegí **Rivadavia y Olivera**, un vehículo y **Jugar**. Acercate y mirá el vehículo para subir con **E**.
 
-## En qué hacer foco en la 0.4.45
+## En qué hacer foco en la 0.4.46
 
-Observá los dos costados del motor al acercar la cámara y compará los dos modelos.
+**El sonido sigue apagado al inicio.** Entrá con Jugar y presioná **B** antes del impacto. Podés volver al menú y cambiar la velocidad para escuchar otra vez.
 
 | Estado | Qué probar | Resultado esperado |
 |---|---|---|
-| Control de manejo | [Choque a 60 km/h](https://sebacv86.github.io/GBAGPT/?v=0.4.45&ensayo=choque) | La trompa se pliega, el radiador pierde líquido y podés retroceder |
-| Base para choques sucesivos | [A 130](https://sebacv86.github.io/GBAGPT/?v=0.4.45&ensayo=choque&kmh=130) y [a 200 km/h](https://sebacv86.github.io/GBAGPT/?v=0.4.45&ensayo=choque&kmh=200) | La forma física acompaña mejor el travesaño a ambos lados del motor |
-| Listo | **X** desde el asiento | Se recuperan la forma y el motor |
+| Listo | [Golpe a 20 km/h](https://sebacv86.github.io/GBAGPT/?v=0.4.46&ensayo=choque&kmh=20) y [a 60 km/h](https://sebacv86.github.io/GBAGPT/?v=0.4.46&ensayo=choque) | Cambian el peso del impacto y la duración del crujido |
+| Ajuste de sonido | [FAM01 a 90 km/h](https://sebacv86.github.io/GBAGPT/?v=0.4.46&ensayo=choque&kmh=90) | Se escucha la chapa y, si se quiebra un cristal, una segunda capa de vidrio |
+| Listo | [Alarma de un auto estacionado](https://sebacv86.github.io/GBAGPT/?v=0.4.46&ensayo=alarma) | El golpe y la alarma son independientes. Con **B** podés silenciar ambos |
 
-Los apoyos se calcularon sobre los dos autos. Algunos pliegues junto a las ruedas siguen sobresaliendo de la forma física en los golpes más fuertes.
+El volumen relativo de los impactos y el sonido del motor siguen en ajuste.
 
 ### Aceleración y frenado a fondo
 
