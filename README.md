@@ -1,21 +1,21 @@
 # GBAGPT · Gran Buenos Aires
 
-**[▶ Jugar GBA en el navegador · 0.4.27](https://sebacv86.github.io/GBAGPT/?v=0.4.27)**
+**[▶ Jugar GBA en el navegador · 0.4.28](https://sebacv86.github.io/GBAGPT/?v=0.4.28)**
 
 Recorré una Buenos Aires ficticia en 3D. Elegí **Rivadavia y Olivera**, un vehículo y **Jugar**. Acercate y mirá el vehículo para subir con **E**.
 
-## En qué hacer foco en la 0.4.27
+## En qué hacer foco en la 0.4.28
 
-El [ensayo de Bacacay](https://sebacv86.github.io/GBAGPT/?v=0.4.27&ensayo=cartel) empieza junto a la esquina del Corralón. Dejá que el auto toque el poste, frená y usá **C** para verlo desde arriba.
+En [Bacacay junto al Corralón](https://sebacv86.github.io/GBAGPT/?v=0.4.28&ensayo=hidrante) hay un hidrante junto al cordón. Esperá el impacto y frená en cuanto lo pases.
 
 | Estado | Qué probar | Resultado esperado |
 |---|---|---|
-| Listo | [Salida a 12 km/h](https://sebacv86.github.io/GBAGPT/?v=0.4.27&ensayo=cartel&kmh=12) | El cartel permanece de pie y detiene el auto |
-| Ajuste fino | [Salida a 30 km/h](https://sebacv86.github.io/GBAGPT/?v=0.4.27&ensayo=cartel) | El poste cede y la placa conserva nombre y flecha. Puede apoyarse sobre el auto |
-| Listo | [Salida a 50 km/h](https://sebacv86.github.io/GBAGPT/?v=0.4.27&ensayo=cartel&kmh=50) y usar **X** tras frenar | El auto se repara y el cartel sigue donde cayó |
-| Base para la ciudad | Volvé a la pantalla de inicio y jugá otra vez | En la partida nueva el cartel vuelve a su posición original |
+| Listo | [Salida a 16 km/h](https://sebacv86.github.io/GBAGPT/?v=0.4.28&ensayo=hidrante&kmh=16) | La toma sigue anclada y no sale agua |
+| Listo | [Salida a 30 km/h](https://sebacv86.github.io/GBAGPT/?v=0.4.28&ensayo=hidrante) y mirar con **C** | El hidrante se desprende y la columna de agua sale del piso donde estaba anclado |
+| Ajuste fino | [Salida a 40 km/h](https://sebacv86.github.io/GBAGPT/?v=0.4.28&ensayo=hidrante&kmh=40), frenar con **Espacio** y volver con **S** | El vehículo puede volver por el lugar de la toma. La pieza desprendida sigue teniendo colisión |
+| Base para otros daños urbanos | Usá **X** y después **P** | La reparación conserva el daño en la vereda. Al pausar se detiene también el agua |
 
-El cálculo depende de la velocidad con la que empujás el poste. Un roce paralelo apenas lo carga. También podés volver al [ensayo de huellas](https://sebacv86.github.io/GBAGPT/?v=0.4.27&ensayo=huellas).
+La columna de agua y el secado de la vereda son efectos visuales. Podés repetir el [choque con el cartel de Bacacay](https://sebacv86.github.io/GBAGPT/?v=0.4.28&ensayo=cartel).
 
 ### Aceleración y frenado a fondo
 
