@@ -1,21 +1,21 @@
 # GBAGPT · Gran Buenos Aires
 
-**[▶ Jugar GBA en el navegador · 0.4.12](https://sebacv86.github.io/GBAGPT/?v=0.4.12)**
+**[▶ Jugar GBA en el navegador · 0.4.13](https://sebacv86.github.io/GBAGPT/?v=0.4.13)**
 
 Recorré una Buenos Aires ficticia en 3D. Elegí **Rivadavia y Olivera**, un vehículo y **Jugar**. Acercate y mirá el vehículo para subir con **E**.
 
-## En qué hacer foco en la 0.4.12
+## En qué hacer foco en la 0.4.13
 
-En **Rivadavia y Olivera**, tocá **0** antes de subir al vehículo. Probá primero el **DEP01** y después la **MOT01**. También funciona el cero del teclado numérico.
+En **San Jacinto**, elegí **DEP01**, **Sin gente** y **Sin autos**. Subí con **E** y mantené **Shift + W** hacia la defensa de la costa. Repetí con el **FAM01**.
 
 | Estado | Qué probar | Resultado esperado |
 |---|---|---|
-| Listo | Tocá 0, subí con E, cambiá al dron con C y volvé con C | La cámara vuelve a la primera persona. Tocá 0 otra vez para recuperar la vista exterior |
-| Listo | Mantené Espacio hasta detenerte. Sin soltarlo, apretá S y después soltá Espacio | El vehículo se mantiene quieto hasta que soltás el freno. En la moto el piloto retrocede con los pies en punto muerto |
-| Listo | Compará Espacio con Shift + Espacio y S con Shift + S | Shift aplica el freno a fondo o aumenta el empuje en reversa. El juego empieza en silencio y B activa o apaga el sonido |
-| Ajuste fino | Doblá en primera persona, mirá a un costado con el mouse y seguí avanzando | La mirada acompaña la curva y vuelve gradualmente al frente. Fijate cuánto se ve de la calle, del volante y del manubrio |
+| Listo | Observá el tablero tras el golpe y tocá F3 | Si el frente se hundió en la zona del radiador, aparece el aviso de fuga. F3 muestra el nivel de líquido, la temperatura y la potencia disponible |
+| Listo | Seguí acelerando contra la defensa. Cuando se funda el motor, presioná X al volante y salí con S | El motor pierde potencia antes de apagarse. Tras la reparación vuelve a arrancar y se puede retroceder |
+| Ajuste fino | Mirá el vapor desde el exterior y cambiá a primera persona con 0 | Se distingue la avería. El vapor baja de intensidad desde el habitáculo para que se vea la calle |
+| Base para daños mecánicos | Antes de que se funda, bajá con E, esperá y volvé a subir | Se enfría al apagarlo y conserva la fuga. Traerlo con X desde afuera mantiene el daño |
 
-Si todavía avanzás, **S** espera hasta que estés casi detenido. Usá **Espacio** para frenar. El freno tiene prioridad sobre W y S. Los espejos todavía no muestran el tránsito de atrás.
+El tiempo de calentamiento está acelerado para el juego. En el ensayo con un golpe fuerte y carga sostenida, el deportivo se fundió en unos 20 segundos. La duración cambia con la rotura, el acelerador y la velocidad.
 
 ### Aceleración y frenado a fondo
 
