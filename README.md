@@ -1,21 +1,20 @@
 # GBAGPT · Gran Buenos Aires
 
-**[▶ Jugar GBA en el navegador · 0.4.35](https://sebacv86.github.io/GBAGPT/?v=0.4.35)**
+**[▶ Jugar GBA en el navegador · 0.4.36](https://sebacv86.github.io/GBAGPT/?v=0.4.36)**
 
 Recorré una Buenos Aires ficticia en 3D. Elegí **Rivadavia y Olivera**, un vehículo y **Jugar**. Acercate y mirá el vehículo para subir con **E**.
 
-## En qué hacer foco en la 0.4.35
+## En qué hacer foco en la 0.4.36
 
-Si tenés un joystick con mapeo estándar, presioná un botón dentro de la página. En **H** podés alternar entre **Teclado** y **Mando**. Los nombres de los botones corresponden a la distribución de Xbox.
+En la plaza podés elegir el objeto y la velocidad. Arrancá sin tocar los mandos para comparar los impactos. Con **C** podés ver dónde terminó cada pieza.
 
 | Estado | Qué probar | Resultado esperado |
 |---|---|---|
-| Listo en pruebas simuladas | [Arrancar desde cero](https://sebacv86.github.io/GBAGPT/?v=0.4.35&ensayo=huellas&kmh=0) con **RT** a distinta presión | El acelerador sube gradualmente. **LT** frena y **B** retrocede |
-| Ajuste fino | [Volante a 60 km/h](https://sebacv86.github.io/GBAGPT/?v=0.4.35&ensayo=volante), mover la palanca izquierda y repetir con **RB** | RB es el equivalente de Shift y permite un giro inicial más cerrado |
-| Ajuste fino | En la moto, acelerá con **RB + RT** y llevá la palanca izquierda hacia atrás | El piloto carga el peso atrás. Si lo llevás hacia adelante, vuelve a cargar la rueda delantera |
-| Requiere un mando físico | Chocar y volver a probar tras desactivar la vibración desde **H** | En mandos y navegadores compatibles se siente un pulso al impactar. Se puede apagar sin silenciar el juego |
+| Listo | [Banco a 5 km/h](https://sebacv86.github.io/GBAGPT/?v=0.4.36&ensayo=banco&kmh=5) y [a 25 km/h](https://sebacv86.github.io/GBAGPT/?v=0.4.36&ensayo=banco) | Con el golpe suave queda fijo. A 25 se desprende y gira |
+| Ajuste fino | [Tacho](https://sebacv86.github.io/GBAGPT/?v=0.4.36&ensayo=tacho) y [buzón](https://sebacv86.github.io/GBAGPT/?v=0.4.36&ensayo=buzon) | Cada uno sale con una velocidad y una rotación propias |
+| Base para peatones | [Buzón a 45 km/h](https://sebacv86.github.io/GBAGPT/?v=0.4.36&ensayo=buzon&kmh=45) | El objeto conserva su forma al caer. En la partida libre, la gente evita la pieza en reposo |
 
-Con **A** subís y bajás, con **X** traés o reparás el vehículo y con **Y** cambiás la vista en primera persona. El teclado y el mouse siguen disponibles.
+El ensayo aislado se inicia sin peatones. La partida libre conserva el tránsito y la cantidad de gente que elijas.
 
 ### Aceleración y frenado a fondo
 
