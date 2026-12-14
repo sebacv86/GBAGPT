@@ -1,32 +1,30 @@
 # GBAGPT · Gran Buenos Aires
 
-**[▶ Jugar GBA en el navegador · 0.4.54](https://sebacv86.github.io/GBAGPT/?v=0.4.54)**
+**[▶ Jugar GBA en el navegador · 0.4.56](https://sebacv86.github.io/GBAGPT/?v=0.4.56)**
 
 Recorré una Buenos Aires ficticia en 3D. Elegí **Rivadavia y Olivera**, un vehículo y **Jugar**. Acercate y mirá el vehículo para subir con **E**.
 
 [Etapas de desarrollo](#etapas-de-desarrollo) · [Controles](#controles)
 
-## En qué hacer foco en la 0.4.54
+## En qué hacer foco en la 0.4.56
 
-- **Ritmo de la ciudad.** Elegí Corralón municipal, 07:30, DEP01, 10.000 peatones y 600 autos. Mirá si el ritmo se acerca a ×1,00 y si cambia después de dos o tres minutos. La densidad se reparte por la ciudad.
-- **Comparar estilos.** Alterná [Original](https://sebacv86.github.io/GBAGPT/?v=0.4.54&graficos=original&vehiculo=DEP01L) y [LowPoly](https://sebacv86.github.io/GBAGPT/?v=0.4.54&graficos=lowpoly&vehiculo=DEP01L) desde **Esc → Gráficos**. Para ver la diferencia en la cantidad de triángulos del auto, elegí el DEP01 normal. El DEP01L ya usa una malla liviana.
-- **Diagnóstico.** Pulsá **F3**. El paso y sus componentes ahora cubren el mismo segundo. La física espera a peatones y conductores, que calculan en paralelo. En **Esc → Copiar diagnóstico** se incluye el promedio del mayor de los dos tiempos en cada paso. La columna Resto incluye el tiempo que falta para completar el paso.
-
-Podés inspeccionar una persona o un auto con el clic central y seguirlos con **O**. Volvé con **I**. Se siguen afinando las filas en las esquinas. Los perfiles de la ficha y los propietarios son provisionales. Los viajes completos y los sistemas de vida, búsqueda y munición quedan pendientes.
+- **Esquinas y plazas.** En Rivadavia y Olivera, elegí 5.000 o 10.000 peatones y pulsá **C**. Mirá el último tramo del rojo y el primer verde. La fila debe quedarse quieta, dejar paso sobre la vereda y repartirse a lo ancho de la senda. Seguí con el clic central y **O** a dos personas que caminen juntas. La ficha indica a quién acompañan.
+- **Avenidas.** Elegí 600 autos. Al llegar a una fila en rojo, mirá si el conductor señaliza y cambia al carril libre. Cuando hay dos filas y una salida obstruida, ambos carriles deben turnarse. Si la obstrucción continúa y hay otro giro legal libre, el conductor puede desviarse.
+- **Estacionamiento.** En una avenida, seguí un auto cuya ficha indique que busca estacionamiento. Esperá a que se acerque al cordón derecho, se detenga y señalice antes de reincorporarse. Para dejar de seguirlo pulsá **I**.
 
 ## Etapas de desarrollo
 
-**Versión jugable 0.4.54** · 14 de diciembre de 2026
+**Versión jugable 0.4.56** · 14 de diciembre de 2026
 
-El enlace **Jugar** abre la versión estable. Las mejoras marcadas *en prueba* se están evaluando localmente. La próxima versión jugable requiere que **peatones y tránsito alcancen al menos el 90 % operativo cada uno** en el mapa de prueba.
+Las etapas 3 y 4 cumplen las diez comprobaciones definidas para el mapa de prueba. Las rutinas de domicilio y trabajo corresponden a la etapa 6.
 
-| Etapa | Sistema | Estado | Disponible en la 0.4.54 | En prueba o pendiente |
+| Etapa | Sistema | Estado | Disponible en la 0.4.56 | En prueba o pendiente |
 |---:|---|---|---|---|
 | 0 | Arquitectura y rendimiento | Base operativa | Un HTML autónomo. La física, los peatones y los conductores se calculan en hilos separados. F3 mide el ritmo y el costo de cada tarea. | Validar la meta de 40.000 personas y unos 5.000 vehículos en el mapa completo y en equipos de cuatro núcleos. |
-| 1 | Ciudad 3D, cámara y personaje | Mapa de prueba jugable | Dos islas, un puente, 118 manzanas y 1.172 edificios. Ciclo de luz, estilos Original y LowPoly. Vista de hombro, primera persona, dron, cámara libre y seguimiento. | Extender el mapa a 7,6 × 5 km, agregar autopistas e interiores e completar las vistas de pasajero, muerte y helicóptero con las acciones correspondientes. |
+| 1 | Ciudad 3D, cámara y personaje | Mapa de prueba jugable | Dos islas, un puente, 118 manzanas y 1.172 edificios. Ciclo de luz, estilos Original y LowPoly. Vista de hombro, primera persona, dron, cámara libre y seguimiento. | Extender el mapa a 7,6 × 5 km, agregar autopistas e interiores y completar las vistas de pasajero, muerte y helicóptero con las acciones correspondientes. |
 | 2 | Manejo de autos y motos | Avanzada | FAM01, DEP01, DEP01L y MOT01. Conductor y vehículo independientes, suspensión, agarre, frenada, derrape, equilibrio y transferencia de peso. | Ampliar la flota y validar las maniobras al límite del agarre en distintos pisos. |
-| **3** | **Peatones, sensores y sendas** | **Avanzada** | Hasta 10.000 peatones en la ciudad. Caminan por veredas, calculan si alcanza el verde y detectan obstáculos, marcha atrás y derrapes. La ficha indica por qué esperan. | *En prueba* el uso del ancho de la senda, el cruce en ambos sentidos y la espera sin oscilaciones. Falta validar las esquinas más concurridas en recorridos largos. |
-| **4** | **Tránsito y conducción por IA** | **Avanzada** | Hasta 600 autos. En 500 m usan la física del jugador mediante acelerador, freno y volante. Más lejos mantienen el recorrido con un modelo liviano. Respetan prioridades, ceden a peatones y comprueban el espacio de salida. | *En prueba* el cambio a un carril libre antes del semáforo. Faltan alternancia en estrechamientos, desvíos ante bloqueos largos, estacionamiento autónomo y viajes con destino. |
+| **3** | **Peatones, sensores y sendas** | **10/10** | Veredas, sendas con varias franjas, rampas en esquinas, filas, acompañantes y accesos a 12 plazas. Sensores para hasta 10.000 peatones. | Ampliar las pruebas a otros mapas y reducir esperas en las esquinas con más demanda. |
+| **4** | **Tránsito y conducción por IA** | **10/10** | Hasta 600 autos. Control por acelerador, freno y volante dentro de 500 m, modelo liviano fuera de ese radio. Prioridades, cambios de carril, cremallera, desvíos y estacionamiento en avenidas. | Ampliar la variedad de lugares de estacionamiento. Integrar los viajes con las rutinas de la etapa 6. |
 | **5** | **Colisiones, daños y caídas** | Avanzada en vehículos | Daños en carrocería, ruedas, motor, radiador, tanque, puertas, cristales y otras piezas. Reacción del torso al impacto y caída del motociclista con cuerpo articulado. | Completar lesiones localizadas, caídas de peatones y ocupantes sin cinturón. Medir impactos simultáneos con muchos vehículos. |
 | **6** | **Rutinas, propietarios y horarios** | Perfiles iniciales | Las fichas muestran nombre, edad, residencia, ocupación y horario de referencia. La acción y el siguiente tramo se actualizan durante el viaje. El conductor figura como dueño provisional. | Vincular domicilio, trabajo, vehículo y horario. Simular la ida y la vuelta según el día y la hora, con entradas y salidas de edificios. |
 | **7** | **Transporte público y servicios** | Pendiente | La red vial y las sendas sirven de base para los recorridos. | Incorporar colectivos, taxis con pasajeros, paradas, combinaciones, trenes, servicios municipales y emergencias. |
@@ -35,7 +33,7 @@ El enlace **Jugar** abre la versión estable. Las mejoras marcadas *en prueba* s
 
 ### Cómo medimos las etapas 3 y 4
 
-En la versión estable, **7 de 10 comprobaciones** están verificadas para peatones y **7 de 10** para tránsito. Cada una requiere una prueba reproducible. Una comprobación parcial o pendiente queda fuera del recuento. El objetivo para la próxima versión es **9 de 10 en cada etapa**, con pruebas conjuntas de circulación. Este indicador mide la funcionalidad del mapa de prueba. La escala de la ciudad completa se evalúa aparte.
+**10 de 10 en cada etapa** equivale al 100 % de estas comprobaciones funcionales. Cada fila tiene el mismo peso. El objetivo de escala de la ciudad completa y las demás etapas se evalúan por separado.
 
 | Área | Etapa 3 · Peatones | Etapa 4 · Tránsito |
 |---|---|---|
@@ -46,20 +44,21 @@ En la versión estable, **7 de 10 comprobaciones** están verificadas para peato
 | 5. Convivencia | Verificada · Se detectan vehículos que avanzan, retroceden o se deslizan de costado. | Verificada · Los conductores ceden a los peatones durante el giro y la marcha recta. |
 | 6. Congestión | Verificada · Tras la espera en pasos sin semáforo se aprovechan huecos seguros entre autos detenidos. | Verificada · Pide paso el primero de la fila y se comprueba que la salida esté despejada. |
 | 7. Capacidad | Verificada · Los sensores permiten simular 10.000 peatones y se contrastaron con las consultas completas. | Verificada · Dos filas pueden avanzar en paralelo con verde. Si una salida está ocupada, la otra puede avanzar. |
-| 8. Reparto del espacio | En prueba · Las personas se reparten a lo ancho y dejan lugar al sentido contrario. | En prueba · Al acercarse a una cola en rojo, el conductor que sigue derecho busca un carril libre, señala y comprueba el hueco dos veces. |
-| 9. Filas y bloqueos | En prueba · La fila conserva su posición sin bloquear a quien sigue por la vereda. | Parcial · Falta alternar el paso al reducirse los carriles y resolver bloqueos prolongados. |
-| 10. Recorridos completos | Parcial · Falta validar en conjunto esquinas saturadas, accesos, rampas y acompañantes. | Parcial · Faltan búsqueda de estacionamiento, llegada y salida autónomas. |
+| 8. Reparto del espacio | Verificada · Las personas se distribuyen a lo ancho de la senda y dejan lugar al sentido opuesto. | Verificada · Al acercarse a una fila en rojo, comprueba el hueco antes y después del guiño. |
+| 9. Filas y bloqueos | Verificada · La fila conserva su posición y deja pasar a quien continúa por la vereda. | Verificada · Dos filas alternan ante una salida obstruida. Un bloqueo prolongado puede generar un desvío legal. |
+| 10. Recorridos completos | Verificada · Cruces por rampas, acceso y salida de plazas, acompañantes y ensayo de esquinas concurridas. | Verificada · Busca un lugar alcanzable, descarta espacios ocupados, se estaciona y espera un hueco para salir. |
 
-### Resultados de las pruebas
+### Resultados de las pruebas de la 0.4.56
 
 | Prueba | Resultado | Alcance |
 |---|---|---|
-| Sensores peatonales | 851.976 consultas con resultados idénticos a la comprobación completa | 14 escenarios con obstáculos, peatones y autos |
-| Ciudad con 10.000 peatones y 600 autos | Original a 143,6 FPS y ritmo ×0,994. LowPoly a 143,9 FPS y ritmo ×0,993 | Edge a 1920 × 917, DEP01 detenido en Rivadavia y Olivera. Cuatro muestras de siete segundos por estilo |
-| Partida de 168 segundos en el Corralón | Ritmo ×0,981 entre los segundos 158 y 166 | Misma densidad, LowPoly y DEP01 detenido. El rendimiento al manejar y con choques puede variar |
-| Cruces en paralelo, en prueba | 50 personas en cuatro grupos. Hasta tres a la par en un sentido y cuatro en total con flujo opuesto | Dos orientaciones de senda. Se registró una separación mínima de 58,4 cm entre centros |
-| Espera en fila, en prueba | 54 personas cruzaron en verde. Cero inversiones de marcha durante los últimos diez segundos de rojo | Tres filas de 18 personas con llegada recta y giros a ambos lados |
-| Cambio de carril, en prueba | 31 escenarios dirigidos aprobados | Incluye autos que se acercan por detrás, peatones en el trayecto y cancelación de la maniobra |
+| Ciudad | 68.725 cruces a pie y 13.855 de vehículos. 123 cambios de carril y 93 salidas de estacionamiento | Nueve partidas de 5 minutos con 2.500 personas y 100 autos |
+| Carga máxima del menú | 4.600 cruces a pie y 1.392 de vehículos | Una partida de 75 segundos con 10.000 peatones y 600 autos |
+| Peatones | 50 personas en sendas, 54 en filas y otra fila de 18 con un transeúnte que pasa por la vereda | Hasta cuatro personas a la par en ambos sentidos. Ninguna inversión de marcha en los últimos diez segundos de rojo en las filas ensayadas |
+| Accesos y acompañantes | 66 y 201 personas cruzaron una calle, entraron a una plaza y volvieron a la vereda | Dos ensayos peatonales de tres minutos con 2.500 y 10.000 personas |
+| Conductores | 31 casos de cambio de carril y 10 de confluencia, desvío y estacionamiento | Pruebas dirigidas con física completa y con simulación lejana |
+
+En las diez partidas conjuntas, con el jugador quieto, no se registraron choques entre vehículos ni entradas en rojo. En las nueve de cinco minutos, la mayor espera peatonal fue de 63,17 s y la de un auto fue de 106,72 s. Queda margen para reducir las demoras cuando se acumulan varias filas. Los resultados miden la circulación en estos escenarios. El ritmo y los FPS dependen del equipo y de la escena.
 
 ### Cómo probar la versión estable
 
