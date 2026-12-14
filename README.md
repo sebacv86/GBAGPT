@@ -1,21 +1,20 @@
 # GBAGPT · Gran Buenos Aires
 
-**[▶ Jugar GBA en el navegador · 0.4.30](https://sebacv86.github.io/GBAGPT/?v=0.4.30)**
+**[▶ Jugar GBA en el navegador · 0.4.31](https://sebacv86.github.io/GBAGPT/?v=0.4.31)**
 
 Recorré una Buenos Aires ficticia en 3D. Elegí **Rivadavia y Olivera**, un vehículo y **Jugar**. Acercate y mirá el vehículo para subir con **E**.
 
-## En qué hacer foco en la 0.4.30
+## En qué hacer foco en la 0.4.31
 
-Los dos ensayos apuntan a un semáforo real del mapa. Dejá que el auto lo toque y frená con **Espacio** al pasar junto al poste. Podés mirar el cruce desde el dron con **C**.
+Esta versión prepara el dibujo de las piezas antes de arrancar. El punto a observar es el primer golpe de la partida. El indicador de **FPS y ritmo** sigue en la vista mínima.
 
 | Estado | Qué probar | Resultado esperado |
 |---|---|---|
-| Listo | [Salida a 22 km/h](https://sebacv86.github.io/GBAGPT/?v=0.4.30&ensayo=semaforo&kmh=22) | El anclaje resiste y el semáforo sigue funcionando |
-| Ajuste fino | [Avenida Rivadavia a 40 km/h](https://sebacv86.github.io/GBAGPT/?v=0.4.30&ensayo=semaforo) | Cae el soporte con el brazo largo y las dos luces se apagan. Las demás esquinas siguen con su ciclo |
-| Listo | [Semáforo de calle](https://sebacv86.github.io/GBAGPT/?v=0.4.30&ensayo=semaforo&poste=corto) | El poste corto se desprende. **X** repara el auto y el semáforo sigue caído |
-| Base para el tránsito | En una partida con tránsito, observá un cruce que haya perdido todos sus postes | Los conductores y peatones aplican las reglas de un cruce sin semáforo |
+| Listo | [Alarma y choque con otro auto](https://sebacv86.github.io/GBAGPT/?v=0.4.31&ensayo=alarma) | Alrededor del tercer segundo el otro auto choca al estacionado. Se ve el daño en ambos y titilan las balizas |
+| Ajuste fino | [Chocar y volver a arrancar](https://sebacv86.github.io/GBAGPT/?v=0.4.31&ensayo=choque) | Al primer impacto las piezas aparecen sin esperar al cuadro siguiente para componer el modelo. **X** vuelve a armar el auto |
+| Base para el rendimiento | En una partida normal, mirá una avenida transitada desde el dron con **C** | Si chocan varios autos, cada uno conserva su propia deformación |
 
-La condición depende de la velocidad perpendicular al impacto. Podés comparar con el [farol de la Costanera](https://sebacv86.github.io/GBAGPT/?v=0.4.30&ensayo=farol).
+Para seguir comparando el giro, el [ensayo de volante](https://sebacv86.github.io/GBAGPT/?v=0.4.31&ensayo=volante) sigue disponible a 30, 60 y 90 km/h.
 
 ### Aceleración y frenado a fondo
 
