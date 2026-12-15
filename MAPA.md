@@ -1,6 +1,6 @@
-# GBAGPT · Mapa grande · 0.4.75-dev15
+# GBAGPT · Mapa grande · 0.4.75-dev16
 
-En el menú, elegí **Mapa → Grande** y después uno de los 12 puntos de partida. El mapa pequeño sigue siendo el predeterminado. Al cambiar de mapa se vuelve a cargar la escena y se conservan los ajustes del menú. Dentro del juego, abrí **M** y activá **Colectivos** para ver las líneas y las paradas.
+En el menú, elegí **Mapa → Grande** y después uno de los 13 puntos de partida. El mapa pequeño sigue siendo el predeterminado. Al cambiar de mapa se vuelve a cargar la escena y se conservan los ajustes del menú. Dentro del juego, abrí **M** y activá **Colectivos** para ver las líneas y las paradas.
 
 ## Qué se puede recorrer
 
@@ -17,11 +17,27 @@ En el menú, elegí **Mapa → Grande** y después uno de los 12 puntos de parti
 | Transporte | 6 terminales y 80 paradas con refugio. Las líneas 12, 29, 39, 60, 64 y 109 tienen circuitos dibujados. Falta la operación de los colectivos. |
 | Estacionamiento | 22 playas y 198 plazas demarcadas. Faltan rebajes completos y la maniobra autónoma en esas playas. |
 
+## Autopistas elevadas
+
+[Abrir directamente en el puente](https://sebacv86.github.io/GBAGPT/?v=0.4.75-dev16&mapa=grande&inicio=au1). Para entrar desde la calle, buscá **Acceso** en el [mapa virtual](https://sebacv86.github.io/GBAGPT/mapa.html?v=0.4.75-dev16).
+
+| Vía | Recorrido |
+|---|---|
+| AU 1 · Del Plata | Este–oeste sobre Rivadavia. Cruza el canal a 9 m y sube hasta 15 m en los dos tréboles. Tiene un retorno en cada extremo. |
+| AU 2 · Del Oeste | Eje norte–sur en la isla oeste, a 9 m. Dos rampas conectan con las avenidas a nivel. |
+| AU 3 · Del Aeropuerto | Eje norte–sur de la isla este. Tiene otros dos accesos, al norte y al sur. |
+
+Cada autopista tiene tres carriles por mano. Los tréboles suman ocho rulos y ocho conexiones directas. La pendiente máxima del trazado es del 7,92 %. El minimapa distingue la avenida de la autopista según la altura del jugador.
+
 ## Qué sigue en proyecto
 
-El mapa virtual separa las tres autopistas elevadas, puente elevado, rampas, tréboles y ferrocarril con 12 estaciones. Esos trazados todavía no tienen superficies de circulación, colisión ni navegación. Se excluyeron las diagonales. También faltan los interiores previstos, el funcionamiento de los servicios y los recorridos completos de transporte público.
+Queda pendiente la navegación autónoma de los NPC en las autopistas. El ferrocarril con 12 estaciones sigue en proyecto. Se excluyeron las diagonales. También faltan los interiores previstos, el funcionamiento de los servicios y los recorridos completos de transporte público.
 
-## Verificación
+## Verificación de la dev16
+
+Con el DEP01 se recorrieron 500 m por el puente elevado y 500 m por la avenida inferior. La prueba incluyó subir, reparar con X y bajar en cada nivel. También se condujo por los cuatro accesos desde la calle y por las 16 ramas de los tréboles. El ensayo de las ramas usó un conductor de prueba y las colisiones de las vías altas, sin tránsito ni edificios. En 30.228 puntos se verificó el apoyo de las ruedas mediante consultas físicas a la calzada.
+
+## Mediciones anteriores de la dev15
 
 La red base tiene 1.751 cruces alcanzables de ida y vuelta y 7.368 nodos peatonales conectados. Se controló el pavimento en 131.552 muestras de Circunvalación y 27.015 del autódromo. Son mediciones geométricas y de material. No se midió una vuelta completa de conducción.
 

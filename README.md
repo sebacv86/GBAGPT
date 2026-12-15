@@ -1,23 +1,23 @@
 # GBAGPT · Gran Buenos Aires
 
-**[▶ Jugar en el navegador · 0.4.75-dev15](https://sebacv86.github.io/GBAGPT/?v=0.4.75-dev15)** · [Abrir con el mapa grande](https://sebacv86.github.io/GBAGPT/?v=0.4.75-dev15&mapa=grande)
+**[▶ Jugar en el navegador · 0.4.75-dev16](https://sebacv86.github.io/GBAGPT/?v=0.4.75-dev16)** · [Abrir con el mapa grande](https://sebacv86.github.io/GBAGPT/?v=0.4.75-dev16&mapa=grande) · [Ir al puente elevado](https://sebacv86.github.io/GBAGPT/?v=0.4.75-dev16&mapa=grande&inicio=au1)
 
-[Mapa virtual](https://sebacv86.github.io/GBAGPT/mapa.html?v=0.4.75-dev15) · [Guía del mapa grande](./MAPA.md) · [Plan de IA](https://sebacv86.github.io/GBAGPT/plan-ia.html?v=0.4.75-dev15) · [Etapas de desarrollo](#etapas-de-desarrollo) · [Controles](#controles)
+[Mapa virtual](https://sebacv86.github.io/GBAGPT/mapa.html?v=0.4.75-dev16) · [Guía del mapa grande](./MAPA.md) · [Plan de IA · dev15](https://sebacv86.github.io/GBAGPT/plan-ia.html?v=0.4.75-dev16) · [Etapas de desarrollo](#etapas-de-desarrollo) · [Controles](#controles)
 
 Recorré una Buenos Aires ficticia en 3D. Elegí **Pequeño** o **Grande**, un punto de partida y un vehículo. Pulsá **Jugar**. El mapa pequeño sigue seleccionado por defecto.
 
 ## En qué hacer foco en esta versión de desarrollo
 
-- **Listo para recorrer.** Probá los 12 puntos de partida del mapa grande. Cruzá el puente de Rivadavia y buscá la Costanera, el aeropuerto y el autódromo. La red urbana se mantiene sin diagonales.
+- **Listo para recorrer.** Elegí **Grande → AU 1 · Puente elevado**. Probá el puente, las cuatro rampas desde la calle y los dos tréboles. El minimapa indica la vía según la altura. El mapa grande tiene 13 puntos de partida y sigue sin diagonales.
 - **En ajuste.** En el mapa pequeño, dejá un auto atravesado en Rivadavia y Olivera. Observá con el dron si cada conductor busca una salida y si los peatones retoman la senda. Todavía puede haber demoras después de la reversa. Si ocurre, seleccioná el vehículo con el clic central y pulsá **F8** para guardar el registro.
-- **Base para transporte.** En el mapa grande, abrí **M → Colectivos**. Se ven seis recorridos y 80 paradas. Los colectivos todavía no circulan. Las autopistas elevadas, las rampas, los tréboles y el tren figuran como proyectos en el mapa virtual.
+- **Base para transporte.** En el mapa grande, abrí **M → Colectivos**. Se ven seis recorridos y 80 paradas. Los colectivos todavía no circulan. La conducción autónoma en autopistas y el tren siguen pendientes.
 
 ## Etapas de desarrollo
 
-| Etapa | Sistema | Estado | Disponible en la 0.4.75-dev15 | En prueba o pendiente |
+| Etapa | Sistema | Estado | Disponible en la 0.4.75-dev16 | En prueba o pendiente |
 |---:|---|---|---|---|
 | 0 | Arquitectura y rendimiento | Base operativa | Un HTML autónomo. La física, los peatones y los conductores se calculan en hilos separados. F3 mide el ritmo y el costo de cada tarea. | Validar la meta de 40.000 personas y unos 5.000 vehículos en el mapa completo y en equipos de cuatro núcleos. |
-| 1 | Ciudad 3D, cámara y personaje | Dos mapas jugables | El grande tiene 28 zonas, 1.638 manzanas, dos islas y Circunvalación. | Ampliar las conexiones elevadas y la navegación de los NPC en el anillo exterior. |
+| 1 | Ciudad 3D, cámara y personaje | Dos mapas jugables | El grande tiene 28 zonas, 1.638 manzanas, dos islas, Circunvalación y tres autopistas elevadas. | Extender la navegación de los NPC al anillo exterior y las vías altas. |
 | 2 | Manejo de autos y motos | Avanzada | FAM01, DEP01, DEP01L y MOT01. Conductor y vehículo independientes, suspensión, agarre, frenada, derrape, equilibrio y transferencia de peso. | Ampliar la flota y validar las maniobras al límite del agarre en distintos pisos. |
 | **3** | **Peatones, sensores y sendas** | En ajuste | Hasta 10.000 peatones con destinos, uso del ancho de la senda y desvíos ante obstáculos. | Validar esperas y cruces con filas de vehículos en más situaciones. |
 | **4** | **Tránsito y conducción por IA** | En ajuste | Hasta 600 autos con decisiones individuales de prioridad, esquive, retroceso y regreso al carril. Registro con F8. | Reducir las esperas después de retroceder y los intentos de esquive que no llegan a arrancar. |
@@ -27,11 +27,15 @@ Recorré una Buenos Aires ficticia en 3D. Elegí **Pequeño** o **Grande**, un p
 | 8 | Acción y helicóptero | Pendiente | Hay vistas de cámara preparadas para integrar con estas acciones. | Implementar las mecánicas de acción y el vuelo. |
 | 9 | Animación, sonido, navegación e interfaz | Parcial | Animación de marcha, sonido opcional, minimapa con calles, tablero, fichas, ayuda, mapa y diagnóstico. | Integrar GPS con rutas, más animaciones, sonido ambiente, radio e indicadores de juego definitivos. |
 
-### Qué se midió
+### Qué se midió en la dev16
+
+Con el DEP01 se recorrieron 500 m por el puente elevado y 500 m por la avenida inferior. La prueba incluyó subir, reparar con X y bajar en cada nivel. También se condujo por los cuatro accesos desde la calle y por las 16 ramas de los tréboles. El ensayo de las ramas usó un conductor de prueba y las colisiones de las vías altas, sin tránsito ni edificios. En 30.228 puntos se verificó el apoyo de las ruedas mediante consultas físicas a la calzada.
+
+### Referencia de IA y rendimiento de la dev15
 
 En una simulación de 75 s del mapa grande con 600 autos y 10.000 peatones se registraron 2.663 cruces de vehículos y 7.082 de peatones, sin choques ni cruces en rojo en esa ejecución. La espera máxima fue de 45,68 s. La semilla fue 381119.
 
-En diez escenas de la senda norte del mapa pequeño, 52 maniobras empezaron antes de 3 s y otros 19 intentos terminaron sin movimiento. El [plan de IA](https://sebacv86.github.io/GBAGPT/plan-ia.html?v=0.4.75-dev15) detalla el estado de cada sistema.
+En diez escenas de la senda norte del mapa pequeño, 52 maniobras empezaron antes de 3 s y otros 19 intentos terminaron sin movimiento. El [plan de IA](https://sebacv86.github.io/GBAGPT/plan-ia.html?v=0.4.75-dev16) detalla el estado de cada sistema.
 
 ### Aceleración y frenado a fondo · referencia de la 0.4.56
 
