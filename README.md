@@ -1,72 +1,39 @@
 # GBAGPT · Gran Buenos Aires
 
-**[▶ Jugar GBA en el navegador · 0.4.56](https://sebacv86.github.io/GBAGPT/?v=0.4.56)**
+**[▶ Jugar en el navegador · 0.4.75-dev15](https://sebacv86.github.io/GBAGPT/?v=0.4.75-dev15)** · [Abrir con el mapa grande](https://sebacv86.github.io/GBAGPT/?v=0.4.75-dev15&mapa=grande)
 
-Recorré una Buenos Aires ficticia en 3D. Elegí **Rivadavia y Olivera**, un vehículo y **Jugar**. Acercate y mirá el vehículo para subir con **E**.
+[Mapa virtual](https://sebacv86.github.io/GBAGPT/mapa.html?v=0.4.75-dev15) · [Guía del mapa grande](./MAPA.md) · [Plan de IA](https://sebacv86.github.io/GBAGPT/plan-ia.html?v=0.4.75-dev15) · [Etapas de desarrollo](#etapas-de-desarrollo) · [Controles](#controles)
 
-[Etapas de desarrollo](#etapas-de-desarrollo) · [Controles](#controles)
+Recorré una Buenos Aires ficticia en 3D. Elegí **Pequeño** o **Grande**, un punto de partida y un vehículo. Pulsá **Jugar**. El mapa pequeño sigue seleccionado por defecto.
 
-## En qué hacer foco en la 0.4.56
+## En qué hacer foco en esta versión de desarrollo
 
-- **Esquinas y plazas.** En Rivadavia y Olivera, elegí 5.000 o 10.000 peatones y pulsá **C**. Mirá el último tramo del rojo y el primer verde. La fila debe quedarse quieta, dejar paso sobre la vereda y repartirse a lo ancho de la senda. Seguí con el clic central y **O** a dos personas que caminen juntas. La ficha indica a quién acompañan.
-- **Avenidas.** Elegí 600 autos. Al llegar a una fila en rojo, mirá si el conductor señaliza y cambia al carril libre. Cuando hay dos filas y una salida obstruida, ambos carriles deben turnarse. Si la obstrucción continúa y hay otro giro legal libre, el conductor puede desviarse.
-- **Estacionamiento.** En una avenida, seguí un auto cuya ficha indique que busca estacionamiento. Esperá a que se acerque al cordón derecho, se detenga y señalice antes de reincorporarse. Para dejar de seguirlo pulsá **I**.
+- **Listo para recorrer.** Probá los 12 puntos de partida del mapa grande. Cruzá el puente de Rivadavia y buscá la Costanera, el aeropuerto y el autódromo. La red urbana se mantiene sin diagonales.
+- **En ajuste.** En el mapa pequeño, dejá un auto atravesado en Rivadavia y Olivera. Observá con el dron si cada conductor busca una salida y si los peatones retoman la senda. Todavía puede haber demoras después de la reversa. Si ocurre, seleccioná el vehículo con el clic central y pulsá **F8** para guardar el registro.
+- **Base para transporte.** En el mapa grande, abrí **M → Colectivos**. Se ven seis recorridos y 80 paradas. Los colectivos todavía no circulan. Las autopistas elevadas, las rampas, los tréboles y el tren figuran como proyectos en el mapa virtual.
 
 ## Etapas de desarrollo
 
-**Versión jugable 0.4.56** · 14 de diciembre de 2026
-
-Las etapas 3 y 4 cumplen las diez comprobaciones definidas para el mapa de prueba. Las rutinas de domicilio y trabajo corresponden a la etapa 6.
-
-| Etapa | Sistema | Estado | Disponible en la 0.4.56 | En prueba o pendiente |
+| Etapa | Sistema | Estado | Disponible en la 0.4.75-dev15 | En prueba o pendiente |
 |---:|---|---|---|---|
 | 0 | Arquitectura y rendimiento | Base operativa | Un HTML autónomo. La física, los peatones y los conductores se calculan en hilos separados. F3 mide el ritmo y el costo de cada tarea. | Validar la meta de 40.000 personas y unos 5.000 vehículos en el mapa completo y en equipos de cuatro núcleos. |
-| 1 | Ciudad 3D, cámara y personaje | Mapa de prueba jugable | Dos islas, un puente, 118 manzanas y 1.172 edificios. Ciclo de luz, estilos Original y LowPoly. Vista de hombro, primera persona, dron, cámara libre y seguimiento. | Extender el mapa a 7,6 × 5 km, agregar autopistas e interiores y completar las vistas de pasajero, muerte y helicóptero con las acciones correspondientes. |
+| 1 | Ciudad 3D, cámara y personaje | Dos mapas jugables | El grande tiene 28 zonas, 1.638 manzanas, dos islas y Circunvalación. | Ampliar las conexiones elevadas y la navegación de los NPC en el anillo exterior. |
 | 2 | Manejo de autos y motos | Avanzada | FAM01, DEP01, DEP01L y MOT01. Conductor y vehículo independientes, suspensión, agarre, frenada, derrape, equilibrio y transferencia de peso. | Ampliar la flota y validar las maniobras al límite del agarre en distintos pisos. |
-| **3** | **Peatones, sensores y sendas** | **10/10** | Veredas, sendas con varias franjas, rampas en esquinas, filas, acompañantes y accesos a 12 plazas. Sensores para hasta 10.000 peatones. | Ampliar las pruebas a otros mapas y reducir esperas en las esquinas con más demanda. |
-| **4** | **Tránsito y conducción por IA** | **10/10** | Hasta 600 autos. Control por acelerador, freno y volante dentro de 500 m, modelo liviano fuera de ese radio. Prioridades, cambios de carril, cremallera, desvíos y estacionamiento en avenidas. | Ampliar la variedad de lugares de estacionamiento. Integrar los viajes con las rutinas de la etapa 6. |
+| **3** | **Peatones, sensores y sendas** | En ajuste | Hasta 10.000 peatones con destinos, uso del ancho de la senda y desvíos ante obstáculos. | Validar esperas y cruces con filas de vehículos en más situaciones. |
+| **4** | **Tránsito y conducción por IA** | En ajuste | Hasta 600 autos con decisiones individuales de prioridad, esquive, retroceso y regreso al carril. Registro con F8. | Reducir las esperas después de retroceder y los intentos de esquive que no llegan a arrancar. |
 | **5** | **Colisiones, daños y caídas** | Avanzada en vehículos | Daños en carrocería, ruedas, motor, radiador, tanque, puertas, cristales y otras piezas. Reacción del torso al impacto y caída del motociclista con cuerpo articulado. | Completar lesiones localizadas, caídas de peatones y ocupantes sin cinturón. Medir impactos simultáneos con muchos vehículos. |
 | **6** | **Rutinas, propietarios y horarios** | Perfiles iniciales | Las fichas muestran nombre, edad, residencia, ocupación y horario de referencia. La acción y el siguiente tramo se actualizan durante el viaje. El conductor figura como dueño provisional. | Vincular domicilio, trabajo, vehículo y horario. Simular la ida y la vuelta según el día y la hora, con entradas y salidas de edificios. |
-| **7** | **Transporte público y servicios** | Pendiente | La red vial y las sendas sirven de base para los recorridos. | Incorporar colectivos, taxis con pasajeros, paradas, combinaciones, trenes, servicios municipales y emergencias. |
+| **7** | **Transporte público y servicios** | Red trazada | Seis líneas, terminales, paradas y predios de servicios. | Operar la flota, los trasbordos y los servicios. |
 | 8 | Acción y helicóptero | Pendiente | Hay vistas de cámara preparadas para integrar con estas acciones. | Implementar las mecánicas de acción y el vuelo. |
 | 9 | Animación, sonido, navegación e interfaz | Parcial | Animación de marcha, sonido opcional, minimapa con calles, tablero, fichas, ayuda, mapa y diagnóstico. | Integrar GPS con rutas, más animaciones, sonido ambiente, radio e indicadores de juego definitivos. |
 
-### Cómo medimos las etapas 3 y 4
+### Qué se midió
 
-**10 de 10 en cada etapa** equivale al 100 % de estas comprobaciones funcionales. Cada fila tiene el mismo peso. El objetivo de escala de la ciudad completa y las demás etapas se evalúan por separado.
+En una simulación de 75 s del mapa grande con 600 autos y 10.000 peatones se registraron 2.663 cruces de vehículos y 7.082 de peatones, sin choques ni cruces en rojo en esa ejecución. La espera máxima fue de 45,68 s. La semilla fue 381119.
 
-| Área | Etapa 3 · Peatones | Etapa 4 · Tránsito |
-|---|---|---|
-| 1. Continuidad | Verificada · Los peatones siguen caminando fuera de cámara. | Verificada · Los autos mantienen la marcha al cambiar entre física completa y simulación lejana. |
-| 2. Recorrido | Verificada · Uso de veredas, esquinas y sendas del mapa de prueba. | Verificada · Uso de carriles habilitados y giros permitidos en la red actual. |
-| 3. Control | Verificada · Los sensores anticipan obstáculos y eligen un desvío. | Verificada · La IA maneja con los mandos del vehículo en el radio de 500 m. |
-| 4. Semáforos | Verificada · Se comprueba el tiempo de verde antes de bajar del cordón. | Verificada · Se respeta la línea de frenado y se resuelve la prioridad cuando el semáforo queda fuera de servicio. |
-| 5. Convivencia | Verificada · Se detectan vehículos que avanzan, retroceden o se deslizan de costado. | Verificada · Los conductores ceden a los peatones durante el giro y la marcha recta. |
-| 6. Congestión | Verificada · Tras la espera en pasos sin semáforo se aprovechan huecos seguros entre autos detenidos. | Verificada · Pide paso el primero de la fila y se comprueba que la salida esté despejada. |
-| 7. Capacidad | Verificada · Los sensores permiten simular 10.000 peatones y se contrastaron con las consultas completas. | Verificada · Dos filas pueden avanzar en paralelo con verde. Si una salida está ocupada, la otra puede avanzar. |
-| 8. Reparto del espacio | Verificada · Las personas se distribuyen a lo ancho de la senda y dejan lugar al sentido opuesto. | Verificada · Al acercarse a una fila en rojo, comprueba el hueco antes y después del guiño. |
-| 9. Filas y bloqueos | Verificada · La fila conserva su posición y deja pasar a quien continúa por la vereda. | Verificada · Dos filas alternan ante una salida obstruida. Un bloqueo prolongado puede generar un desvío legal. |
-| 10. Recorridos completos | Verificada · Cruces por rampas, acceso y salida de plazas, acompañantes y ensayo de esquinas concurridas. | Verificada · Busca un lugar alcanzable, descarta espacios ocupados, se estaciona y espera un hueco para salir. |
+En diez escenas de la senda norte del mapa pequeño, 52 maniobras empezaron antes de 3 s y otros 19 intentos terminaron sin movimiento. El [plan de IA](https://sebacv86.github.io/GBAGPT/plan-ia.html?v=0.4.75-dev15) detalla el estado de cada sistema.
 
-### Resultados de las pruebas de la 0.4.56
-
-| Prueba | Resultado | Alcance |
-|---|---|---|
-| Ciudad | 68.725 cruces a pie y 13.855 de vehículos. 123 cambios de carril y 93 salidas de estacionamiento | Nueve partidas de 5 minutos con 2.500 personas y 100 autos |
-| Carga máxima del menú | 4.600 cruces a pie y 1.392 de vehículos | Una partida de 75 segundos con 10.000 peatones y 600 autos |
-| Peatones | 50 personas en sendas, 54 en filas y otra fila de 18 con un transeúnte que pasa por la vereda | Hasta cuatro personas a la par en ambos sentidos. Ninguna inversión de marcha en los últimos diez segundos de rojo en las filas ensayadas |
-| Accesos y acompañantes | 66 y 201 personas cruzaron una calle, entraron a una plaza y volvieron a la vereda | Dos ensayos peatonales de tres minutos con 2.500 y 10.000 personas |
-| Conductores | 31 casos de cambio de carril y 10 de confluencia, desvío y estacionamiento | Pruebas dirigidas con física completa y con simulación lejana |
-
-En las diez partidas conjuntas, con el jugador quieto, no se registraron choques entre vehículos ni entradas en rojo. En las nueve de cinco minutos, la mayor espera peatonal fue de 63,17 s y la de un auto fue de 106,72 s. Queda margen para reducir las demoras cuando se acumulan varias filas. Los resultados miden la circulación en estos escenarios. El ritmo y los FPS dependen del equipo y de la escena.
-
-### Cómo probar la versión estable
-
-- **Peatones y tránsito.** Elegí Rivadavia y Olivera, 2.500 peatones y 100 autos. Usá **C** para ver la esquina. Con el clic central abrís la ficha de una persona o un auto. **O** sigue al seleccionado e **I** vuelve al jugador.
-- **Rendimiento.** Repetí con 10.000 peatones y 600 autos. El total abarca toda la ciudad. **FPS** mide el dibujo y **ritmo ×1,00** equivale a 60 pasos de simulación por segundo. **F3** muestra esperas y tiempos. Desde **Esc → Gráficos** podés alternar los estilos sin reiniciar.
-- **Daños.** Con **X** al volante podés reparar y enderezar el vehículo. A pie, esa misma tecla trae el vehículo inicial a un lugar libre delante del personaje.
-
-### Aceleración y frenado a fondo
+### Aceleración y frenado a fondo · referencia de la 0.4.56
 
 | Vehículo | 0–50 km/h | 0–100 km/h | 80–0 km/h | 100–0 km/h |
 |---|---:|---:|---:|---:|
@@ -106,7 +73,8 @@ Para compartir un problema, tocá **F3** antes de sacar la captura o usá **Esc 
 | O e I | Seguir la selección y volver al jugador |
 | Esc → Gráficos | Alternar Original y LowPoly. La elección se guarda en el navegador |
 | H → Cámara | Ajustar sensibilidad e invertir el eje vertical |
-| M o Tab | Abrir el mapa y marcar un destino |
+| M o Tab | Abrir el mapa y marcar un destino. En el mapa grande podés mostrar los recorridos de colectivos. |
+| F8 | Guardar un registro del tránsito durante la partida o abrirlo desde el inicio |
 | F3 | Mostrar u ocultar los datos para capturas |
 | Esc y H | Abrir el menú y consultar los controles |
 
