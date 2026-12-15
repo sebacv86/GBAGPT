@@ -1,6 +1,6 @@
-# GBAGPT · Mapa grande · 0.4.75-dev16
+# GBAGPT · Mapa grande · 0.4.75-dev17
 
-En el menú, elegí **Mapa → Grande** y después uno de los 13 puntos de partida. El mapa pequeño sigue siendo el predeterminado. Al cambiar de mapa se vuelve a cargar la escena y se conservan los ajustes del menú. Dentro del juego, abrí **M** y activá **Colectivos** para ver las líneas y las paradas.
+En el menú, elegí **Mapa → Grande** y después uno de los 14 puntos de partida. El mapa pequeño sigue siendo el predeterminado. Al cambiar de mapa se vuelve a cargar la escena y se conservan los ajustes del menú. Dentro del juego, abrí **M** y activá **Colectivos** para ver las líneas y las paradas.
 
 ## Qué se puede recorrer
 
@@ -13,13 +13,20 @@ En el menú, elegí **Mapa → Grande** y después uno de los 13 puntos de parti
 | Circunvalación | Circuito de 16,25 km para el jugador. Usa parte de la Costanera y la avenida sur. Los tramos exteriores todavía no tienen navegación autónoma. |
 | Servicios | 4 hospitales, 4 comisarías, 4 cuarteles, 2 corralones, 7 estaciones de servicio y un helipuerto. Los predios son parte del escenario. |
 | Actividades | Universidad, cementerio, mercado de hacienda, shopping, club y espacios verdes. |
-| Ciudad | 5.603 casas, 866 torres, 2.007 locales, 688 edificios industriales, 12.115 árboles y 7.154 faroles. |
+| Ciudad | 5.596 casas, 866 torres, 2.002 locales, 688 edificios industriales, 12.110 árboles y 7.150 faroles. |
 | Transporte | 6 terminales y 80 paradas con refugio. Las líneas 12, 29, 39, 60, 64 y 109 tienen circuitos dibujados. Falta la operación de los colectivos. |
 | Estacionamiento | 22 playas y 198 plazas demarcadas. Faltan rebajes completos y la maniobra autónoma en esas playas. |
 
+## Rulo urbano de Lisandro de la Torre
+
+[Abrir en la entrada del rulo](https://sebacv86.github.io/GBAGPT/?v=0.4.75-dev17&mapa=grande&inicio=rulo). El enlace ocupa las dos manzanas al este de la intersección con Rivadavia, en Villa del Puente. Las calles y las sendas de la esquina siguen abiertas.
+
+- **Subida hacia el trébol oeste.** Sobre Lisandro de la Torre en sentido norte, pasá Rivadavia y mantenete a la derecha. El cartel verde **AU 1 Oeste** indica la entrada.
+- **Bajada a la ciudad.** Desde el trébol oeste, tomá la AU 1 hacia el este y buscá **L. de la Torre** a la derecha. El rulo desemboca en el carril derecho de la avenida antes del cruce con Rivadavia.
+
 ## Autopistas elevadas
 
-[Abrir directamente en el puente](https://sebacv86.github.io/GBAGPT/?v=0.4.75-dev16&mapa=grande&inicio=au1). Para entrar desde la calle, buscá **Acceso** en el [mapa virtual](https://sebacv86.github.io/GBAGPT/mapa.html?v=0.4.75-dev16).
+[Abrir directamente en el puente](https://sebacv86.github.io/GBAGPT/?v=0.4.75-dev17&mapa=grande&inicio=au1). Para entrar desde la calle, buscá **Acceso** en el [mapa virtual](https://sebacv86.github.io/GBAGPT/mapa.html?v=0.4.75-dev17).
 
 | Vía | Recorrido |
 |---|---|
@@ -32,6 +39,10 @@ Cada autopista tiene tres carriles por mano. Los tréboles suman ocho rulos y oc
 ## Qué sigue en proyecto
 
 Queda pendiente la navegación autónoma de los NPC en las autopistas. El ferrocarril con 12 estaciones sigue en proyecto. Se excluyeron las diagonales. También faltan los interiores previstos, el funcionamiento de los servicios y los recorridos completos de transporte público.
+
+## Verificación de la dev17
+
+El DEP01 y el FAM01 completaron el trayecto desde Lisandro de la Torre hasta el trébol oeste, el retorno y la bajada a la avenida. El ensayo se hizo sin tránsito, con las colisiones del mapa y usando acelerador, volante y freno. Se verificaron seis conexiones a nivel de calle y 31.365 puntos de apoyo sobre la red de autopistas. Los NPC siguen circulando por la red urbana a nivel.
 
 ## Verificación de la dev16
 
